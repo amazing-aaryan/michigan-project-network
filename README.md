@@ -12,7 +12,7 @@ Open [michigan-dependency-backtest/network/index.html](michigan-dependency-backt
 npm --prefix michigan-dependency-backtest/network start
 ```
 
-Open [http://127.0.0.1:4174](http://127.0.0.1:4174) and pick **Open I-94 example**. Job 208609 shows a right-of-way phase, a later construction listing, and a planned construction cost of $170.2 million. Follow the I-94 node to another job that references the route. A shared route shows where to look for supporting evidence. The phase link represents shared job identity and programmed order. [Plan record, PDF page 8](https://www.semcog.org/wp-content/uploads/2025/08/2326TIPAmendment24-2_FilesCombined.pdf#page=8)
+Open [http://127.0.0.1:4174](http://127.0.0.1:4174) and pick **Open I-94 example**. Job 208609 shows a right-of-way phase, a later construction listing, and a planned construction cost of $170.2 million. Follow the I-94 node to another job that references the route. A shared route shows where to look for supporting evidence. Compare the dates on linked phase nodes to see how the job was programmed. [Plan record, PDF page 8](https://www.semcog.org/wp-content/uploads/2025/08/2326TIPAmendment24-2_FilesCombined.pdf#page=8)
 
 ## What the replay found
 
