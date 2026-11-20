@@ -1,0 +1,68 @@
+:root {
+  color-scheme: dark;
+  --bg: #10151b;
+  --panel: #181f28;
+  --stage: #101922;
+  --border: #33424f;
+  --text: #edf4f6;
+  --muted: #a9bac8;
+  --project: #62ded0;
+  --phase: #aad5ff;
+  --route: #ffcd82;
+  --county: #a8b6c8;
+  --work: #daafff;
+  font: 15px/1.5 "Segoe UI", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; padding: clamp(14px, 3vw, 36px); background: var(--bg); color: var(--text); }
+.heading { display: flex; align-items: end; justify-content: space-between; gap: 20px; margin: 0 auto 24px; max-width: 1500px; }
+h1 { margin: 0; font-size: clamp(26px, 3vw, 42px); line-height: 1.12; letter-spacing: -.035em; }
+.heading p { margin: 9px 0 0; color: var(--muted); }
+.year { display: flex; align-items: center; gap: 10px; white-space: nowrap; color: var(--muted); }
+main { display: grid; align-items: start; gap: 16px; grid-template-columns: minmax(0, 1fr) minmax(290px, .37fr); max-width: 1500px; margin: auto; }
+.network, .detail { border: 1px solid var(--border); border-radius: 14px; background: var(--panel); overflow: hidden; min-width: 0; }
+.toolbar { display: grid; gap: 8px; grid-template-columns: minmax(145px, 1fr) minmax(100px, 1fr) auto auto; padding: 12px; }
+.toolbar > label[for=search], #search-status { grid-column: 1 / -1; margin: 0; }
+.toolbar > label[for=search] { font-weight: 600; }
+input, select, button { font: inherit; }
+input[type=search], select, button { max-width: 100%; min-width: 0; color: var(--text); border: 1px solid var(--border); border-radius: 7px; background: var(--bg); padding: 7px 9px; }
+input::placeholder { color: var(--muted); }
+button { cursor: pointer; }
+button:hover { border-color: var(--project); }
+:focus-visible { outline: 2px solid var(--phase); outline-offset: 2px; }
+.stage { position: relative; height: clamp(410px, 64vh, 690px); background: var(--stage); }
+canvas { width: 100%; height: 100%; display: block; }
+.snapshot { position: absolute; pointer-events: none; top: 6px; left: 12px; margin: 0; color: var(--muted); font-size: 13px; }
+.legend { display: flex; flex-wrap: wrap; column-gap: 16px; row-gap: 6px; padding: 11px 12px; }
+.key { display: inline-flex; align-items: center; gap: 5px; font-size: 13px; color: var(--text); }
+.key i { display: block; border-radius: 50%; width: 8px; height: 8px; }
+.key input { accent-color: var(--project); margin: 0; }
+.project { background: var(--project); } .phase { background: var(--phase); } .route { background: var(--route); }
+.county { background: var(--county); } .work { background: var(--work); }
+.detail { padding: 18px; overflow-wrap: anywhere; max-height: calc(clamp(410px, 64vh, 690px) + 106px); overflow-y: auto; }
+.detail:focus { outline: 2px solid var(--phase); outline-offset: 2px; }
+.detail h2 { margin: 2px 0 4px; font-size: 24px; line-height: 1.2; }
+.detail h3 { margin: 20px 0 7px; font-size: 15px; }
+.detail p { margin: 6px 0; }
+.meta { color: var(--muted); font-size: 13px; }
+.ranks { background: #142a2c; padding: 8px 10px; border-radius: 7px; color: #a6f5eb; }
+.detail ul, .detail ol { list-style: none; padding: 0; margin: 0; }
+.detail li { padding: 7px 0; border-bottom: 1px solid var(--border); }
+.detail li button { color: var(--text); border: 0; background: transparent; padding: 0; text-align: left; font-weight: 600; }
+.detail li button:hover, .detail a { color: var(--project); }
+.detail li small { display: block; color: var(--muted); }
+.detail .example { margin: 12px 0 4px; color: #082724; background: var(--project); border-color: var(--project); font-weight: 700; }
+.detail .example:hover { background: #a6f5eb; }
+.detail .back { margin: 0 0 10px; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+@media (max-width: 900px) {
+  main { grid-template-columns: minmax(0, 1fr); }
+  .stage { height: clamp(380px, 56vh, 570px); }
+  .detail { max-height: none; }
+}
+@media (max-width: 540px) {
+  .heading { align-items: start; flex-direction: column; }
+  .toolbar { grid-template-columns: minmax(0, 1fr) auto auto; }
+  #search { grid-column: 1 / -1; }
+  .stage { height: 420px; }
+}

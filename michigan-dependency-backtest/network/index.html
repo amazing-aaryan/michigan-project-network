@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Michigan Project Network</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="snapshots.js"></script>
+<script defer src="view.js"></script>
+</head>
+<body>
+<header class="heading">
+  <div>
+    <h1>Michigan Project Network</h1>
+    <p>Explore Michigan road projects from the 2023–2025 backtest. Compare plan and phase rankings, then open the original plan pages.</p>
+  </div>
+  <label class="year">Forecast year <select id="year"><option>2025</option><option>2024</option><option>2023</option></select></label>
+</header>
+<main>
+  <section class="network" aria-label="Project network">
+    <div class="toolbar">
+      <label for="search">Find a project or place</label>
+      <input id="search" placeholder="Job ID, route, county, or keyword" type="search" aria-describedby="search-status">
+      <label for="node-list" class="visually-hidden">Matching projects and places</label>
+      <select id="node-list"></select>
+      <label class="hops"><select id="hops" aria-label="Connection distance"><option value="1">1 link away</option><option value="2" selected>2 links away</option><option value="3">3 links away</option></select></label>
+      <button id="reset" type="button">Overview</button>
+      <p id="search-status" class="meta" role="status"></p>
+    </div>
+    <div class="stage">
+      <canvas id="network" aria-label="Click a node to explore. Use the node selector for keyboard access."></canvas>
+      <p id="snapshot" class="snapshot" aria-live="polite"></p>
+    </div>
+    <div class="legend" aria-label="Show connection types">
+      <span class="key"><i class="project"></i> Projects</span>
+      <label class="key"><input type="checkbox" id="phase" checked><i class="phase"></i> Phases</label>
+      <label class="key"><input type="checkbox" id="route" checked><i class="route"></i> Routes</label>
+      <label class="key"><input type="checkbox" id="county" checked><i class="county"></i> Counties</label>
+      <label class="key"><input type="checkbox" id="work"><i class="work"></i> Work types</label>
+    </div>
+  </section>
+  <aside id="detail" class="detail" aria-label="Project details" tabindex="-1"></aside>
+</main>
+<noscript><p>Enable JavaScript to browse the historical project network.</p></noscript>
+</body>
+</html>

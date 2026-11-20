@@ -1,0 +1,1147 @@
+{
+  "active_jobs": 0,
+  "candidates": 36,
+  "checked_new_linked_job_ids": 0,
+  "checked_new_unique": 13,
+  "class_correct": {
+    "plan_and_graph": 7,
+    "statewide": 1
+  },
+  "hit_contracts": {
+    "active_only": [
+      "63173-209677",
+      "77000-209838",
+      "81000-205643",
+      "81000-210417",
+      "81103-204943"
+    ],
+    "dependencies": [
+      "63173-209677",
+      "77000-209838",
+      "81000-205643",
+      "81000-210417",
+      "81103-204943"
+    ],
+    "plan": [
+      "63173-209677",
+      "77000-209838",
+      "81000-205643",
+      "81000-210417",
+      "81103-204943"
+    ],
+    "statewide": [
+      "63173-209677",
+      "81000-205643",
+      "81103-204943"
+    ]
+  },
+  "job_audit": {
+    "129149": {
+      "linked": false,
+      "outcome": null,
+      "status": "unresolved"
+    },
+    "200202": {
+      "linked": false,
+      "outcome": null,
+      "status": "unresolved"
+    },
+    "204305": {
+      "linked": false,
+      "outcome": null,
+      "status": "unresolved"
+    },
+    "204943": {
+      "linked": false,
+      "outcome": {
+        "ad_date_basis": "advertised",
+        "ad_day": "2023-07-28",
+        "ad_page": 7,
+        "ad_revision_day": null,
+        "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-09-01/ads.pdf",
+        "bid": 5284384.04,
+        "checked_line": null,
+        "checked_page": 7,
+        "checked_public_day": "2023-09-19",
+        "checked_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-09-01/resultac.pdf",
+        "class": "bridge",
+        "connections": "",
+        "contract": "81103-204943",
+        "corridor": "",
+        "county": "Washtenaw",
+        "day": "2023-09-01",
+        "jobs": [
+          "204943"
+        ],
+        "place": "city of ann arbor",
+        "scope": "Bridge rehabilitation including epoxy overlay, concrete deck patching, barrier and substructure repair, replacement of expansion joints, beam painting, beam repairs, silane treatment, concrete surface coating, metal mesh panel installation, slope paving repairs and approach work on 4 structures on US-23/M-14 and Great Lakes Central Railroad and Pontiac Trail in the city of Ann Arbor, Washtenaw County. This project includes a 2 year concrete surface coating warranty, 2 year beam coating warranty and 5 year epoxy overlay warranty."
+      },
+      "status": "new_checked_bid"
+    },
+    "205643": {
+      "linked": false,
+      "outcome": {
+        "ad_date_basis": "advertised",
+        "ad_day": "2023-03-10",
+        "ad_page": 35,
+        "ad_revision_day": null,
+        "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-04-07/ads.pdf",
+        "bid": 4527198.43,
+        "checked_line": null,
+        "checked_page": 32,
+        "checked_public_day": "2023-08-07",
+        "checked_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-04-07/resultac.pdf",
+        "class": "road_reconstruction",
+        "connections": "from cornell road to leforge road",
+        "contract": "81000-205643",
+        "corridor": "Washtenaw|city of ypsilanti|north huron river drive",
+        "county": "Washtenaw",
+        "day": "2023-04-07",
+        "jobs": [
+          "205643",
+          "216928"
+        ],
+        "place": "city of ypsilanti",
+        "scope": "0.62 mi of hot mix asphalt reconstruction, concrete curb, gutters, sidewalk and ramps, bike path and pavement markings on North Huron River Drive from Cornell Road to Leforge Road in the city of Ypsilanti, Washtenaw County. This is a Local Agency project."
+      },
+      "status": "new_checked_bid"
+    },
+    "205651": {
+      "linked": false,
+      "outcome": null,
+      "status": "unresolved"
+    },
+    "208609": {
+      "linked": true,
+      "outcome": null,
+      "status": "unresolved"
+    },
+    "209084": {
+      "linked": false,
+      "outcome": null,
+      "status": "unresolved"
+    },
+    "209677": {
+      "linked": false,
+      "outcome": {
+        "ad_date_basis": "advertised",
+        "ad_day": "2023-01-27",
+        "ad_page": 19,
+        "ad_revision_day": null,
+        "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-03-03/ads.pdf",
+        "bid": 158988528.77,
+        "checked_line": null,
+        "checked_page": 19,
+        "checked_public_day": "2023-03-29",
+        "checked_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-03-03/resultac.pdf",
+        "class": "road_preservation",
+        "connections": "",
+        "contract": "63173-209677",
+        "corridor": "",
+        "county": "Oakland",
+        "day": "2023-03-03",
+        "jobs": [
+          "209677",
+          "209904",
+          "210074"
+        ],
+        "place": "",
+        "scope": "15.04 mi of hot mix asphalt cold milling and resurfacing, concrete curb and gutter, asphalt stabilized crack relief, culvert replacement, sewer, steel sheet piling, install headwalls, wingwalls, spillway, and guardrail, bridge rehabilitation including epoxy overlay, concrete surface coating, superstructure repair, railing replacement, heat straightening and pavement markings on I-75 from M-15 to the north Oakland County line, Genesee and Oakland Counties. This project includes two 5 year materials and workmanship pavement warranties, 5 year thin epoxy bridge deck overlay performance warranty, a 2 year warranty on concrete surface coating, and a 2 year warranty on bridge coating."
+      },
+      "status": "new_checked_bid"
+    },
+    "209838": {
+      "linked": false,
+      "outcome": {
+        "ad_date_basis": "advertised",
+        "ad_day": "2023-03-10",
+        "ad_page": 19,
+        "ad_revision_day": null,
+        "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-04-07/ads.pdf",
+        "bid": 1077365.8,
+        "checked_line": null,
+        "checked_page": 17,
+        "checked_public_day": "2023-08-07",
+        "checked_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-04-07/resultac.pdf",
+        "class": "bridge",
+        "connections": "",
+        "contract": "77000-209838",
+        "corridor": "",
+        "county": "St. Clair",
+        "day": "2023-04-07",
+        "jobs": [
+          "209838"
+        ],
+        "place": "",
+        "scope": "Bridge replacement includes removal of culvert and replace with aluminum box culvert and approach work on Church Road over Jerome Creek, St. Clair County. This is a Local Agency project."
+      },
+      "status": "new_checked_bid"
+    },
+    "209904": {
+      "linked": false,
+      "outcome": {
+        "ad_date_basis": "advertised",
+        "ad_day": "2023-01-27",
+        "ad_page": 19,
+        "ad_revision_day": null,
+        "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-03-03/ads.pdf",
+        "bid": 158988528.77,
+        "checked_line": null,
+        "checked_page": 19,
+        "checked_public_day": "2023-03-29",
+        "checked_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-03-03/resultac.pdf",
+        "class": "road_preservation",
+        "connections": "",
+        "contract": "63173-209677",
+        "corridor": "",
+        "county": "Oakland",
+        "day": "2023-03-03",
+        "jobs": [
+          "209677",
+          "209904",
+          "210074"
+        ],
+        "place": "",
+        "scope": "15.04 mi of hot mix asphalt cold milling and resurfacing, concrete curb and gutter, asphalt stabilized crack relief, culvert replacement, sewer, steel sheet piling, install headwalls, wingwalls, spillway, and guardrail, bridge rehabilitation including epoxy overlay, concrete surface coating, superstructure repair, railing replacement, heat straightening and pavement markings on I-75 from M-15 to the north Oakland County line, Genesee and Oakland Counties. This project includes two 5 year materials and workmanship pavement warranties, 5 year thin epoxy bridge deck overlay performance warranty, a 2 year warranty on concrete surface coating, and a 2 year warranty on bridge coating."
+      },
+      "status": "new_checked_bid"
+    },
+    "210074": {
+      "linked": false,
+      "outcome": {
+        "ad_date_basis": "advertised",
+        "ad_day": "2023-01-27",
+        "ad_page": 19,
+        "ad_revision_day": null,
+        "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-03-03/ads.pdf",
+        "bid": 158988528.77,
+        "checked_line": null,
+        "checked_page": 19,
+        "checked_public_day": "2023-03-29",
+        "checked_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-03-03/resultac.pdf",
+        "class": "road_preservation",
+        "connections": "",
+        "contract": "63173-209677",
+        "corridor": "",
+        "county": "Oakland",
+        "day": "2023-03-03",
+        "jobs": [
+          "209677",
+          "209904",
+          "210074"
+        ],
+        "place": "",
+        "scope": "15.04 mi of hot mix asphalt cold milling and resurfacing, concrete curb and gutter, asphalt stabilized crack relief, culvert replacement, sewer, steel sheet piling, install headwalls, wingwalls, spillway, and guardrail, bridge rehabilitation including epoxy overlay, concrete surface coating, superstructure repair, railing replacement, heat straightening and pavement markings on I-75 from M-15 to the north Oakland County line, Genesee and Oakland Counties. This project includes two 5 year materials and workmanship pavement warranties, 5 year thin epoxy bridge deck overlay performance warranty, a 2 year warranty on concrete surface coating, and a 2 year warranty on bridge coating."
+      },
+      "status": "new_checked_bid"
+    },
+    "210417": {
+      "linked": false,
+      "outcome": {
+        "ad_date_basis": "advertised",
+        "ad_day": "2023-04-07",
+        "ad_page": 29,
+        "ad_revision_day": null,
+        "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/ads.pdf",
+        "bid": 7454723.14,
+        "checked_line": null,
+        "checked_page": 28,
+        "checked_public_day": "2023-07-12",
+        "checked_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/resultac.pdf",
+        "class": "road_preservation",
+        "connections": "from south university to granger road hill street from fifth avenue to forest avenue and south fifth avenue to washtenaw avenue",
+        "contract": "81000-210417",
+        "corridor": "Washtenaw|city of ann arbor|south state street",
+        "county": "Washtenaw",
+        "day": "2023-05-05",
+        "jobs": [
+          "210417",
+          "211925",
+          "214205"
+        ],
+        "place": "city of ann arbor",
+        "scope": "1.67 mi of hot mix asphalt resurfacing, sidewalk ramp upgrades, add bike lanes, water main, crosswalk markings, in-street pedestrian signing, lighting, signing and pavement markings on South State Street from South University to Granger Road, Hill Street from Fifth Avenue to Forest Avenue and South Fifth Avenue to Washtenaw Avenue in the city of Ann Arbor, Washtenaw County. This is a Local Agency project."
+      },
+      "status": "new_checked_bid"
+    },
+    "210745": {
+      "linked": false,
+      "outcome": null,
+      "status": "unresolved"
+    },
+    "211633": {
+      "linked": false,
+      "outcome": {
+        "ad_date_basis": "advertised",
+        "ad_day": "2023-05-05",
+        "ad_page": 29,
+        "ad_revision_day": null,
+        "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-06-02/ads.pdf",
+        "bid": 1663449.96,
+        "checked_line": null,
+        "checked_page": 28,
+        "checked_public_day": "2023-07-06",
+        "checked_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-06-02/resultac.pdf",
+        "class": "other",
+        "connections": "",
+        "contract": "81000-211633",
+        "corridor": "",
+        "county": "Washtenaw",
+        "day": "2023-06-02",
+        "jobs": [
+          "211633",
+          "211642"
+        ],
+        "place": "",
+        "scope": "Construction of communication tower, backhaul radios to establish links and provide redundancy and weather stations on various routes countywide, Washtenaw County. This is a Local Agency project."
+      },
+      "status": "new_checked_bid"
+    },
+    "212901": {
+      "linked": false,
+      "outcome": {
+        "ad_date_basis": "advertised",
+        "ad_day": "2023-02-03",
+        "ad_page": 40,
+        "ad_revision_day": null,
+        "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-03-03/ads.pdf",
+        "bid": 3793342.64,
+        "checked_line": null,
+        "checked_page": 39,
+        "checked_public_day": "2023-03-29",
+        "checked_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-03-03/resultac.pdf",
+        "class": "road_preservation",
+        "connections": "from cloverlawn street to pinecrest drive",
+        "contract": "63000-210732",
+        "corridor": "Oakland|city of ferndale|9 mile road",
+        "county": "Oakland",
+        "day": "2023-03-03",
+        "jobs": [
+          "210732",
+          "212901"
+        ],
+        "place": "city of ferndale",
+        "scope": "2.06 mi of hot mix asphalt cold milling and resurfacing, concrete curb, gutter and ramps, drainage, LED enhanced crosswalk signs and pavement markings on 9 Mile Road from Cloverlawn Street to Pinecrest Drive in the city of Ferndale, Oakland County. This is a Local Agency project."
+      },
+      "status": "new_checked_bid"
+    },
+    "213262": {
+      "linked": true,
+      "outcome": null,
+      "status": "unresolved"
+    },
+    "213431": {
+      "linked": false,
+      "outcome": {
+        "ad_date_basis": "advertised",
+        "ad_day": "2023-02-03",
+        "ad_page": 28,
+        "ad_revision_day": null,
+        "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-03-03/ads.pdf",
+        "bid": 1136657.25,
+        "checked_line": null,
+        "checked_page": 27,
+        "checked_public_day": "2023-03-29",
+        "checked_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-03-03/resultac.pdf",
+        "class": "road_reconstruction",
+        "connections": "",
+        "contract": "81000-213431",
+        "corridor": "",
+        "county": "Washtenaw",
+        "day": "2023-03-03",
+        "jobs": [
+          "213431"
+        ],
+        "place": "",
+        "scope": "0.25 mi of full depth pavement removal, hot mix asphalt resurfacing, concrete curb, gutter and ramps and pavement markings on Michigan Avenue from I-94WB off ramp to Hewitt Road, Washtenaw County. This is a Local Agency Project."
+      },
+      "status": "new_checked_bid"
+    },
+    "213473": {
+      "linked": false,
+      "outcome": {
+        "ad_date_basis": "advertised",
+        "ad_day": "2023-03-10",
+        "ad_page": 42,
+        "ad_revision_day": null,
+        "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-04-07/ads.pdf",
+        "bid": 519492.8,
+        "checked_line": null,
+        "checked_page": 38,
+        "checked_public_day": "2023-08-07",
+        "checked_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-04-07/resultac.pdf",
+        "class": "road_preservation",
+        "connections": "",
+        "contract": "81013-213473",
+        "corridor": "",
+        "county": "",
+        "day": "2023-04-07",
+        "jobs": [
+          "213473"
+        ],
+        "place": "",
+        "scope": "5.34 mi of single chip and fog seal, shoulder gravel, reflective sign panels, and pavement markings on M-52 from US-12 intersection northerly to Austin Road intersection, Lenawee and Washtenaw Counties. This project includes a 2 year pavement performance warranty."
+      },
+      "status": "new_checked_bid"
+    },
+    "213488": {
+      "linked": true,
+      "outcome": null,
+      "status": "unresolved"
+    },
+    "214051": {
+      "linked": false,
+      "outcome": {
+        "ad_date_basis": "advertised",
+        "ad_day": "2023-06-09",
+        "ad_page": 33,
+        "ad_revision_day": null,
+        "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-07-07/ads.pdf",
+        "bid": 484183.38,
+        "checked_line": null,
+        "checked_page": 32,
+        "checked_public_day": "2023-08-21",
+        "checked_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-07-07/resultac.pdf",
+        "class": "traffic_and_safety",
+        "connections": "at forest avenue and brown street",
+        "contract": "63051-214051",
+        "corridor": "Oakland||m-1",
+        "county": "Oakland",
+        "day": "2023-07-07",
+        "jobs": [
+          "214051"
+        ],
+        "place": "city of birmingham",
+        "scope": "Traffic signal modernization and sidewalk ramp upgrades on M-1 at Forest Avenue and Brown Street in the city of Birmingham, Oakland County."
+      },
+      "status": "new_checked_bid"
+    },
+    "214368": {
+      "linked": false,
+      "outcome": null,
+      "status": "unresolved"
+    },
+    "214411": {
+      "linked": false,
+      "outcome": {
+        "ad_date_basis": "advertised",
+        "ad_day": "2023-07-14",
+        "ad_page": 39,
+        "ad_revision_day": null,
+        "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-08-04/ads.pdf",
+        "bid": 5120509.87,
+        "checked_line": null,
+        "checked_page": 38,
+        "checked_public_day": "2023-08-29",
+        "checked_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-08-04/resultac.pdf",
+        "class": "bridge",
+        "connections": "",
+        "contract": "82000-214411",
+        "corridor": "",
+        "county": "Wayne",
+        "day": "2023-08-04",
+        "jobs": [
+          "214411"
+        ],
+        "place": "",
+        "scope": "Bridge reconstruction including removal and replacement with 33-inch x 48-inch prestressed concrete beams and approach work on Southfield Road over Ecorse Creek, Wayne County. This is a Local Agency project."
+      },
+      "status": "new_checked_bid"
+    },
+    "215725": {
+      "linked": false,
+      "outcome": null,
+      "status": "unresolved"
+    },
+    "215809": {
+      "linked": false,
+      "outcome": null,
+      "status": "unresolved"
+    },
+    "216501": {
+      "linked": false,
+      "outcome": null,
+      "status": "unresolved"
+    },
+    "216634": {
+      "linked": false,
+      "outcome": null,
+      "status": "unresolved"
+    },
+    "216924": {
+      "linked": false,
+      "outcome": null,
+      "status": "unresolved"
+    },
+    "217033": {
+      "linked": false,
+      "outcome": null,
+      "status": "unresolved"
+    },
+    "217037": {
+      "linked": false,
+      "outcome": {
+        "ad_date_basis": "advertised",
+        "ad_day": "2023-08-25",
+        "ad_page": 2,
+        "ad_revision_day": null,
+        "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-10-06/ads.pdf",
+        "bid": 54648773.48,
+        "checked_line": null,
+        "checked_page": 2,
+        "checked_public_day": "2023-10-30",
+        "checked_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-10-06/resultac.pdf",
+        "class": "bridge",
+        "connections": "",
+        "contract": "82000-217037",
+        "corridor": "",
+        "county": "Wayne",
+        "day": "2023-10-06",
+        "jobs": [
+          "217037"
+        ],
+        "place": "city of dearborn",
+        "scope": "0.56 mi of bridge replacement with 72-inch prestressed concrete bulb tee beams including pavement reconstruction, concrete curb and gutter, drainage, steel piles, steel sheet piles, guardrail, pavement markings, traffic signal and approach work on Rotunda Drive and Miller Road over the Conrail and CN Railroad in the city of Dearborn, Wayne County."
+      },
+      "status": "new_checked_bid"
+    },
+    "217039": {
+      "linked": false,
+      "outcome": null,
+      "status": "unresolved"
+    },
+    "217599": {
+      "linked": false,
+      "outcome": null,
+      "status": "unresolved"
+    },
+    "217636": {
+      "linked": true,
+      "outcome": null,
+      "status": "unresolved"
+    },
+    "217652": {
+      "linked": false,
+      "outcome": {
+        "ad_date_basis": "advertised",
+        "ad_day": "2023-10-06",
+        "ad_page": 31,
+        "ad_revision_day": null,
+        "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-11-03/ads.pdf",
+        "bid": 2935418.38,
+        "checked_line": null,
+        "checked_page": 31,
+        "checked_public_day": "2024-01-04",
+        "checked_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-11-03/resultac.pdf",
+        "class": "road_reconstruction",
+        "connections": "",
+        "contract": "50000-217652",
+        "corridor": "",
+        "county": "Macomb",
+        "day": "2023-11-03",
+        "jobs": [
+          "217652"
+        ],
+        "place": "",
+        "scope": "0.30 mi of concrete reconstruction including pavement removal, station grading, aggregate base, drainage and pavement markings on 23 Mile Road from Chesterfield Road to Gratiot Avenue, Macomb County. This is a Local Agency project."
+      },
+      "status": "new_checked_bid"
+    },
+    "217653": {
+      "linked": false,
+      "outcome": null,
+      "status": "unresolved"
+    },
+    "217702": {
+      "linked": false,
+      "outcome": null,
+      "status": "unresolved"
+    }
+  },
+  "known_ads": 0,
+  "linked_jobs": 4,
+  "median_absolute_percentage_error": {
+    "plan_and_graph": 0.36266776390491917,
+    "statewide": 0.7636078400708426
+  },
+  "median_days_until_ad": {
+    "active_only": 69,
+    "dependencies": 69,
+    "plan": 69,
+    "statewide": 69
+  },
+  "outcome_sources": [
+    {
+      "day": "2023-01-06",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 47,
+      "sha256": "8e3a72a4de38bd088795e8126c275f40ec2ddcc4e232025e05df07fce272841c",
+      "status": "parsed",
+      "transcript_sha256": "2be0266242cb51f9f3876d3021578bb5ecc1e1cc82bcd9f87393fbb5e8fb8a18",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-01-06/ads.pdf"
+    },
+    {
+      "ambiguous_ids": [],
+      "day": "2023-01-06",
+      "format": "pdf",
+      "kind": "resultac",
+      "priced_rows": 44,
+      "rows": 45,
+      "sha256": "fd8d1fef92e20b6c11944ebbe649610166fa84c4412b04c939997837220db6e6",
+      "status": "parsed",
+      "transcript_sha256": "6cef3ec80fa9bbb61506fb7e9deefecddbb2d0cc92a21d2b53c941374ff9cd12",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-01-06/resultac.pdf"
+    },
+    {
+      "day": "2023-02-03",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 51,
+      "sha256": "56405c4cbf56b1e6c8af4d16558b5943ec14186e0cc2e2f244b60d1d08070ffe",
+      "status": "parsed",
+      "transcript_sha256": "cf50744a030b7e030b516a2fc08eced630c4d63157419df0c924c93f9be0b584",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-02-03/ads.pdf"
+    },
+    {
+      "ambiguous_ids": [],
+      "day": "2023-02-03",
+      "format": "pdf",
+      "kind": "resultac",
+      "priced_rows": 45,
+      "rows": 45,
+      "sha256": "3a86015f6d9e6a565a8c74fd7d612a3d65bda11a039f84fa909c24d88da7a87d",
+      "status": "parsed",
+      "transcript_sha256": "87e9457ea10722a035964d59a469e0a544112f3b303db3834f6fd03f623b39b0",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-02-03/resultac.pdf"
+    },
+    {
+      "day": "2023-02-08",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 3,
+      "sha256": "7a553f8cd6d3004fc0ef37fe078cf76fd235239c68f7269f6aed2056a8ebb2d0",
+      "status": "parsed",
+      "transcript_sha256": "1972eb111ed2ca6b57a738dfb8d3de4497542489af974d29c3b57abaa95f0929",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-02-08/ads.pdf"
+    },
+    {
+      "ambiguous_ids": [],
+      "day": "2023-02-08",
+      "format": "pdf",
+      "kind": "resultac",
+      "priced_rows": 1,
+      "rows": 3,
+      "sha256": "f61431dc250455f3da3b9430927b7dc46f6ca0028cd181ba5eb90eea06e2a47e",
+      "status": "parsed",
+      "transcript_sha256": "f0a1f10ccd3f7daa726be2350521f309ebf8546441ed62642ebff435d74a5a8e",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-02-08/resultac.pdf"
+    },
+    {
+      "day": "2023-03-03",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 83,
+      "sha256": "7c4433ef0c33f37e68cecc276c895e31d4a74730a1bccb359be45afcfd9a783d",
+      "status": "parsed",
+      "transcript_sha256": "4ca51670d1bee436052421af193f914c2cefb372a8b33674828ccbe8bae772bf",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-03-03/ads.pdf"
+    },
+    {
+      "ambiguous_ids": [],
+      "day": "2023-03-03",
+      "format": "pdf",
+      "kind": "resultac",
+      "priced_rows": 78,
+      "rows": 81,
+      "sha256": "180fb43a48d73f497f14596901be44c3717d7883a62c36c9a9f6a3a7cd215a44",
+      "status": "parsed",
+      "transcript_sha256": "c6ed037feb350a58cb2bfc6685a820aece3a479e6911062076b5abf5f7d9b9a1",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-03-03/resultac.pdf"
+    },
+    {
+      "day": "2023-04-07",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 61,
+      "sha256": "691f17e88721a2c573d0e3830e1fadf00e56be541d6533a6551e436c8788a4fb",
+      "status": "parsed",
+      "transcript_sha256": "0652167a94706a2828e769970032368b30525b7bb2bd3297a3e24cae94e24cdb",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-04-07/ads.pdf"
+    },
+    {
+      "ambiguous_ids": [],
+      "day": "2023-04-07",
+      "format": "pdf",
+      "kind": "resultac",
+      "priced_rows": 54,
+      "rows": 56,
+      "sha256": "c72931d7958cb7bbb26263dfc6be2a9bdcd05b5ba02a0cde3d2d9821f2f43f11",
+      "status": "parsed",
+      "transcript_sha256": "8f1f7f81962e6fdd1f3c08232caaebf88decf32c40f9d5485c5db42ebdbef928",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-04-07/resultac.pdf"
+    },
+    {
+      "day": "2023-04-12",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 2,
+      "sha256": "5241a5b5bd17dd561e5243f80011eaf6b199b75ba3536e42ccebb821628370d2",
+      "status": "parsed",
+      "transcript_sha256": "835f711e5e4fec05779f6f05607e8e9329225d7a7190b3fa56a94595328e0169",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-04-12/ads.pdf"
+    },
+    {
+      "ambiguous_ids": [],
+      "day": "2023-04-12",
+      "format": "pdf",
+      "kind": "resultac",
+      "priced_rows": 0,
+      "rows": 2,
+      "sha256": "e9364a38c7ff74ac6a63817c37b43aeee3e3bf2c1ac6e7d6567611a982c0d525",
+      "status": "parsed",
+      "transcript_sha256": "f3542134ae75c0b9d82ba785bba6aa756d11a9600b620adbd51bef3f301573af",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-04-12/resultac.pdf"
+    },
+    {
+      "day": "2023-05-05",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 56,
+      "sha256": "e6755380ad4cc6b272e574e55e07a11831380e0fb544286c1a30a05944e20582",
+      "status": "parsed",
+      "transcript_sha256": "79606f11c8cbf17ee111815b7e1316e22ac365e9b0a230c77bfa6ebb202ba1c9",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/ads.pdf"
+    },
+    {
+      "ambiguous_ids": [],
+      "day": "2023-05-05",
+      "format": "pdf",
+      "kind": "resultac",
+      "priced_rows": 51,
+      "rows": 53,
+      "sha256": "028c8dabb055a04caba790b7522635f091fae1e938bce8e05a9a71c6208f2703",
+      "status": "parsed",
+      "transcript_sha256": "14c7d399fe8df312e53cd70a8f4dc8183db0b35b11d82db314a3e1abc0e008a1",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/resultac.pdf"
+    },
+    {
+      "day": "2023-05-10",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 4,
+      "sha256": "09a84c1094baf95e1fd44a692e67b6671b5e97b304c0c4fff7e4d00f2f135f15",
+      "status": "parsed",
+      "transcript_sha256": "d1c7165a9ced0f6a6efafabc55196898050e2c2874c418a186eb29ea1b99c3f8",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-10/ads.pdf"
+    },
+    {
+      "ambiguous_ids": [],
+      "day": "2023-05-10",
+      "format": "pdf",
+      "kind": "resultac",
+      "priced_rows": 0,
+      "rows": 2,
+      "sha256": "97fca6c7e44a9991b17b96ed56588d0cf69c2d1e8c4835a247db66981a973ff5",
+      "status": "parsed",
+      "transcript_sha256": "310df25fd8ab5d9dd355d627b66368674c54b15799ab3071c36a32ca9c420348",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-10/resultac.pdf"
+    },
+    {
+      "day": "2023-06-02",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 54,
+      "sha256": "8c605de11dfb0e03d744888cf129ac7a39b933be025b0567950feb9ecd0ce496",
+      "status": "parsed",
+      "transcript_sha256": "d97f400c129df9d37abe642c5ed5e3cfb36e4efb56aeb80d92d9e24204652ad2",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-06-02/ads.pdf"
+    },
+    {
+      "ambiguous_ids": [],
+      "day": "2023-06-02",
+      "format": "pdf",
+      "kind": "resultac",
+      "priced_rows": 50,
+      "rows": 52,
+      "sha256": "cddb55a5c8a5da5008e334b8b78827fc901d457a1662ea2d3bab2514a8a6cc99",
+      "status": "parsed",
+      "transcript_sha256": "4b945068027a09cc7217770d7330f38aa2137ea602d7c0d45003581698783b86",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-06-02/resultac.pdf"
+    },
+    {
+      "day": "2023-07-07",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 55,
+      "sha256": "13a1610e1a7452c774283920bdc2df1b01ae40d60c7456909647c254029fae4e",
+      "status": "parsed",
+      "transcript_sha256": "f9fdb177f1402a2917151390eeae3aff1c33a83164c1f388ebca0e3bfa291359",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-07-07/ads.pdf"
+    },
+    {
+      "ambiguous_ids": [],
+      "day": "2023-07-07",
+      "format": "pdf",
+      "kind": "resultac",
+      "priced_rows": 53,
+      "rows": 53,
+      "sha256": "02e08074562eb083e88d179a530a9eb72c8fa6722d3aebd687abb6abc53e298e",
+      "status": "parsed",
+      "transcript_sha256": "69d6f834723ad4e33b4cca48508acda26e759449fbe0cfa86a3355f858332063",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-07-07/resultac.pdf"
+    },
+    {
+      "day": "2023-07-12",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 2,
+      "sha256": "1bf106f5f4f500dff098eca371f7d4f59fb039f0525234c61d80a9d937ba866c",
+      "status": "parsed",
+      "transcript_sha256": "10299a42b6ff414e4586da8aaac9bf91d7ae39e0a8ce67be767eb1cb50b7032a",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-07-12/ads.pdf"
+    },
+    {
+      "ambiguous_ids": [],
+      "day": "2023-07-12",
+      "format": "pdf",
+      "kind": "resultac",
+      "priced_rows": 0,
+      "rows": 2,
+      "sha256": "07fc0804973881477e041ef98a5f15d4d10c04da33a7fd6ce22ff23f394e842f",
+      "status": "parsed",
+      "transcript_sha256": "df4cbc981346a3d0dfdf02b71aee808da8ccec6023539389e108cb628a0ca7e2",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-07-12/resultac.pdf"
+    },
+    {
+      "day": "2023-07-21",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "bf3d26120e3a3181752edc866475d279387c0fb822b0b071c09724458c27d162",
+      "status": "parsed",
+      "transcript_sha256": "be586502712302aa2912934af7e33b2882f07df071c48d574ff2162688422fc3",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-07-21/ads.pdf"
+    },
+    {
+      "ambiguous_ids": [],
+      "day": "2023-07-21",
+      "format": "pdf",
+      "kind": "resultac",
+      "priced_rows": 1,
+      "rows": 1,
+      "sha256": "f2cfa0cd0bbbb9975bf35551b8fb4e37abe3689894dac63f66dd5a760086f71e",
+      "status": "parsed",
+      "transcript_sha256": "6fd424c606168372ed45c6472ccaf4901ac85156487aebbb095937bee423c151",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-07-21/resultac.pdf"
+    },
+    {
+      "day": "2023-08-04",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 45,
+      "sha256": "0475e774333cbb7a701a5a4671dd040bebb9508ab6d09081601725f4c0963d9b",
+      "status": "parsed",
+      "transcript_sha256": "a766b402d0a7535c538b833bad8f7f1305566a6bc4b0be9db5ba74ce86f6a5c6",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-08-04/ads.pdf"
+    },
+    {
+      "ambiguous_ids": [],
+      "day": "2023-08-04",
+      "format": "pdf",
+      "kind": "resultac",
+      "priced_rows": 42,
+      "rows": 43,
+      "sha256": "e2408e443089336d5db5ef03350a98d08ad9007cbd9cdfc6ad1fd6c5d55e16f0",
+      "status": "parsed",
+      "transcript_sha256": "2b5062a0e9502a541ad14ccd6dd494330649a9a156bfc9152bc9ecf986d5ddbf",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-08-04/resultac.pdf"
+    },
+    {
+      "day": "2023-08-09",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "087f41a440a201f6359498107b8c0c714b351584ef524cf711990a4879d45481",
+      "status": "parsed",
+      "transcript_sha256": "513789338f99077f1a19c4f2c5ab1248cd81b8f84061254e2ad67aff03bd14c1",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-08-09/ads.pdf"
+    },
+    {
+      "ambiguous_ids": [],
+      "day": "2023-08-09",
+      "format": "pdf",
+      "kind": "resultac",
+      "priced_rows": 0,
+      "rows": 1,
+      "sha256": "332ff9e795696a23487ca31edc91cd673187f2eda94cc3f0ca1bacfc2f9d5852",
+      "status": "parsed",
+      "transcript_sha256": "2987f9041f457401dcfa8e693527f2c99ccfcce9247ac70dcdeab27a8381742c",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-08-09/resultac.pdf"
+    },
+    {
+      "day": "2023-09-01",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 38,
+      "sha256": "2fd8a6f54db2b70f1a97acedd1accca5b2cd5370a5689b77006a02e2f49dbb86",
+      "status": "parsed",
+      "transcript_sha256": "884817b0feaa54e92e7fe3045e87639ea4809c54fe91957306d2205aa63d30ca",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-09-01/ads.pdf"
+    },
+    {
+      "ambiguous_ids": [],
+      "day": "2023-09-01",
+      "format": "pdf",
+      "kind": "resultac",
+      "priced_rows": 37,
+      "rows": 37,
+      "sha256": "d5e2202e6b9c82ffabfa4486ee7eeaa0e92036beec9678b4882086d4a8f80e3a",
+      "status": "parsed",
+      "transcript_sha256": "b29708d9080dfbdd4b7cda57e8145f48e273ae8990d17f4ca69c4d71d5bb8120",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-09-01/resultac.pdf"
+    },
+    {
+      "day": "2023-09-06",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "0fceab314530c7cde77aa4ff0f34909a30a840de65c9bdf97ef3ec7302f23c99",
+      "status": "parsed",
+      "transcript_sha256": "2ace82d21dbeb2ad6361752a333a80d71028c27778c34d0a929078edddff4daa",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-09-06/ads.pdf"
+    },
+    {
+      "ambiguous_ids": [],
+      "day": "2023-09-06",
+      "format": "pdf",
+      "kind": "resultac",
+      "priced_rows": 0,
+      "rows": 1,
+      "sha256": "daf7fdbd5af8b3f0312441ce8f8860f866e76f945548e7831d77a2f7ae59221e",
+      "status": "parsed",
+      "transcript_sha256": "8bf51346af5cc0e2a572f9d2d62b7c7bdbddcea9169f573ed5f7a319d91ca8a4",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-09-06/resultac.pdf"
+    },
+    {
+      "day": "2023-10-06",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 66,
+      "sha256": "e18d79e1e9c07126cc8217b46f4ba5edcd0c55e79f4414f859c593e66f590212",
+      "status": "parsed",
+      "transcript_sha256": "0ccfc9e5c9644804d20c64010c23f42a90afe899a4f840673c1498ce00c622ee",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-10-06/ads.pdf"
+    },
+    {
+      "ambiguous_ids": [],
+      "day": "2023-10-06",
+      "format": "pdf",
+      "kind": "resultac",
+      "priced_rows": 62,
+      "rows": 62,
+      "sha256": "d56a1068e2490e51f2bca4cfde94a060d0edae218dad3f5db20257b9959a0104",
+      "status": "parsed",
+      "transcript_sha256": "24d18ab2064c65756bb9a2c171eb8a828b09e7e0e1927b2a1ec3f510be0e2a68",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-10-06/resultac.pdf"
+    },
+    {
+      "day": "2023-10-11",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "6ca1ca08a8a6e6f74690ab0b7fb3fdfc8467620cd6361071b0bcca043dead7ac",
+      "status": "parsed",
+      "transcript_sha256": "e358de3f9f2e372883e20e92d5522329e907ba02b34e7da8001a32c6cfd7260e",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-10-11/ads.pdf"
+    },
+    {
+      "ambiguous_ids": [],
+      "day": "2023-10-11",
+      "format": "pdf",
+      "kind": "resultac",
+      "priced_rows": 0,
+      "rows": 1,
+      "sha256": "be4f8e069ad6e02770135a1bece7082d89fa4a0ac60d3b8bebac836cb7f4cb5d",
+      "status": "parsed",
+      "transcript_sha256": "baa2c0f1d62ce3b4433ad35955b8bc6112b0f341c5142dab21fb06e1b422f1ac",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-10-11/resultac.pdf"
+    },
+    {
+      "day": "2023-10-20",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "2f1ba38ece69af244592be764beb67da7c8a4d7a3908fed06ef40596644771a2",
+      "status": "parsed",
+      "transcript_sha256": "7b518d27f025cdc654b165c7301bb2178fa9207bdc779a4d3ee4d769d46d1c2d",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-10-20/ads.pdf"
+    },
+    {
+      "ambiguous_ids": [],
+      "day": "2023-10-20",
+      "kind": "resultac",
+      "priced_rows": 0,
+      "rows": 0,
+      "status": "missing_or_invalid",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-10-20/resultac.pdf"
+    },
+    {
+      "day": "2023-10-27",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "f06346ce72f66fad996d02380678b4907a08b5ec006ce14b3cb89aaf16aa6aef",
+      "status": "parsed",
+      "transcript_sha256": "5846988d0ece0513e5d6c74d543aaccb1fbce9b388f85f369d71f7faff33d574",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-10-27/ads.pdf"
+    },
+    {
+      "ambiguous_ids": [],
+      "day": "2023-10-27",
+      "format": "pdf",
+      "kind": "resultac",
+      "priced_rows": 1,
+      "rows": 1,
+      "sha256": "d90545eff363c2b49c4098dc6c2daf7432315d4a040802ad22434121cf85348f",
+      "status": "parsed",
+      "transcript_sha256": "64c77804b869eae08c8bfa4f66f5dddae1235aa0f8a030db2125b7f12ee1c390",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-10-27/resultac.pdf"
+    },
+    {
+      "day": "2023-11-03",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 57,
+      "sha256": "6e70c142ab8e1ebea7fbf1d71b7cf3d0b9b3c82307e4b51a22a67b9d451022eb",
+      "status": "parsed",
+      "transcript_sha256": "d3f26847dcba9e33a9cf32fdf5a09be8da728d41e36fd812f1bae7eab7aaf676",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-11-03/ads.pdf"
+    },
+    {
+      "ambiguous_ids": [],
+      "day": "2023-11-03",
+      "format": "pdf",
+      "kind": "resultac",
+      "priced_rows": 55,
+      "rows": 56,
+      "sha256": "322d98ee82422d8189a41e869b7d2814a3b6dc9e0e96cf366c21d8dd3e7106dd",
+      "status": "parsed",
+      "transcript_sha256": "23ef99f7f3bba82fc20686585ac1df39aa725ccbeb71a99c3919dd79595f20a2",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-11-03/resultac.pdf"
+    },
+    {
+      "day": "2023-11-17",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 2,
+      "sha256": "945655efd0cb6e42c2cc2e626702cdc51affba2e1df9740080fd9be9119b0255",
+      "status": "parsed",
+      "transcript_sha256": "a60373e5fd0d19fff91be217fe95dc543bc574cd8ee88c5bb49cadd355e2e43e",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-11-17/ads.pdf"
+    },
+    {
+      "ambiguous_ids": [],
+      "day": "2023-11-17",
+      "format": "pdf",
+      "kind": "resultac",
+      "priced_rows": 2,
+      "rows": 2,
+      "sha256": "8f986d95ffba1f0b31e577bfc8d74b64ba008aae59837e0df107b3b4b36451bd",
+      "status": "parsed",
+      "transcript_sha256": "e9ff8fb16a29664f5d172af6dfd907a1dfa4a521ec436c665271e4333b7d4a51",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-11-17/resultac.pdf"
+    },
+    {
+      "day": "2023-12-01",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 68,
+      "sha256": "27517b5806525c0c6dad99ba98241c88308627bd4259647812d2e3b1455f0542",
+      "status": "parsed",
+      "transcript_sha256": "e9ec8543997d76e92364c56c86f79e279589a8a3279c82dedd1cba9d9ff475ee",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-12-01/ads.pdf"
+    },
+    {
+      "ambiguous_ids": [],
+      "day": "2023-12-01",
+      "format": "pdf",
+      "kind": "resultac",
+      "priced_rows": 65,
+      "rows": 65,
+      "sha256": "97b530c28a33667147ded58befa1d62bb96212fb00d9b831c2daaa9512db6abc",
+      "status": "parsed",
+      "transcript_sha256": "253cb1ecb3bda9908103726bcae9ca439049397b01fc5d926858c0fe52a347ff",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-12-01/resultac.pdf"
+    }
+  ],
+  "paired_absolute_percentage_errors": {
+    "plan_and_graph": [
+      0.6385628725173939,
+      0.41403193145539197,
+      0.32858248743108076,
+      0.0979203407366207,
+      0.36266776390491917
+    ],
+    "statewide": [
+      0.20740977205699318,
+      0.7636078400708426,
+      0.833237387158869,
+      0.9843745879253355,
+      0.7091012269944293
+    ]
+  },
+  "priced_n": 5,
+  "queues": {
+    "active_only": [
+      "200202",
+      "204943",
+      "205643",
+      "205651",
+      "209677",
+      "209838",
+      "209904",
+      "210074",
+      "210417"
+    ],
+    "dependencies": [
+      "200202",
+      "204943",
+      "205643",
+      "205651",
+      "209677",
+      "209838",
+      "209904",
+      "210074",
+      "210417"
+    ],
+    "plan": [
+      "200202",
+      "204943",
+      "205643",
+      "205651",
+      "209677",
+      "209838",
+      "209904",
+      "210074",
+      "210417"
+    ],
+    "statewide": [
+      "129149",
+      "200202",
+      "204305",
+      "204943",
+      "205643",
+      "205651",
+      "208609",
+      "209084",
+      "209677"
+    ]
+  },
+  "ranking_changed_slots": 0,
+  "slots": 9,
+  "standalone_class_n": 8,
+  "standalone_linked_class_n": 0,
+  "unresolved": 21,
+  "year": 2023
+}

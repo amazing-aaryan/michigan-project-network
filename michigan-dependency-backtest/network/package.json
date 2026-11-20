@@ -1,0 +1,6 @@
+{
+  "name": "michigan-project-network-preview",
+  "private": true,
+  "engines": { "node": "24.x" },
+  "scripts": { "start": "node preview.mjs" }
+}

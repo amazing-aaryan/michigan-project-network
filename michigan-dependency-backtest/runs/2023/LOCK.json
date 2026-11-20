@@ -1,0 +1,1005 @@
+{
+  "cutoff": "2022-12-31",
+  "forecasts": {
+    "129149": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Wayne",
+        "job": "129149",
+        "line": 28,
+        "page": 6,
+        "phase": "CON",
+        "plan_cost": 4359532.0,
+        "scope": "Wayne I-96 E Under Fullerton Ave, Greenfield Rd and CSX Bridge removal and 0.0 Bridge Miscellaneous",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2024
+      },
+      "edges": [],
+      "plan_class": "bridge",
+      "score": {
+        "active_only": -4,
+        "dependencies": -4,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "200202": {
+      "construction": {
+        "as_of": "2022-09-22",
+        "county": "Washtenaw",
+        "job": "200202",
+        "line": 66,
+        "page": 13,
+        "phase": "CON",
+        "plan_cost": null,
+        "scope": "Traffic Safety Operational",
+        "source": "wats-2022",
+        "status": "programmed",
+        "year": 2023
+      },
+      "edges": [],
+      "plan_class": "traffic_and_safety",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "204305": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Oakland",
+        "job": "204305",
+        "line": 76,
+        "page": 5,
+        "phase": "CON",
+        "plan_cost": 243000000.0,
+        "scope": "Oakland Lahser Rd to Dequindre Rd Reconstruct 9.9 Reconstruction",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2024
+      },
+      "edges": [],
+      "plan_class": "road_reconstruction",
+      "score": {
+        "active_only": -4,
+        "dependencies": -4,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "204943": {
+      "construction": {
+        "as_of": "2022-09-22",
+        "county": "Washtenaw",
+        "job": "204943",
+        "line": 63,
+        "page": 28,
+        "phase": "CON",
+        "plan_cost": null,
+        "scope": "Bridge CPM Epoxy Overlay,",
+        "source": "wats-2022",
+        "status": "programmed",
+        "year": 2023
+      },
+      "edges": [],
+      "plan_class": "bridge",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "205643": {
+      "construction": {
+        "as_of": "2022-09-22",
+        "county": "Washtenaw",
+        "job": "205643",
+        "line": 13,
+        "page": 15,
+        "phase": "CON",
+        "plan_cost": null,
+        "scope": "Reconstructio Reconstruction",
+        "source": "wats-2022",
+        "status": "programmed",
+        "year": 2023
+      },
+      "edges": [],
+      "plan_class": "road_reconstruction",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "205651": {
+      "construction": {
+        "as_of": "2022-09-22",
+        "county": "Washtenaw",
+        "job": "205651",
+        "line": 17,
+        "page": 7,
+        "phase": "CON",
+        "plan_cost": null,
+        "scope": "Road Mill and",
+        "source": "wats-2022",
+        "status": "programmed",
+        "year": 2023
+      },
+      "edges": [],
+      "plan_class": "other",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "208609": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Wayne",
+        "job": "208609",
+        "line": 31,
+        "page": 6,
+        "phase": "CON",
+        "plan_cost": 90000000.0,
+        "scope": "Wayne I-94 Wayne Rd to Middlebelt Rd Reconstruct 3.1 Reconstruction",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2024
+      },
+      "edges": [
+        {
+          "from": {
+            "as_of": "2022-12-02",
+            "county": "Wayne",
+            "job": "208609",
+            "line": 79,
+            "page": 4,
+            "phase": "ROW",
+            "plan_cost": 100000.0,
+            "scope": "Wayne MDOT I-94 Wayne Rd to Middlebelt Rd Reconstruct 3.1 Reconstruction",
+            "source": "semcog-2022-12",
+            "status": "programmed",
+            "year": 2023
+          },
+          "relation": "right_of_way",
+          "to_job": "208609",
+          "to_phase": "CON"
+        }
+      ],
+      "plan_class": "road_reconstruction",
+      "score": {
+        "active_only": -4,
+        "dependencies": -3,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "209084": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Oakland",
+        "job": "209084",
+        "line": 10,
+        "page": 6,
+        "phase": "CON",
+        "plan_cost": 43409941.0,
+        "scope": "Oakland Oakland County I-696 Plaza & Church St over I-696, 0.5 miles east of Superstructure Replacement 0.0 Bridge Replacement",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2024
+      },
+      "edges": [],
+      "plan_class": "bridge",
+      "score": {
+        "active_only": -4,
+        "dependencies": -4,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "209677": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Oakland",
+        "job": "209677",
+        "line": 42,
+        "page": 3,
+        "phase": "CON",
+        "plan_cost": 712858.0,
+        "scope": "Oakland MDOT I-75 NB over Dixie Highway Railing Replacement 0.0 Bridge Rehabilitation",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2023
+      },
+      "edges": [],
+      "plan_class": "bridge",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "209838": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "St. Clair",
+        "job": "209838",
+        "line": 15,
+        "page": 4,
+        "phase": "CON",
+        "plan_cost": 389400.0,
+        "scope": "St. Clair Church Rd Church Rd over Jerome Creek Str# 10090 - St. Bridge Replacement 0.0 Bridge Replacement",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2023
+      },
+      "edges": [],
+      "plan_class": "bridge",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "209904": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Oakland",
+        "job": "209904",
+        "line": 44,
+        "page": 3,
+        "phase": "CON",
+        "plan_cost": 549500.0,
+        "scope": "Oakland MDOT I-75 N Eight Culverts on I-75 in Oakland County Culvert Replacement 1.1 Reconstruction",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2023
+      },
+      "edges": [],
+      "plan_class": "water_and_drainage",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "210074": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Oakland",
+        "job": "210074",
+        "line": 46,
+        "page": 3,
+        "phase": "CON",
+        "plan_cost": 139559000.0,
+        "scope": "Oakland MDOT I-75 M-15 to Oakland County Line Road rehabilitation 14.6 Road Rehabilitation",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2023
+      },
+      "edges": [],
+      "plan_class": "road_preservation",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "210417": {
+      "construction": {
+        "as_of": "2022-09-22",
+        "county": "Washtenaw",
+        "job": "210417",
+        "line": 13,
+        "page": 8,
+        "phase": "CON",
+        "plan_cost": null,
+        "scope": "Road Road",
+        "source": "wats-2022",
+        "status": "programmed",
+        "year": 2023
+      },
+      "edges": [],
+      "plan_class": "other",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "210745": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Oakland",
+        "job": "210745",
+        "line": 18,
+        "page": 6,
+        "phase": "CON",
+        "plan_cost": 15000000.0,
+        "scope": "Oakland W Silver Bell Rd Brown-Giddings-Silverbell from Jamm Rd to Road Rehab 2.7 Road Rehabilitation",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2024
+      },
+      "edges": [],
+      "plan_class": "road_preservation",
+      "score": {
+        "active_only": -4,
+        "dependencies": -4,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "211633": {
+      "construction": {
+        "as_of": "2022-09-22",
+        "county": "Washtenaw",
+        "job": "211633",
+        "line": 13,
+        "page": 11,
+        "phase": "CON",
+        "plan_cost": null,
+        "scope": "ITS Countywide",
+        "source": "wats-2022",
+        "status": "programmed",
+        "year": 2023
+      },
+      "edges": [],
+      "plan_class": "other",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "212901": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Oakland",
+        "job": "212901",
+        "line": 57,
+        "page": 3,
+        "phase": "CON",
+        "plan_cost": 2958558.0,
+        "scope": "Oakland Cloverlawn St to Republic Ave Road Rehab 1.6 Asphalt Pavement",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2023
+      },
+      "edges": [],
+      "plan_class": "other",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "213262": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Macomb",
+        "job": "213262",
+        "line": 18,
+        "page": 3,
+        "phase": "CON",
+        "plan_cost": 214753.0,
+        "scope": "Macomb Macomb County 28 Mile Rd 28 Mile Rd over Deer Creek Bridge Removal 0.0 Bridge Miscellaneous",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2023
+      },
+      "edges": [
+        {
+          "from": {
+            "as_of": "2022-12-02",
+            "county": "Macomb",
+            "job": "213262",
+            "line": 20,
+            "page": 3,
+            "phase": "PE",
+            "plan_cost": 19000.0,
+            "scope": "Macomb Macomb County 28 Mile Rd 28 Mile Rd over Deer Creek Bridge Removal 0.0 Bridge Miscellaneous",
+            "source": "semcog-2022-12",
+            "status": "programmed",
+            "year": 2023
+          },
+          "relation": "design",
+          "to_job": "213262",
+          "to_phase": "CON"
+        }
+      ],
+      "plan_class": "bridge",
+      "score": {
+        "active_only": 0,
+        "dependencies": -1,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "213431": {
+      "construction": {
+        "as_of": "2022-09-22",
+        "county": "Washtenaw",
+        "job": "213431",
+        "line": 39,
+        "page": 8,
+        "phase": "CON",
+        "plan_cost": null,
+        "scope": "Road Road",
+        "source": "wats-2022",
+        "status": "programmed",
+        "year": 2023
+      },
+      "edges": [],
+      "plan_class": "other",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "213473": {
+      "construction": {
+        "as_of": "2022-09-22",
+        "county": "Washtenaw",
+        "job": "213473",
+        "line": 25,
+        "page": 17,
+        "phase": "CON",
+        "plan_cost": null,
+        "scope": "Road Capital Chip Seal with",
+        "source": "wats-2022",
+        "status": "programmed",
+        "year": 2023
+      },
+      "edges": [],
+      "plan_class": "road_preservation",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "213488": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Monroe",
+        "job": "213488",
+        "line": 69,
+        "page": 5,
+        "phase": "CON",
+        "plan_cost": 57075000.0,
+        "scope": "Monroe MDOT US-23 School Rd to Ida Center Rd Road Reconstruction 4.2 Reconstruction",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2024
+      },
+      "edges": [
+        {
+          "from": {
+            "as_of": "2022-12-02",
+            "county": "Monroe",
+            "job": "213488",
+            "line": 34,
+            "page": 3,
+            "phase": "PE",
+            "plan_cost": 2500000.0,
+            "scope": "Monroe MDOT School Rd to Ida Center Rd Road Reconstruction 4.2 Reconstruction",
+            "source": "semcog-2022-12",
+            "status": "programmed",
+            "year": 2023
+          },
+          "relation": "design",
+          "to_job": "213488",
+          "to_phase": "CON"
+        }
+      ],
+      "plan_class": "road_reconstruction",
+      "score": {
+        "active_only": -4,
+        "dependencies": -3,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "214051": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Oakland",
+        "job": "214051",
+        "line": 52,
+        "page": 3,
+        "phase": "CON",
+        "plan_cost": 283716.0,
+        "scope": "Oakland MDOT M-1 M-1 (Woodward) NB at N of Forest Traffic signal installation 0.0 Traffic Safety",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2023
+      },
+      "edges": [],
+      "plan_class": "traffic_and_safety",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "214368": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Livingston",
+        "job": "214368",
+        "line": 52,
+        "page": 5,
+        "phase": "CON",
+        "plan_cost": 1278896.0,
+        "scope": "Livingston Livingston County W Grand River Ave At Cemetery Rd Intersection Construct Roundabout 0.9 Minor Widening",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2024
+      },
+      "edges": [],
+      "plan_class": "road_reconstruction",
+      "score": {
+        "active_only": -4,
+        "dependencies": -4,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "214411": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Wayne",
+        "job": "214411",
+        "line": 43,
+        "page": 5,
+        "phase": "CON",
+        "plan_cost": 3438000.0,
+        "scope": "Wayne Wayne County Southfield Rd Southfield Rd, Str.#12039 over Ecorse Creek, Bridge Replacement 0.0 Bridge Replacement",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2023
+      },
+      "edges": [],
+      "plan_class": "bridge",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "215725": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Wayne",
+        "job": "215725",
+        "line": 26,
+        "page": 6,
+        "phase": "CON",
+        "plan_cost": 1703836.0,
+        "scope": "Wayne Caniff St Caniff St. ( Joseph Campau Ave to Conant St.) Reconstruction 0.4 Reconstruction",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2024
+      },
+      "edges": [],
+      "plan_class": "road_reconstruction",
+      "score": {
+        "active_only": -4,
+        "dependencies": -4,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "215809": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Macomb",
+        "job": "215809",
+        "line": 22,
+        "page": 3,
+        "phase": "CON",
+        "plan_cost": 7500000.0,
+        "scope": "Macomb Macomb County Areawide 10 Mile Rd from Lorraine Ave west to Sherwood Road Reconstruction 1.1 Reconstruction",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2023
+      },
+      "edges": [],
+      "plan_class": "road_reconstruction",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "216501": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "St. Clair",
+        "job": "216501",
+        "line": 10,
+        "page": 4,
+        "phase": "CON",
+        "plan_cost": 172141.0,
+        "scope": "St. Clair MDOT I-94 Business Loop Lake State Railway Roadway approach and 0.0 Railroad",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2023
+      },
+      "edges": [],
+      "plan_class": "other",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "216634": {
+      "construction": {
+        "as_of": "2022-09-22",
+        "county": "Washtenaw",
+        "job": "216634",
+        "line": 54,
+        "page": 2,
+        "phase": "CON",
+        "plan_cost": null,
+        "scope": "Roadside",
+        "source": "wats-2022",
+        "status": "programmed",
+        "year": 2023
+      },
+      "edges": [],
+      "plan_class": "other",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "216924": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Macomb",
+        "job": "216924",
+        "line": 61,
+        "page": 5,
+        "phase": "CON",
+        "plan_cost": 395870.0,
+        "scope": "Macomb Macomb County 25 Mile Rd 25 Mile Rd and Broughton Rd; off Rd path New construction of non- 0.3 New Facilities",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2024
+      },
+      "edges": [],
+      "plan_class": "other",
+      "score": {
+        "active_only": -4,
+        "dependencies": -4,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "217033": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Macomb",
+        "job": "217033",
+        "line": 27,
+        "page": 3,
+        "phase": "CON",
+        "plan_cost": 8988577.0,
+        "scope": "Macomb, Monroe, Areawide I-75 N Four Structures Areawide Bridge Replacements 0.0 Bridge Replacement",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2023
+      },
+      "edges": [],
+      "plan_class": "bridge",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "217037": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Wayne",
+        "job": "217037",
+        "line": 46,
+        "page": 5,
+        "phase": "CON",
+        "plan_cost": 60000000.0,
+        "scope": "Wayne Wayne County Miller Rd Miller Rd and Rotunda Dr over Conrail and open Bridge Replacements 0.0 Bridge Replacement",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2023
+      },
+      "edges": [],
+      "plan_class": "bridge",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "217039": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Oakland",
+        "job": "217039",
+        "line": 57,
+        "page": 5,
+        "phase": "CON",
+        "plan_cost": 12630788.0,
+        "scope": "Oakland, MDOT Areawide Five Structures Areawide 0.0 Bridge Replacement",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2024
+      },
+      "edges": [],
+      "plan_class": "bridge",
+      "score": {
+        "active_only": -4,
+        "dependencies": -4,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "217599": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Monroe",
+        "job": "217599",
+        "line": 36,
+        "page": 3,
+        "phase": "CON",
+        "plan_cost": 31421.0,
+        "scope": "Monroe MDOT I-75 Connector over Norfolk Southern Railroad Railroad oversight 0.0 Bridge Miscellaneous",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2023
+      },
+      "edges": [],
+      "plan_class": "bridge",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "217636": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Wayne",
+        "job": "217636",
+        "line": 24,
+        "page": 5,
+        "phase": "CON",
+        "plan_cost": 472162.0,
+        "scope": "Wayne M-10 Spruce St Walkover Pedestrian Bridge Removal 0.0 Bridge Miscellaneous",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2023
+      },
+      "edges": [
+        {
+          "from": {
+            "as_of": "2022-12-02",
+            "county": "Wayne",
+            "job": "217636",
+            "line": 26,
+            "page": 5,
+            "phase": "PE",
+            "plan_cost": 24235.0,
+            "scope": "Wayne MDOT M-10 Spruce St Walkover Pedestrian Bridge Removal 0.0 Bridge Miscellaneous",
+            "source": "semcog-2022-12",
+            "status": "programmed",
+            "year": 2023
+          },
+          "relation": "design",
+          "to_job": "217636",
+          "to_phase": "CON"
+        },
+        {
+          "from": {
+            "as_of": "2022-12-02",
+            "county": "Wayne",
+            "job": "217636",
+            "line": 28,
+            "page": 5,
+            "phase": "PES",
+            "plan_cost": 43217.0,
+            "scope": "Wayne MDOT M-10 Spruce St Walkover Pedestrian Bridge Removal 0.0 Bridge Miscellaneous",
+            "source": "semcog-2022-12",
+            "status": "programmed",
+            "year": 2023
+          },
+          "relation": "structural_design",
+          "to_job": "217636",
+          "to_phase": "CON"
+        }
+      ],
+      "plan_class": "walking_and_cycling",
+      "score": {
+        "active_only": 0,
+        "dependencies": -1,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "217652": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Macomb",
+        "job": "217652",
+        "line": 64,
+        "page": 5,
+        "phase": "CON",
+        "plan_cost": 4000000.0,
+        "scope": "Macomb Macomb County 23 Mile Rd 23 Mile Rd from Gratiot Ave to Canadian Road Reconstruction 0.3 Reconstruction",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2024
+      },
+      "edges": [],
+      "plan_class": "road_reconstruction",
+      "score": {
+        "active_only": -4,
+        "dependencies": -4,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "217653": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Macomb",
+        "job": "217653",
+        "line": 67,
+        "page": 5,
+        "phase": "CON",
+        "plan_cost": 5500000.0,
+        "scope": "Macomb Macomb County Garfield Rd Garfield Rd from 14 Mile Rd north to 15 Mile Rd Road Reconstruction 1.0 Reconstruction",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2024
+      },
+      "edges": [],
+      "plan_class": "road_reconstruction",
+      "score": {
+        "active_only": -4,
+        "dependencies": -4,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "217702": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Macomb",
+        "job": "217702",
+        "line": 16,
+        "page": 3,
+        "phase": "CON",
+        "plan_cost": 733963.0,
+        "scope": "Macomb E 9 Mile Rd 9 Mile Rd from Tuscany Ave east to Kelly Rd Road Reconstruction 0.7 Reconstruction",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2023
+      },
+      "edges": [],
+      "plan_class": "road_reconstruction",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    }
+  },
+  "historical_archive_sha256": "ad194f7fbb44e6f7f741245855e4b043e5b265e94c4899704369fbe3e03e7c88",
+  "method_sha256": {
+    "../michigan-2015-backtest/road_replay.py": "3fac5fa30f7dad2af2848a5f78ac31dc97f374492b3cd901bcef16b047cae68d",
+    "../michigan-rolling-backtest/archive.py": "5fdd0d1988d1d9d61b003d2e3ecef7d5843b5e5d655b2626f6d2a9e339234d55",
+    "../michigan-rolling-backtest/replay.py": "f7c91fda2ef881880cd4b94ddad84dd8ecfaa253b792635fa0b21c5846920c53",
+    "PROTOCOL.md": "f287c7b664b0eb42852688c9c8a871c48ea41cc15693a33e4c3334bb5be42aee",
+    "acquire.py": "e47caae29fd894ea58aa3873f2ac831f1d176fefee6576d9900bb74b189dd8ef",
+    "dependency_replay.py": "da0ad7659ed76448ada154102939370f4dab04ad655379b4be28f1dec80068e3",
+    "phases.py": "cc331bfb25ad9849bbc61a82384112a0833e16a420bf6f3324ffd1a56760a916",
+    "sources.json": "e1dd750544027aa0e6e71a7ca79bd6e7583c676f5116772dabbe5377ed092a62"
+  },
+  "plan_sources": [
+    {
+      "as_of": "2022-09-22",
+      "file": "probe4",
+      "format": "wats",
+      "id": "wats-2022",
+      "layout_sha256": "91fb916bf599948ac769b9411bee0456e7d008d117bb1024574981fd5ce8468e",
+      "pages": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        28,
+        29,
+        30,
+        31
+      ],
+      "rows": 61,
+      "sha256": "43ea6ff26030b8536685f9446d68cb29130516e13fd5f795f7f490766f94c085",
+      "url": "https://www.miwats.org/s/WATS-Standard-TIP-2020-2023.pdf"
+    },
+    {
+      "as_of": "2022-12-02",
+      "file": "probe5",
+      "format": "semcog",
+      "id": "semcog-2022-12",
+      "layout_sha256": "634c2886ebb8e2cc7af32c6f33f46640651e467d91856c2e0887fdcc1d732c03",
+      "pages": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "rows": 52,
+      "sha256": "71b6c92010e7037a21ba230ae4bf24f8feb31aabc9bc839af6f8bb5521239507",
+      "url": "https://www.semcog.org/wp-content/uploads/2025/08/Fall22_AmendmentPackage.pdf"
+    }
+  ],
+  "review_slots": 9,
+  "statewide": {
+    "ads": 4212,
+    "class": "road_preservation",
+    "cost": 853909.605,
+    "weighted_counts": {
+      "bridge": 335.7536000000007,
+      "other": 163.55135999999993,
+      "road_preservation": 1350.174079999984,
+      "road_reconstruction": 250.91136000000077,
+      "traffic_and_safety": 195.80832000000012,
+      "walking_and_cycling": 203.6908800000004,
+      "water_and_drainage": 81.20064
+    }
+  },
+  "target": 2023
+}

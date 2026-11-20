@@ -1,0 +1,1410 @@
+{
+  "cutoff": "2024-12-31",
+  "forecasts": {
+    "127665": {
+      "construction": {
+        "as_of": "2024-05-03",
+        "county": "Wayne",
+        "job": "127665",
+        "line": 19,
+        "page": 8,
+        "phase": "CON",
+        "plan_cost": 10617480.0,
+        "scope": "Reconstruction Sidewalk extension/installation.",
+        "source": "semcog-2024-05",
+        "status": "programmed",
+        "year": 2026
+      },
+      "edges": [],
+      "plan_class": "road_reconstruction",
+      "score": {
+        "active_only": -4,
+        "dependencies": -4,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "129977": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Washtenaw",
+        "job": "129977",
+        "line": 59,
+        "page": 6,
+        "phase": "CON",
+        "plan_cost": 82942272.0,
+        "scope": "Washtenaw US-23 14 bridges on US-23 in Washtenaw County Bridge Replacement, Epoxy 0.0 Bridge Replacement",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2026
+      },
+      "edges": [],
+      "plan_class": "bridge",
+      "score": {
+        "active_only": -4,
+        "dependencies": -4,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "130035": {
+      "construction": {
+        "as_of": "2023-04-28",
+        "county": "Wayne",
+        "job": "130035",
+        "line": 14,
+        "page": 7,
+        "phase": "CON",
+        "plan_cost": 360000000.0,
+        "scope": "Wayne MDOT I-375 S. of I-75/I-375 interchange to Jefferson Ave. 3.362 Reconstruction",
+        "source": "semcog-2023-04",
+        "status": "programmed",
+        "year": 2025
+      },
+      "edges": [],
+      "plan_class": "road_reconstruction",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "132535": {
+      "construction": {
+        "as_of": "2024-12-06",
+        "county": "Oakland",
+        "job": "132535",
+        "line": 57,
+        "page": 7,
+        "phase": "CON",
+        "plan_cost": 23565072.0,
+        "scope": "Major Widening Widening, 5-lane to 6-lane Blvd",
+        "source": "semcog-2024-12",
+        "status": "programmed",
+        "year": 2025
+      },
+      "edges": [],
+      "plan_class": "road_reconstruction",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "200183": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Wayne",
+        "job": "200183",
+        "line": 42,
+        "page": 6,
+        "phase": "CON",
+        "plan_cost": 1391500.0,
+        "scope": "Wayne Livonia Newburgh Rd Newburgh Rd Road Reconstruction 0.5 Reconstruction",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2025
+      },
+      "edges": [],
+      "plan_class": "road_reconstruction",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "201581": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Wayne",
+        "job": "201581",
+        "line": 44,
+        "page": 6,
+        "phase": "CON",
+        "plan_cost": 2443469.0,
+        "scope": "Wayne MDOT M-3 (Randolph) M-3 (Randolph) at Larned, Congress, Lafayette, Signal Modernization with 0.0 Traffic Safety",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2025
+      },
+      "edges": [],
+      "plan_class": "traffic_and_safety",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "204085": {
+      "construction": {
+        "as_of": "2024-12-06",
+        "county": "Monroe",
+        "job": "204085",
+        "line": 59,
+        "page": 7,
+        "phase": "CON",
+        "plan_cost": 100660000.0,
+        "scope": "Reconstruction Reconstruct, culvert replacement",
+        "source": "semcog-2024-12",
+        "status": "programmed",
+        "year": 2025
+      },
+      "edges": [],
+      "plan_class": "road_reconstruction",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "208609": {
+      "construction": {
+        "as_of": "2024-05-03",
+        "county": "Wayne",
+        "job": "208609",
+        "line": 30,
+        "page": 8,
+        "phase": "CON",
+        "plan_cost": 170200000.0,
+        "scope": "Reconstruction Reconstruct",
+        "source": "semcog-2024-05",
+        "status": "programmed",
+        "year": 2025
+      },
+      "edges": [
+        {
+          "from": {
+            "as_of": "2022-12-02",
+            "county": "Wayne",
+            "job": "208609",
+            "line": 79,
+            "page": 4,
+            "phase": "ROW",
+            "plan_cost": 100000.0,
+            "scope": "Wayne MDOT I-94 Wayne Rd to Middlebelt Rd Reconstruct 3.1 Reconstruction",
+            "source": "semcog-2022-12",
+            "status": "programmed",
+            "year": 2023
+          },
+          "relation": "right_of_way",
+          "to_job": "208609",
+          "to_phase": "CON"
+        }
+      ],
+      "plan_class": "road_reconstruction",
+      "score": {
+        "active_only": 0,
+        "dependencies": 1,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "210044": {
+      "construction": {
+        "as_of": "2023-07-27",
+        "county": "Monroe",
+        "job": "210044",
+        "line": 80,
+        "page": 7,
+        "phase": "CON",
+        "plan_cost": 14000000.0,
+        "scope": "Road Capital Preventive Milling and single course overlay No",
+        "source": "semcog-2023-07",
+        "status": "programmed",
+        "year": 2025
+      },
+      "edges": [],
+      "plan_class": "road_preservation",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "210081": {
+      "construction": {
+        "as_of": "2024-05-03",
+        "county": "Oakland",
+        "job": "210081",
+        "line": 34,
+        "page": 8,
+        "phase": "CON",
+        "plan_cost": 17730000.0,
+        "scope": "Road Rehabilitation Milling and Two Course Asphalt Resurfacing",
+        "source": "semcog-2024-05",
+        "status": "programmed",
+        "year": 2026
+      },
+      "edges": [],
+      "plan_class": "road_preservation",
+      "score": {
+        "active_only": -4,
+        "dependencies": -4,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "210082": {
+      "construction": {
+        "as_of": "2023-07-27",
+        "county": "Macomb",
+        "job": "210082",
+        "line": 87,
+        "page": 7,
+        "phase": "CON",
+        "plan_cost": 13000000.0,
+        "scope": "Road Capital Preventive Milling and One Course Asphalt Overlay No",
+        "source": "semcog-2023-07",
+        "status": "programmed",
+        "year": 2025
+      },
+      "edges": [],
+      "plan_class": "road_preservation",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "210324": {
+      "construction": {
+        "as_of": "2023-07-27",
+        "county": "Washtenaw",
+        "job": "210324",
+        "line": 92,
+        "page": 7,
+        "phase": "CON",
+        "plan_cost": 65500000.0,
+        "scope": "Reconstruction Reconfigure roadway, assume 2 lanes in each direction, No",
+        "source": "semcog-2023-07",
+        "status": "programmed",
+        "year": 2025
+      },
+      "edges": [],
+      "plan_class": "road_reconstruction",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "211179": {
+      "construction": {
+        "as_of": "2023-07-27",
+        "county": "Macomb",
+        "job": "211179",
+        "line": 16,
+        "page": 8,
+        "phase": "CON",
+        "plan_cost": 14200000.0,
+        "scope": "Reconstruction add or reduce the number of lanes on Gratiot. The road No",
+        "source": "semcog-2023-07",
+        "status": "programmed",
+        "year": 2026
+      },
+      "edges": [
+        {
+          "from": {
+            "as_of": "2023-07-27",
+            "county": "Macomb",
+            "job": "211179",
+            "line": 113,
+            "page": 7,
+            "phase": "ROW",
+            "plan_cost": 100000.0,
+            "scope": "Reconstruction add or reduce the number of lanes on Gratiot. The road No",
+            "source": "semcog-2023-07",
+            "status": "programmed",
+            "year": 2025
+          },
+          "relation": "right_of_way",
+          "to_job": "211179",
+          "to_phase": "CON"
+        }
+      ],
+      "plan_class": "road_reconstruction",
+      "score": {
+        "active_only": -4,
+        "dependencies": -3,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "211921": {
+      "construction": {
+        "as_of": "2024-07-26",
+        "county": "Macomb",
+        "job": "211921",
+        "line": 16,
+        "page": 8,
+        "phase": "CON",
+        "plan_cost": 16500000.0,
+        "scope": "Reconstruction Romeo Plank and widen from 2 to 5 Lanes from",
+        "source": "semcog-2024-07",
+        "status": "programmed",
+        "year": 2025
+      },
+      "edges": [],
+      "plan_class": "road_reconstruction",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "213488": {
+      "construction": {
+        "as_of": "2024-12-06",
+        "county": "Monroe",
+        "job": "213488",
+        "line": 40,
+        "page": 7,
+        "phase": "CON",
+        "plan_cost": 69841408.0,
+        "scope": "Reconstruction Road Reconstruction",
+        "source": "semcog-2024-12",
+        "status": "programmed",
+        "year": 2026
+      },
+      "edges": [
+        {
+          "from": {
+            "as_of": "2022-12-02",
+            "county": "Monroe",
+            "job": "213488",
+            "line": 34,
+            "page": 3,
+            "phase": "PE",
+            "plan_cost": 2500000.0,
+            "scope": "Monroe MDOT School Rd to Ida Center Rd Road Reconstruction 4.2 Reconstruction",
+            "source": "semcog-2022-12",
+            "status": "programmed",
+            "year": 2023
+          },
+          "relation": "design",
+          "to_job": "213488",
+          "to_phase": "CON"
+        }
+      ],
+      "plan_class": "road_reconstruction",
+      "score": {
+        "active_only": -4,
+        "dependencies": -3,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "214269": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Wayne",
+        "job": "214269",
+        "line": 48,
+        "page": 6,
+        "phase": "CON",
+        "plan_cost": 25121751.0,
+        "scope": "Wayne MDOT I-75 Four bridges along I-75 in Detroit. Substructure Repair 0.0 Bridge Rehabilitation",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2025
+      },
+      "edges": [],
+      "plan_class": "bridge",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "214699": {
+      "construction": {
+        "as_of": "2024-12-06",
+        "county": "Washtenaw",
+        "job": "214699",
+        "line": 42,
+        "page": 7,
+        "phase": "CON",
+        "plan_cost": 1641000.0,
+        "scope": "Reconstruction Reconstruction",
+        "source": "semcog-2024-12",
+        "status": "programmed",
+        "year": 2026
+      },
+      "edges": [],
+      "plan_class": "road_reconstruction",
+      "score": {
+        "active_only": -4,
+        "dependencies": -4,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "217039": {
+      "construction": {
+        "as_of": "2024-05-03",
+        "county": "Livingston",
+        "job": "217039",
+        "line": 20,
+        "page": 9,
+        "phase": "CON",
+        "plan_cost": 6811392.0,
+        "scope": "Bridge Replacement Bridge Replacements $ -",
+        "source": "semcog-2024-05",
+        "status": "programmed",
+        "year": 2025
+      },
+      "edges": [
+        {
+          "from": {
+            "as_of": "2024-05-03",
+            "county": "Livingston",
+            "job": "217039",
+            "line": 23,
+            "page": 9,
+            "phase": "PE",
+            "plan_cost": 20000.0,
+            "scope": "Bridge Replacement Bridge Replacements $ -",
+            "source": "semcog-2024-05",
+            "status": "programmed",
+            "year": 2024
+          },
+          "relation": "design",
+          "to_job": "217039",
+          "to_phase": "CON"
+        }
+      ],
+      "plan_class": "bridge",
+      "score": {
+        "active_only": 0,
+        "dependencies": 1,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "217084": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Wayne",
+        "job": "217084",
+        "line": 40,
+        "page": 6,
+        "phase": "CON",
+        "plan_cost": 875140.0,
+        "scope": "Wayne Vreeland Rd Vreeland Rd Road Reconstruction 0.4 Reconstruction",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2025
+      },
+      "edges": [],
+      "plan_class": "road_reconstruction",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "217121": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Wayne",
+        "job": "217121",
+        "line": 67,
+        "page": 6,
+        "phase": "CON",
+        "plan_cost": 35853295.0,
+        "scope": "Wayne Various locations adjacent to the I-94 Mega I-94 Drain Agreement Costs 0.0 Environmental",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2026
+      },
+      "edges": [
+        {
+          "from": {
+            "as_of": "2022-12-02",
+            "county": "Wayne",
+            "job": "217121",
+            "line": 50,
+            "page": 6,
+            "phase": "PE",
+            "plan_cost": 1412881.0,
+            "scope": "Wayne MDOT I-94 W Various locations adjacent to the I-94 Mega I-94 Drain Agreement Costs 0.0 Environmental",
+            "source": "semcog-2022-12",
+            "status": "programmed",
+            "year": 2025
+          },
+          "relation": "design",
+          "to_job": "217121",
+          "to_phase": "CON"
+        },
+        {
+          "from": {
+            "as_of": "2022-12-02",
+            "county": "Wayne",
+            "job": "217121",
+            "line": 53,
+            "page": 6,
+            "phase": "ROW",
+            "plan_cost": 500000.0,
+            "scope": "Wayne I-94 W Various locations adjacent to the I-94 Mega I-94 Drain Agreement Costs 0.0 Environmental",
+            "source": "semcog-2022-12",
+            "status": "programmed",
+            "year": 2025
+          },
+          "relation": "right_of_way",
+          "to_job": "217121",
+          "to_phase": "CON"
+        }
+      ],
+      "plan_class": "other",
+      "score": {
+        "active_only": -4,
+        "dependencies": -3,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "217657": {
+      "construction": {
+        "as_of": "2022-12-02",
+        "county": "Macomb",
+        "job": "217657",
+        "line": 56,
+        "page": 6,
+        "phase": "CON",
+        "plan_cost": 1300000.0,
+        "scope": "Macomb Sugarbush Rd Sugarbush Rd from Callens Rd to Jefferson Road Reconstruction 0.8 Reconstruction",
+        "source": "semcog-2022-12",
+        "status": "programmed",
+        "year": 2026
+      },
+      "edges": [],
+      "plan_class": "road_reconstruction",
+      "score": {
+        "active_only": -4,
+        "dependencies": -4,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "217693": {
+      "construction": {
+        "as_of": "2023-04-28",
+        "county": "Macomb",
+        "job": "217693",
+        "line": 10,
+        "page": 8,
+        "phase": "CON",
+        "plan_cost": 3560023.0,
+        "scope": "Macomb Macomb County Utica Road Hayes Rd from River Ln-south to Utica-Utica Rd to 16 Road Rehabilitation & Bridge Deck Rehabilitation 0.443 Road Rehabilitation",
+        "source": "semcog-2023-04",
+        "status": "programmed",
+        "year": 2025
+      },
+      "edges": [],
+      "plan_class": "bridge",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "218427": {
+      "construction": {
+        "as_of": "2023-07-27",
+        "county": "Wayne",
+        "job": "218427",
+        "line": 33,
+        "page": 8,
+        "phase": "CON",
+        "plan_cost": 356070000.0,
+        "scope": "Reconstruction Construction extends from Conrail RR to Burns Street. The",
+        "source": "semcog-2023-07",
+        "status": "programmed",
+        "year": 2025
+      },
+      "edges": [],
+      "plan_class": "road_reconstruction",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "218445": {
+      "construction": {
+        "as_of": "2023-07-27",
+        "county": "Oakland",
+        "job": "218445",
+        "line": 39,
+        "page": 8,
+        "phase": "CON",
+        "plan_cost": 1840770.0,
+        "scope": "Road Rehabilitation 3R Road Project No",
+        "source": "semcog-2023-07",
+        "status": "programmed",
+        "year": 2026
+      },
+      "edges": [],
+      "plan_class": "road_preservation",
+      "score": {
+        "active_only": -4,
+        "dependencies": -4,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "218446": {
+      "construction": {
+        "as_of": "2024-12-06",
+        "county": "Oakland",
+        "job": "218446",
+        "line": 44,
+        "page": 7,
+        "phase": "CON",
+        "plan_cost": 8539000.0,
+        "scope": "Road Rehabilitation 3R Road Project",
+        "source": "semcog-2024-12",
+        "status": "programmed",
+        "year": 2026
+      },
+      "edges": [],
+      "plan_class": "road_preservation",
+      "score": {
+        "active_only": -4,
+        "dependencies": -4,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "218448": {
+      "construction": {
+        "as_of": "2023-07-27",
+        "county": "Oakland",
+        "job": "218448",
+        "line": 41,
+        "page": 8,
+        "phase": "CON",
+        "plan_cost": 3500000.0,
+        "scope": "Reconstruction 3R Road Project Yes",
+        "source": "semcog-2023-07",
+        "status": "programmed",
+        "year": 2026
+      },
+      "edges": [],
+      "plan_class": "road_reconstruction",
+      "score": {
+        "active_only": -4,
+        "dependencies": -4,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "218688": {
+      "construction": {
+        "as_of": "2023-07-27",
+        "county": "Wayne",
+        "job": "218688",
+        "line": 105,
+        "page": 8,
+        "phase": "CON",
+        "plan_cost": 4231930.0,
+        "scope": "Reconstruction to meet ADA standards, reconstruct inspected sewer No",
+        "source": "semcog-2023-07",
+        "status": "programmed",
+        "year": 2025
+      },
+      "edges": [],
+      "plan_class": "road_reconstruction",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "219052": {
+      "construction": {
+        "as_of": "2023-07-27",
+        "county": "Macomb",
+        "job": "219052",
+        "line": 23,
+        "page": 9,
+        "phase": "CON",
+        "plan_cost": 4184271.0,
+        "scope": "Road Rehabilitation Rehabilitation Yes",
+        "source": "semcog-2023-07",
+        "status": "programmed",
+        "year": 2025
+      },
+      "edges": [],
+      "plan_class": "road_preservation",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "219056": {
+      "construction": {
+        "as_of": "2023-07-27",
+        "county": "Macomb",
+        "job": "219056",
+        "line": 25,
+        "page": 9,
+        "phase": "CON",
+        "plan_cost": 7774030.0,
+        "scope": "Reconstruction Widening to add a 2 mile long center left turn lane No",
+        "source": "semcog-2023-07",
+        "status": "programmed",
+        "year": 2026
+      },
+      "edges": [],
+      "plan_class": "road_reconstruction",
+      "score": {
+        "active_only": -4,
+        "dependencies": -4,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "219312": {
+      "construction": {
+        "as_of": "2024-05-03",
+        "county": "Oakland",
+        "job": "219312",
+        "line": 42,
+        "page": 9,
+        "phase": "CON",
+        "plan_cost": 490000.0,
+        "scope": "New Facilities Wattles Road Sidewalk/Pathway",
+        "source": "semcog-2024-05",
+        "status": "programmed",
+        "year": 2025
+      },
+      "edges": [],
+      "plan_class": "walking_and_cycling",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "219313": {
+      "construction": {
+        "as_of": "2024-12-06",
+        "county": "Oakland",
+        "job": "219313",
+        "line": 46,
+        "page": 7,
+        "phase": "CON",
+        "plan_cost": 965000.0,
+        "scope": "Traffic Safety Conversion of existing four-way stop to a",
+        "source": "semcog-2024-12",
+        "status": "programmed",
+        "year": 2026
+      },
+      "edges": [],
+      "plan_class": "traffic_and_safety",
+      "score": {
+        "active_only": -4,
+        "dependencies": -4,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "219316": {
+      "construction": {
+        "as_of": "2024-05-03",
+        "county": "Wayne",
+        "job": "219316",
+        "line": 46,
+        "page": 9,
+        "phase": "CON",
+        "plan_cost": 625000.0,
+        "scope": "Air Quality Improvement Public EV Charging Stations",
+        "source": "semcog-2024-05",
+        "status": "programmed",
+        "year": 2026
+      },
+      "edges": [],
+      "plan_class": "other",
+      "score": {
+        "active_only": -4,
+        "dependencies": -4,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "219827": {
+      "construction": {
+        "as_of": "2024-05-03",
+        "county": "Wayne",
+        "job": "219827",
+        "line": 60,
+        "page": 9,
+        "phase": "CON",
+        "plan_cost": 2750800.0,
+        "scope": "Bridge Replacement Deck Replacement",
+        "source": "semcog-2024-05",
+        "status": "programmed",
+        "year": 2026
+      },
+      "edges": [
+        {
+          "from": {
+            "as_of": "2024-05-03",
+            "county": "Wayne",
+            "job": "219827",
+            "line": 66,
+            "page": 9,
+            "phase": "PE",
+            "plan_cost": 36263.0,
+            "scope": "Bridge Replacement Deck Replacement",
+            "source": "semcog-2024-05",
+            "status": "programmed",
+            "year": 2024
+          },
+          "relation": "design",
+          "to_job": "219827",
+          "to_phase": "CON"
+        },
+        {
+          "from": {
+            "as_of": "2024-05-03",
+            "county": "Wayne",
+            "job": "219827",
+            "line": 63,
+            "page": 9,
+            "phase": "PES",
+            "plan_cost": 248302.0,
+            "scope": "Bridge Replacement Deck Replacement",
+            "source": "semcog-2024-05",
+            "status": "programmed",
+            "year": 2024
+          },
+          "relation": "structural_design",
+          "to_job": "219827",
+          "to_phase": "CON"
+        }
+      ],
+      "plan_class": "bridge",
+      "score": {
+        "active_only": -4,
+        "dependencies": -3,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "220127": {
+      "construction": {
+        "as_of": "2024-05-03",
+        "county": "Wayne",
+        "job": "220127",
+        "line": 75,
+        "page": 9,
+        "phase": "CON",
+        "plan_cost": 745000.0,
+        "scope": "Traffic Safety New Roundabout Construction",
+        "source": "semcog-2024-05",
+        "status": "programmed",
+        "year": 2025
+      },
+      "edges": [],
+      "plan_class": "road_reconstruction",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "220156": {
+      "construction": {
+        "as_of": "2024-05-03",
+        "county": "St. Clair",
+        "job": "220156",
+        "line": 77,
+        "page": 9,
+        "phase": "CON",
+        "plan_cost": 420000.0,
+        "scope": "Traffic Safety New Roundabout Construction",
+        "source": "semcog-2024-05",
+        "status": "programmed",
+        "year": 2025
+      },
+      "edges": [],
+      "plan_class": "road_reconstruction",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "220238": {
+      "construction": {
+        "as_of": "2024-05-03",
+        "county": "Macomb",
+        "job": "220238",
+        "line": 80,
+        "page": 9,
+        "phase": "CON",
+        "plan_cost": 676808.0,
+        "scope": "New Facilities New non-motorized pathway",
+        "source": "semcog-2024-05",
+        "status": "programmed",
+        "year": 2025
+      },
+      "edges": [],
+      "plan_class": "walking_and_cycling",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "220321": {
+      "construction": {
+        "as_of": "2024-05-03",
+        "county": "Oakland",
+        "job": "220321",
+        "line": 83,
+        "page": 9,
+        "phase": "CON",
+        "plan_cost": 2603000.0,
+        "scope": "Bridge Replacement Bridge Replacement",
+        "source": "semcog-2024-05",
+        "status": "programmed",
+        "year": 2025
+      },
+      "edges": [],
+      "plan_class": "bridge",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "220323": {
+      "construction": {
+        "as_of": "2024-05-03",
+        "county": "Oakland",
+        "job": "220323",
+        "line": 86,
+        "page": 9,
+        "phase": "CON",
+        "plan_cost": 2946000.0,
+        "scope": "Bridge Replacement Bridge Replacement",
+        "source": "semcog-2024-05",
+        "status": "programmed",
+        "year": 2025
+      },
+      "edges": [],
+      "plan_class": "bridge",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "220548": {
+      "construction": {
+        "as_of": "2024-05-03",
+        "county": "Wayne",
+        "job": "220548",
+        "line": 89,
+        "page": 9,
+        "phase": "CON",
+        "plan_cost": 3965000.0,
+        "scope": "Bridge Replacement Bridge Replacement",
+        "source": "semcog-2024-05",
+        "status": "programmed",
+        "year": 2026
+      },
+      "edges": [],
+      "plan_class": "bridge",
+      "score": {
+        "active_only": -4,
+        "dependencies": -4,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "220549": {
+      "construction": {
+        "as_of": "2024-05-03",
+        "county": "Macomb",
+        "job": "220549",
+        "line": 92,
+        "page": 9,
+        "phase": "CON",
+        "plan_cost": 1857000.0,
+        "scope": "Bridge Replacement Bridge Replacement",
+        "source": "semcog-2024-05",
+        "status": "programmed",
+        "year": 2026
+      },
+      "edges": [],
+      "plan_class": "bridge",
+      "score": {
+        "active_only": -4,
+        "dependencies": -4,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "220551": {
+      "construction": {
+        "as_of": "2024-05-03",
+        "county": "Wayne",
+        "job": "220551",
+        "line": 95,
+        "page": 9,
+        "phase": "CON",
+        "plan_cost": 2045000.0,
+        "scope": "Bridge Replacement Bridge Replacement",
+        "source": "semcog-2024-05",
+        "status": "programmed",
+        "year": 2026
+      },
+      "edges": [],
+      "plan_class": "bridge",
+      "score": {
+        "active_only": -4,
+        "dependencies": -4,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "220552": {
+      "construction": {
+        "as_of": "2024-05-03",
+        "county": "St. Clair",
+        "job": "220552",
+        "line": 98,
+        "page": 9,
+        "phase": "CON",
+        "plan_cost": 1859000.0,
+        "scope": "Bridge Replacement Bridge Replacement",
+        "source": "semcog-2024-05",
+        "status": "programmed",
+        "year": 2026
+      },
+      "edges": [],
+      "plan_class": "bridge",
+      "score": {
+        "active_only": -4,
+        "dependencies": -4,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "220553": {
+      "construction": {
+        "as_of": "2024-05-03",
+        "county": "Macomb",
+        "job": "220553",
+        "line": 8,
+        "page": 10,
+        "phase": "CON",
+        "plan_cost": 5120000.0,
+        "scope": "Bridge Replacement Bridge Replacement",
+        "source": "semcog-2024-05",
+        "status": "programmed",
+        "year": 2026
+      },
+      "edges": [],
+      "plan_class": "bridge",
+      "score": {
+        "active_only": -4,
+        "dependencies": -4,
+        "plan": -4,
+        "statewide": 0
+      }
+    },
+    "220567": {
+      "construction": {
+        "as_of": "2024-05-03",
+        "county": "Oakland",
+        "job": "220567",
+        "line": 11,
+        "page": 10,
+        "phase": "CON",
+        "plan_cost": 1853750.0,
+        "scope": "Bridge Replacement Bridge Replacement",
+        "source": "semcog-2024-05",
+        "status": "programmed",
+        "year": 2025
+      },
+      "edges": [],
+      "plan_class": "bridge",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "220743": {
+      "construction": {
+        "as_of": "2024-05-03",
+        "county": "Macomb",
+        "job": "220743",
+        "line": 24,
+        "page": 10,
+        "phase": "CON",
+        "plan_cost": 900000.0,
+        "scope": "Air Quality Improvement City of Roseville EV Charging Stations",
+        "source": "semcog-2024-05",
+        "status": "programmed",
+        "year": 2025
+      },
+      "edges": [],
+      "plan_class": "other",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "220843": {
+      "construction": {
+        "as_of": "2024-05-03",
+        "county": "Monroe",
+        "job": "220843",
+        "line": 35,
+        "page": 10,
+        "phase": "CON",
+        "plan_cost": 943000.0,
+        "scope": "Road Capital Preventive HMA Mill and Fill",
+        "source": "semcog-2024-05",
+        "status": "programmed",
+        "year": 2025
+      },
+      "edges": [],
+      "plan_class": "road_preservation",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    },
+    "221845": {
+      "construction": {
+        "as_of": "2024-12-06",
+        "county": "Wayne",
+        "job": "221845",
+        "line": 61,
+        "page": 7,
+        "phase": "CON",
+        "plan_cost": 7606630.0,
+        "scope": "Reconstruction Reconstruction with concrete pavement",
+        "source": "semcog-2024-12",
+        "status": "programmed",
+        "year": 2025
+      },
+      "edges": [],
+      "plan_class": "road_reconstruction",
+      "score": {
+        "active_only": 0,
+        "dependencies": 0,
+        "plan": 0,
+        "statewide": 0
+      }
+    }
+  },
+  "historical_archive_sha256": "49db7ae4c268ec94e7ca9ce2cfe8e99835a40c7f06ebab6e8b2a2a5a495dd61e",
+  "method_sha256": {
+    "../michigan-2015-backtest/road_replay.py": "3fac5fa30f7dad2af2848a5f78ac31dc97f374492b3cd901bcef16b047cae68d",
+    "../michigan-rolling-backtest/archive.py": "5fdd0d1988d1d9d61b003d2e3ecef7d5843b5e5d655b2626f6d2a9e339234d55",
+    "../michigan-rolling-backtest/replay.py": "f7c91fda2ef881880cd4b94ddad84dd8ecfaa253b792635fa0b21c5846920c53",
+    "PROTOCOL.md": "f287c7b664b0eb42852688c9c8a871c48ea41cc15693a33e4c3334bb5be42aee",
+    "acquire.py": "e47caae29fd894ea58aa3873f2ac831f1d176fefee6576d9900bb74b189dd8ef",
+    "dependency_replay.py": "da0ad7659ed76448ada154102939370f4dab04ad655379b4be28f1dec80068e3",
+    "phases.py": "cc331bfb25ad9849bbc61a82384112a0833e16a420bf6f3324ffd1a56760a916",
+    "sources.json": "e1dd750544027aa0e6e71a7ca79bd6e7583c676f5116772dabbe5377ed092a62"
+  },
+  "plan_sources": [
+    {
+      "as_of": "2022-09-22",
+      "file": "probe4",
+      "format": "wats",
+      "id": "wats-2022",
+      "layout_sha256": "91fb916bf599948ac769b9411bee0456e7d008d117bb1024574981fd5ce8468e",
+      "pages": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        28,
+        29,
+        30,
+        31
+      ],
+      "rows": 61,
+      "sha256": "43ea6ff26030b8536685f9446d68cb29130516e13fd5f795f7f490766f94c085",
+      "url": "https://www.miwats.org/s/WATS-Standard-TIP-2020-2023.pdf"
+    },
+    {
+      "as_of": "2022-12-02",
+      "file": "probe5",
+      "format": "semcog",
+      "id": "semcog-2022-12",
+      "layout_sha256": "634c2886ebb8e2cc7af32c6f33f46640651e467d91856c2e0887fdcc1d732c03",
+      "pages": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "rows": 52,
+      "sha256": "71b6c92010e7037a21ba230ae4bf24f8feb31aabc9bc839af6f8bb5521239507",
+      "url": "https://www.semcog.org/wp-content/uploads/2025/08/Fall22_AmendmentPackage.pdf"
+    },
+    {
+      "as_of": "2023-02-24",
+      "file": "February2023",
+      "format": "semcog",
+      "id": "semcog-2023-02",
+      "layout_sha256": "638923881c951148ff083ed702bff2fe1091a5578c737c78b73b98a2f90b4171",
+      "pages": [
+        5
+      ],
+      "rows": 1,
+      "sha256": "e37b44223cec3dc5980ecc080176e796396e925b602a7b6d513a226ae3bb7fdd",
+      "url": "https://www.semcog.org/wp-content/uploads/2025/08/February2023SpecialAmendmentPackage.pdf"
+    },
+    {
+      "as_of": "2023-04-28",
+      "file": "April2023",
+      "format": "semcog",
+      "id": "semcog-2023-04",
+      "layout_sha256": "d2660b1b034e1017a646329bdff1fa4f43160b234b0fcfbeea5319b1ace1a28e",
+      "pages": [
+        7,
+        8
+      ],
+      "rows": 14,
+      "sha256": "e9d1257b6e83c6e8d753856ddb9ba8b2e9c6786385d97ff5931c976bc83b2c49",
+      "url": "https://www.semcog.org/wp-content/uploads/2025/08/CombinedSpring23AmendmentPackage.pdf"
+    },
+    {
+      "as_of": "2023-07-27",
+      "file": "July2023",
+      "format": "semcog",
+      "id": "semcog-2023-07",
+      "layout_sha256": "9a84bcb3af9e3c4da44a8a4550247997f1a966e37bcfa7f1c73468fa70bc416c",
+      "pages": [
+        7,
+        8,
+        9
+      ],
+      "rows": 33,
+      "sha256": "767d668b27c8472dadf96d614d23fc4338a483ba55ea7609d8ab03e12b5868e3",
+      "url": "https://www.semcog.org/wp-content/uploads/2025/08/Summer2023AmendmenttotheFY2023-2026TransportationImprovementProgram.pdf"
+    },
+    {
+      "as_of": "2023-12-01",
+      "file": "December2023",
+      "format": "semcog",
+      "id": "semcog-2023-12",
+      "layout_sha256": "7fefcc70f886c32b1cc592dff22d9faa81d03dccd3cc018656c2995e0848a5cd",
+      "pages": [
+        7
+      ],
+      "rows": 9,
+      "sha256": "53bbbd6bdaa770d2fe7261dcd952da1871663a4814280cda4a4c5fc81925fdc7",
+      "url": "https://www.semcog.org/wp-content/uploads/2025/08/00_Fall2023TIPAmendmentPackage.pdf"
+    },
+    {
+      "as_of": "2024-05-03",
+      "file": "May2024",
+      "format": "semcog",
+      "id": "semcog-2024-05",
+      "layout_sha256": "9eb5c409fdb097698251deadf7f3c7c20de126cc66974238c8afe91f5e952cce",
+      "pages": [
+        8,
+        9,
+        10
+      ],
+      "rows": 56,
+      "sha256": "dab5abc6dce8690eb2be42fe55dc7c567afd15f6d13d46e5519064e0e10ad1e8",
+      "url": "https://www.semcog.org/wp-content/uploads/2025/08/2326TIPAmendment24-2_FilesCombined.pdf"
+    },
+    {
+      "as_of": "2024-07-26",
+      "file": "July2024",
+      "format": "semcog",
+      "id": "semcog-2024-07",
+      "layout_sha256": "2e3a850ecdb13a2d0126ebf28145837b96c10b30ea8e0ddf226a2dad419c6745",
+      "pages": [
+        8
+      ],
+      "rows": 6,
+      "sha256": "3955aeb150c5f328642c575b7d6df481b9b6db444ae53de95ad05f376f94e8b5",
+      "url": "https://www.semcog.org/wp-content/uploads/2025/09/00-FY-2326-TIP-Amendment24-3-Full-Package.pdf"
+    },
+    {
+      "as_of": "2024-12-06",
+      "file": "December2024",
+      "format": "semcog",
+      "id": "semcog-2024-12",
+      "layout_sha256": "2043ce3e48e421a661cc25bba4cca9fd9d8229b277b6e690271b4dfac6ddc425",
+      "pages": [
+        7
+      ],
+      "rows": 10,
+      "sha256": "07f8bee01188e620315d02ea7b6af1fcae1c3fcf6101c9e9414ab258cd9ed6f9",
+      "url": "https://www.semcog.org/wp-content/uploads/2025/08/Amendment24-5PACKAGE.pdf"
+    }
+  ],
+  "review_slots": 12,
+  "statewide": {
+    "ads": 4116,
+    "class": "road_preservation",
+    "cost": 974268.71,
+    "weighted_counts": {
+      "bridge": 364.94144,
+      "other": 134.70687999999996,
+      "road_preservation": 1232.0809599999845,
+      "road_reconstruction": 270.86016000000075,
+      "traffic_and_safety": 201.06624000000033,
+      "walking_and_cycling": 185.92448000000024,
+      "water_and_drainage": 64.48064
+    }
+  },
+  "target": 2025
+}
