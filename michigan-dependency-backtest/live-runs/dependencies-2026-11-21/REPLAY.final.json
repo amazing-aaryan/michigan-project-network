@@ -1,0 +1,6099 @@
+{
+  "archive_ad_coverage": {
+    "2017 missing_or_invalid": 1,
+    "2017 parsed": 27,
+    "2018 parsed": 32,
+    "2019 parsed": 31,
+    "2020 parsed": 28,
+    "2021 parsed": 25,
+    "2022 no_parseable_rows": 1,
+    "2022 parsed": 24,
+    "2023 parsed": 23,
+    "2024 parsed": 26,
+    "2025 parsed": 23
+  },
+  "archive_ad_rows": 6775,
+  "budget_per_origin": 5,
+  "candidate_projects": 565,
+  "cases": [
+    {
+      "first_hits": {
+        "flat": "2022-10-31",
+        "graph": "2022-10-31",
+        "plan": null
+      },
+      "id": "haggerty",
+      "jobs": [
+        "218321"
+      ],
+      "outcome": {
+        "basis": "dated county solicitation notice",
+        "day": "2023-04-20",
+        "id": "wayne:37-23-085",
+        "url": "https://www.waynecountymi.gov/News/Executive/2023/Government-bid-opportunities-and-RFP"
+      },
+      "plan": {
+        "cost": 5728673.63,
+        "day": "2022-04-05",
+        "page": 1,
+        "quote": "Wayne County- Haggerty Road Project from Ecorse to Van Born",
+        "url": "https://cms9files.revize.com/vanburentwp/Document_Center/Agendas%20%26%20Minutes/Board%20Of%20Trustees/2022/WS%20Packet%204-5-22.pdf"
+      },
+      "plan_days_to_ad": 380,
+      "relation": 0,
+      "scope": "Haggerty Road reconstruction, Ecorse Road to Van Born Road",
+      "signal": {
+        "day": "2022-12-15",
+        "quote": "The reconstruction and widening of Haggerty Road from Ecorse Road to Van Born Road is therefore critical",
+        "url": "https://www.michigan.gov/whitmer/news/press-releases/2022/12/15/gov-whitmer-awards-grant-to-rebuild-haggerty-road"
+      },
+      "signal_days_to_ad": 126,
+      "upstream": "Our Next Energy battery manufacturing at the Ashley Capital site"
+    },
+    {
+      "first_hits": {
+        "flat": "2023-08-31",
+        "graph": "2023-07-31",
+        "plan": null
+      },
+      "id": "orion",
+      "jobs": [
+        "210745"
+      ],
+      "outcome": {
+        "basis": "printed Date Advertised",
+        "day": "2023-12-15",
+        "id": "63000-210745",
+        "page": 49,
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-01-05/ads.pdf"
+      },
+      "plan": {
+        "day": "2022-04-07",
+        "quote": "Brown / Giddings / Silverbell Roads - Jamm Road to M-24; Project No. 56261",
+        "url": "https://rcocweb.org/AgendaCenter/ViewFile/Minutes/_04072022-246"
+      },
+      "plan_days_to_ad": 617,
+      "relation": 0,
+      "scope": "Brown Road, Giddings Road and Silverbell Road rehabilitation and widening, Jamm Road to M-24",
+      "signal": {
+        "corroboration": "https://content.govdelivery.com/accounts/MIEOG/bulletins/3699e50",
+        "day": "2022-08-18",
+        "page": 3,
+        "quote": "the project will include the addition of a left-turn lane on Brown Road",
+        "url": "https://rcocweb.org/AgendaCenter/ViewFile/Minutes/_08182022-257"
+      },
+      "signal_days_to_ad": 484,
+      "upstream": "GM Orion Assembly electric truck conversion"
+    },
+    {
+      "first_hits": {
+        "flat": null,
+        "graph": "2023-08-31",
+        "plan": null
+      },
+      "id": "sault",
+      "jobs": [
+        "219367"
+      ],
+      "outcome": {
+        "basis": "city notice specifies first day specifications/bid forms were available",
+        "day": "2023-12-11",
+        "id": "sault:B-43-23",
+        "url": "https://go.boarddocs.com/mi/sault/Board.nsf/files/CZXQ2L66972B/%24file/RFP%20B-43-23.pdf"
+      },
+      "plan": {
+        "day": "2023-05-15",
+        "quote": "Ord Street will be extended to move the public Right of Way [ROW] north to meet Salmon Run Way",
+        "url": "https://www.saultcity.com/media/486"
+      },
+      "plan_days_to_ad": 210,
+      "relation": 0,
+      "scope": "Salmon Run Way extension, Ord Street extension and paving",
+      "signal": {
+        "day": "2023-08-08",
+        "quote": "They plan to use the reconstructed Carbide Dock for Great Lakes cruise ships and bulk cargo carriers, both of which require all-season roads",
+        "url": "https://content.govdelivery.com/accounts/MIEOG/bulletins/3699e50"
+      },
+      "signal_days_to_ad": 125,
+      "upstream": "Carbide Dock Port reconstruction"
+    },
+    {
+      "first_hits": {
+        "flat": null,
+        "graph": null,
+        "plan": null
+      },
+      "id": "marshall",
+      "jobs": [
+        "217737",
+        "218872",
+        "219004",
+        "219007"
+      ],
+      "outcome": {
+        "basis": "cover original issue for progressive design-build RFP",
+        "day": "2023-10-27",
+        "id": "mdot:Marshall-PDB",
+        "url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Business/Contractors/Innovative-Contracting/Marshall-Modernization/PDB_RFP.pdf?hash=C052105F32B7980F62EEBF2EE10C9B57&rev=80bcec798f8546359d46d3e8056b05d5"
+      },
+      "plan": {
+        "basis": "September-dated industry forum, conservatively dated month end",
+        "day": "2023-09-30",
+        "url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Business/Contractors/Innovative-Contracting/Marshall-Modernization/Industry-Workshop-Slides.pdf?hash=FB7DD4906DD5EC423362192A853AB313&rev=8ce7ab42cb2d4fc2b800d39899982e52"
+      },
+      "plan_days_to_ad": 27,
+      "relation": 0,
+      "scope": "Marshall Modernization progressive design-build roadway and interchanges package",
+      "signal": {
+        "corroboration": "https://www.michigan.gov/mdot/business/contractors/innovativecontracting/marshall-modernization",
+        "day": "2023-10-04",
+        "quote": "transportation improvements necessary for site preparation of the Marshall Megasite",
+        "url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Business/Contractors/Innovative-Contracting/Marshall-Modernization/Project-Info-Sheet.pdf?hash=CDC962C77A98A325560125EDF84C70E0&rev=4fd639d0a0c348578b4792be2006294d"
+      },
+      "signal_days_to_ad": 23,
+      "upstream": "Ford BlueOval Battery Park Michigan"
+    },
+    {
+      "first_hits": {
+        "flat": null,
+        "graph": null,
+        "plan": null
+      },
+      "id": "grayling",
+      "jobs": [],
+      "outcome": {
+        "basis": "county identifies the dated advertisement to bid",
+        "day": "2025-02-04",
+        "id": "crawford:industrial-drive-2025",
+        "url": "https://crawford-crc.com/2025/02/12/seasonal-bid/"
+      },
+      "plan": {
+        "day": "2025-01-28",
+        "quote": "will continue to advance in part through MSF approval",
+        "url": "https://www.michiganbusiness.org/press-releases/2025/01/700-new-jobs-in-health-care-mobility/"
+      },
+      "plan_days_to_ad": 7,
+      "relation": 0,
+      "scope": "Industrial Drive construction and reconstruction, Grayling city limit to Four Mile Road",
+      "signal": {
+        "corroboration": "https://content.govdelivery.com/accounts/MIDOT/bulletins/3cf7d6e",
+        "day": "2025-01-28",
+        "quote": "This road improvement will allow Saab Inc. the ability to move forward with their manufacturing facility.",
+        "url": "https://www.michiganbusiness.org/press-releases/2025/01/700-new-jobs-in-health-care-mobility/"
+      },
+      "signal_days_to_ad": 7,
+      "upstream": "Saab Grayling manufacturing facility"
+    },
+    {
+      "id": "detroit-i94",
+      "jobs": [],
+      "outcome": null,
+      "plan": {
+        "basis": "meeting month, conservatively dated month end",
+        "construction_year": 2028,
+        "day": "2025-10-31",
+        "url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Projects-Studies/I-Route/I-94-Modernization-Detroit/NAC/Meeting-summary-October-2025.pdf?hash=71986D09943A28E703C27161F22D01DE&rev=ad8ff1f49b27454c8e0b59bdf2dd62b7"
+      },
+      "relation": 1,
+      "scope": "I-94 Detroit Package 1 freeway, service drive and bridge reconstruction, Burns to Barrett",
+      "signal": {
+        "day": "2025-10-31",
+        "page": 4,
+        "quote": "were designed to accommodate the new freeway improvements",
+        "url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Projects-Studies/I-Route/I-94-Modernization-Detroit/Newsletters/Oct-2025.pdf?hash=D8529FD3DC4363731F549FB4DFC4DFB5&rev=258542a229b34416b39a06e5803b1e75"
+      },
+      "upstream": "MDOT I-94 advanced bridge replacements"
+    }
+  ],
+  "comparisons": {
+    "flat": {
+      "control_only": [],
+      "earlier": 1,
+      "graph_only": [
+        "sault:B-43-23"
+      ],
+      "later": 0,
+      "median_paired_lead_gain_days": 0.0,
+      "paired_lead_gain_days": {
+        "38000-217024": 0,
+        "50000-202415": 0,
+        "50000-215809": 0,
+        "50000-217693": 0,
+        "58151-125868": 0,
+        "63000-205755": 0,
+        "63000-207705": 0,
+        "63000-210745": 31,
+        "63000-218191": 0,
+        "63000-220567": 0,
+        "63022-128563": 0,
+        "63102-200122": 0,
+        "77000-207707": 0,
+        "82000-133062": 0,
+        "82000-212704": 0,
+        "82000-217037": 0,
+        "82000-219011": 0,
+        "82024-113553": 0,
+        "82025-113126": 0,
+        "82123-129149": 0,
+        "82700-200121": 0,
+        "wayne:37-23-085": 0
+      },
+      "same": 21
+    },
+    "plan": {
+      "control_only": [
+        "41027-123922",
+        "50000-207178",
+        "63022-124103",
+        "63112-121505",
+        "63173-209677",
+        "81000-204889",
+        "82022-201225",
+        "82062-202534"
+      ],
+      "earlier": 2,
+      "graph_only": [
+        "38000-217024",
+        "50000-202415",
+        "50000-217693",
+        "63000-205755",
+        "63000-207705",
+        "63000-210745",
+        "63000-218191",
+        "63000-220567",
+        "63022-128563",
+        "77000-207707",
+        "82000-133062",
+        "82000-212704",
+        "82000-219011",
+        "82123-129149",
+        "sault:B-43-23",
+        "wayne:37-23-085"
+      ],
+      "later": 0,
+      "median_paired_lead_gain_days": 0,
+      "paired_lead_gain_days": {
+        "50000-215809": 153,
+        "58151-125868": 153,
+        "63102-200122": 0,
+        "82000-217037": 0,
+        "82024-113553": 0,
+        "82025-113126": 0,
+        "82700-200121": 0
+      },
+      "same": 5
+    }
+  },
+  "epochs": 25,
+  "folds": {
+    "2017-12-31": {
+      "fit": false,
+      "origins": [
+        "2018-01-31",
+        "2018-02-28",
+        "2018-03-31"
+      ],
+      "test_active_edge_instances": 0,
+      "test_edge_cases": [],
+      "test_edge_instances": 0,
+      "test_positive_edge_cases": [],
+      "train_months": 0,
+      "train_positive_contracts": 0,
+      "train_positive_edge_cases": [],
+      "trained_relations": []
+    },
+    "2018-03-31": {
+      "fit": false,
+      "origins": [
+        "2018-04-30",
+        "2018-05-31",
+        "2018-06-30"
+      ],
+      "test_active_edge_instances": 0,
+      "test_edge_cases": [],
+      "test_edge_instances": 0,
+      "test_positive_edge_cases": [],
+      "train_months": 0,
+      "train_positive_contracts": 0,
+      "train_positive_edge_cases": [],
+      "trained_relations": []
+    },
+    "2018-06-30": {
+      "fit": false,
+      "origins": [
+        "2018-07-31",
+        "2018-08-31",
+        "2018-09-30"
+      ],
+      "test_active_edge_instances": 0,
+      "test_edge_cases": [],
+      "test_edge_instances": 0,
+      "test_positive_edge_cases": [],
+      "train_months": 0,
+      "train_positive_contracts": 0,
+      "train_positive_edge_cases": [],
+      "trained_relations": []
+    },
+    "2018-09-30": {
+      "fit": false,
+      "origins": [
+        "2018-10-31",
+        "2018-11-30",
+        "2018-12-31"
+      ],
+      "test_active_edge_instances": 0,
+      "test_edge_cases": [],
+      "test_edge_instances": 0,
+      "test_positive_edge_cases": [],
+      "train_months": 3,
+      "train_positive_contracts": 1,
+      "train_positive_edge_cases": [],
+      "trained_relations": []
+    },
+    "2018-12-31": {
+      "fit": true,
+      "origins": [
+        "2019-01-31",
+        "2019-02-28",
+        "2019-03-31"
+      ],
+      "test_active_edge_instances": 0,
+      "test_edge_cases": [],
+      "test_edge_instances": 0,
+      "test_positive_edge_cases": [],
+      "train_months": 6,
+      "train_positive_contracts": 3,
+      "train_positive_edge_cases": [],
+      "trained_relations": []
+    },
+    "2019-03-31": {
+      "fit": true,
+      "origins": [
+        "2019-04-30",
+        "2019-05-31",
+        "2019-06-30"
+      ],
+      "test_active_edge_instances": 0,
+      "test_edge_cases": [],
+      "test_edge_instances": 0,
+      "test_positive_edge_cases": [],
+      "train_months": 9,
+      "train_positive_contracts": 6,
+      "train_positive_edge_cases": [],
+      "trained_relations": []
+    },
+    "2019-06-30": {
+      "fit": true,
+      "origins": [
+        "2019-07-31",
+        "2019-08-31",
+        "2019-09-30"
+      ],
+      "test_active_edge_instances": 0,
+      "test_edge_cases": [],
+      "test_edge_instances": 0,
+      "test_positive_edge_cases": [],
+      "train_months": 12,
+      "train_positive_contracts": 6,
+      "train_positive_edge_cases": [],
+      "trained_relations": []
+    },
+    "2019-09-30": {
+      "fit": true,
+      "origins": [
+        "2019-10-31",
+        "2019-11-30",
+        "2019-12-31"
+      ],
+      "test_active_edge_instances": 0,
+      "test_edge_cases": [],
+      "test_edge_instances": 0,
+      "test_positive_edge_cases": [],
+      "train_months": 13,
+      "train_positive_contracts": 6,
+      "train_positive_edge_cases": [],
+      "trained_relations": []
+    },
+    "2019-12-31": {
+      "fit": true,
+      "origins": [
+        "2020-01-31",
+        "2020-02-29",
+        "2020-03-31"
+      ],
+      "test_active_edge_instances": 0,
+      "test_edge_cases": [],
+      "test_edge_instances": 0,
+      "test_positive_edge_cases": [],
+      "train_months": 13,
+      "train_positive_contracts": 6,
+      "train_positive_edge_cases": [],
+      "trained_relations": []
+    },
+    "2020-03-31": {
+      "fit": true,
+      "origins": [
+        "2020-04-30",
+        "2020-05-31",
+        "2020-06-30"
+      ],
+      "test_active_edge_instances": 0,
+      "test_edge_cases": [],
+      "test_edge_instances": 0,
+      "test_positive_edge_cases": [],
+      "train_months": 13,
+      "train_positive_contracts": 6,
+      "train_positive_edge_cases": [],
+      "trained_relations": []
+    },
+    "2020-06-30": {
+      "fit": true,
+      "origins": [
+        "2020-07-31",
+        "2020-08-31",
+        "2020-09-30"
+      ],
+      "test_active_edge_instances": 0,
+      "test_edge_cases": [],
+      "test_edge_instances": 0,
+      "test_positive_edge_cases": [],
+      "train_months": 14,
+      "train_positive_contracts": 71,
+      "train_positive_edge_cases": [],
+      "trained_relations": []
+    },
+    "2020-09-30": {
+      "fit": true,
+      "origins": [
+        "2020-10-31",
+        "2020-11-30",
+        "2020-12-31"
+      ],
+      "test_active_edge_instances": 0,
+      "test_edge_cases": [],
+      "test_edge_instances": 0,
+      "test_positive_edge_cases": [],
+      "train_months": 17,
+      "train_positive_contracts": 90,
+      "train_positive_edge_cases": [],
+      "trained_relations": []
+    },
+    "2020-12-31": {
+      "fit": true,
+      "origins": [
+        "2021-01-31",
+        "2021-02-28",
+        "2021-03-31"
+      ],
+      "test_active_edge_instances": 0,
+      "test_edge_cases": [],
+      "test_edge_instances": 0,
+      "test_positive_edge_cases": [],
+      "train_months": 20,
+      "train_positive_contracts": 111,
+      "train_positive_edge_cases": [],
+      "trained_relations": []
+    },
+    "2021-03-31": {
+      "fit": true,
+      "origins": [
+        "2021-04-30",
+        "2021-05-31",
+        "2021-06-30"
+      ],
+      "test_active_edge_instances": 0,
+      "test_edge_cases": [],
+      "test_edge_instances": 0,
+      "test_positive_edge_cases": [],
+      "train_months": 23,
+      "train_positive_contracts": 148,
+      "train_positive_edge_cases": [],
+      "trained_relations": []
+    },
+    "2021-06-30": {
+      "fit": true,
+      "origins": [
+        "2021-07-31",
+        "2021-08-31",
+        "2021-09-30"
+      ],
+      "test_active_edge_instances": 0,
+      "test_edge_cases": [],
+      "test_edge_instances": 0,
+      "test_positive_edge_cases": [],
+      "train_months": 26,
+      "train_positive_contracts": 165,
+      "train_positive_edge_cases": [],
+      "trained_relations": []
+    },
+    "2021-09-30": {
+      "fit": true,
+      "origins": [
+        "2021-10-31",
+        "2021-11-30",
+        "2021-12-31"
+      ],
+      "test_active_edge_instances": 0,
+      "test_edge_cases": [],
+      "test_edge_instances": 0,
+      "test_positive_edge_cases": [],
+      "train_months": 29,
+      "train_positive_contracts": 169,
+      "train_positive_edge_cases": [],
+      "trained_relations": []
+    },
+    "2021-12-31": {
+      "fit": true,
+      "origins": [
+        "2022-01-31",
+        "2022-02-28",
+        "2022-03-31"
+      ],
+      "test_active_edge_instances": 0,
+      "test_edge_cases": [],
+      "test_edge_instances": 0,
+      "test_positive_edge_cases": [],
+      "train_months": 32,
+      "train_positive_contracts": 176,
+      "train_positive_edge_cases": [],
+      "trained_relations": []
+    },
+    "2022-03-31": {
+      "fit": true,
+      "origins": [
+        "2022-04-30",
+        "2022-05-31",
+        "2022-06-30"
+      ],
+      "test_active_edge_instances": 0,
+      "test_edge_cases": [],
+      "test_edge_instances": 0,
+      "test_positive_edge_cases": [],
+      "train_months": 35,
+      "train_positive_contracts": 181,
+      "train_positive_edge_cases": [],
+      "trained_relations": []
+    },
+    "2022-06-30": {
+      "fit": true,
+      "origins": [
+        "2022-07-31",
+        "2022-08-31",
+        "2022-09-30"
+      ],
+      "test_active_edge_instances": 0,
+      "test_edge_cases": [
+        "orion"
+      ],
+      "test_edge_instances": 2,
+      "test_positive_edge_cases": [],
+      "train_months": 38,
+      "train_positive_contracts": 207,
+      "train_positive_edge_cases": [],
+      "trained_relations": []
+    },
+    "2022-09-30": {
+      "fit": true,
+      "origins": [
+        "2022-10-31",
+        "2022-11-30",
+        "2022-12-31"
+      ],
+      "test_active_edge_instances": 0,
+      "test_edge_cases": [
+        "haggerty",
+        "orion"
+      ],
+      "test_edge_instances": 4,
+      "test_positive_edge_cases": [
+        "haggerty"
+      ],
+      "train_months": 41,
+      "train_positive_contracts": 214,
+      "train_positive_edge_cases": [],
+      "trained_relations": []
+    },
+    "2022-12-31": {
+      "fit": true,
+      "origins": [
+        "2023-01-31",
+        "2023-02-28",
+        "2023-03-31"
+      ],
+      "test_active_edge_instances": 0,
+      "test_edge_cases": [
+        "haggerty",
+        "orion"
+      ],
+      "test_edge_instances": 6,
+      "test_positive_edge_cases": [
+        "haggerty"
+      ],
+      "train_months": 44,
+      "train_positive_contracts": 217,
+      "train_positive_edge_cases": [],
+      "trained_relations": []
+    },
+    "2023-03-31": {
+      "fit": true,
+      "origins": [
+        "2023-04-30",
+        "2023-05-31",
+        "2023-06-30"
+      ],
+      "test_active_edge_instances": 0,
+      "test_edge_cases": [
+        "orion"
+      ],
+      "test_edge_instances": 3,
+      "test_positive_edge_cases": [
+        "orion"
+      ],
+      "train_months": 47,
+      "train_positive_contracts": 228,
+      "train_positive_edge_cases": [],
+      "trained_relations": []
+    },
+    "2023-06-30": {
+      "fit": true,
+      "origins": [
+        "2023-07-31",
+        "2023-08-31",
+        "2023-09-30"
+      ],
+      "test_active_edge_instances": 5,
+      "test_edge_cases": [
+        "orion",
+        "sault"
+      ],
+      "test_edge_instances": 5,
+      "test_positive_edge_cases": [
+        "orion",
+        "sault"
+      ],
+      "train_months": 50,
+      "train_positive_contracts": 244,
+      "train_positive_edge_cases": [
+        "haggerty"
+      ],
+      "trained_relations": [
+        0
+      ]
+    },
+    "2023-09-30": {
+      "fit": true,
+      "origins": [
+        "2023-10-31",
+        "2023-11-30",
+        "2023-12-31"
+      ],
+      "test_active_edge_instances": 4,
+      "test_edge_cases": [
+        "orion",
+        "sault"
+      ],
+      "test_edge_instances": 4,
+      "test_positive_edge_cases": [
+        "orion",
+        "sault"
+      ],
+      "train_months": 53,
+      "train_positive_contracts": 255,
+      "train_positive_edge_cases": [
+        "haggerty"
+      ],
+      "trained_relations": [
+        0
+      ]
+    },
+    "2023-12-31": {
+      "fit": true,
+      "origins": [
+        "2024-01-31",
+        "2024-02-29",
+        "2024-03-31"
+      ],
+      "test_active_edge_instances": 0,
+      "test_edge_cases": [],
+      "test_edge_instances": 0,
+      "test_positive_edge_cases": [],
+      "train_months": 56,
+      "train_positive_contracts": 264,
+      "train_positive_edge_cases": [
+        "haggerty",
+        "orion"
+      ],
+      "trained_relations": [
+        0
+      ]
+    },
+    "2024-03-31": {
+      "fit": true,
+      "origins": [
+        "2024-04-30",
+        "2024-05-31",
+        "2024-06-30"
+      ],
+      "test_active_edge_instances": 0,
+      "test_edge_cases": [],
+      "test_edge_instances": 0,
+      "test_positive_edge_cases": [],
+      "train_months": 59,
+      "train_positive_contracts": 266,
+      "train_positive_edge_cases": [
+        "haggerty",
+        "orion",
+        "sault"
+      ],
+      "trained_relations": [
+        0
+      ]
+    },
+    "2024-06-30": {
+      "fit": true,
+      "origins": [
+        "2024-07-31",
+        "2024-08-31",
+        "2024-09-30"
+      ],
+      "test_active_edge_instances": 0,
+      "test_edge_cases": [],
+      "test_edge_instances": 0,
+      "test_positive_edge_cases": [],
+      "train_months": 62,
+      "train_positive_contracts": 268,
+      "train_positive_edge_cases": [
+        "haggerty",
+        "orion",
+        "sault"
+      ],
+      "trained_relations": [
+        0
+      ]
+    },
+    "2024-09-30": {
+      "fit": true,
+      "origins": [
+        "2024-10-31",
+        "2024-11-30",
+        "2024-12-31"
+      ],
+      "test_active_edge_instances": 0,
+      "test_edge_cases": [],
+      "test_edge_instances": 0,
+      "test_positive_edge_cases": [],
+      "train_months": 65,
+      "train_positive_contracts": 272,
+      "train_positive_edge_cases": [
+        "haggerty",
+        "orion",
+        "sault"
+      ],
+      "trained_relations": [
+        0
+      ]
+    },
+    "2024-12-31": {
+      "fit": true,
+      "origins": [
+        "2025-01-31",
+        "2025-02-28",
+        "2025-03-31"
+      ],
+      "test_active_edge_instances": 1,
+      "test_edge_cases": [
+        "grayling"
+      ],
+      "test_edge_instances": 1,
+      "test_positive_edge_cases": [
+        "grayling"
+      ],
+      "train_months": 68,
+      "train_positive_contracts": 276,
+      "train_positive_edge_cases": [
+        "haggerty",
+        "orion",
+        "sault"
+      ],
+      "trained_relations": [
+        0
+      ]
+    },
+    "2025-03-31": {
+      "fit": true,
+      "origins": [
+        "2025-04-30",
+        "2025-05-31",
+        "2025-06-30"
+      ],
+      "test_active_edge_instances": 0,
+      "test_edge_cases": [],
+      "test_edge_instances": 0,
+      "test_positive_edge_cases": [],
+      "train_months": 71,
+      "train_positive_contracts": 277,
+      "train_positive_edge_cases": [
+        "haggerty",
+        "orion",
+        "sault"
+      ],
+      "trained_relations": [
+        0
+      ]
+    },
+    "2025-06-30": {
+      "fit": true,
+      "origins": [
+        "2025-07-31",
+        "2025-08-31",
+        "2025-09-30"
+      ],
+      "test_active_edge_instances": 0,
+      "test_edge_cases": [],
+      "test_edge_instances": 0,
+      "test_positive_edge_cases": [],
+      "train_months": 74,
+      "train_positive_contracts": 282,
+      "train_positive_edge_cases": [
+        "haggerty",
+        "orion",
+        "sault"
+      ],
+      "trained_relations": [
+        0
+      ]
+    },
+    "2025-09-30": {
+      "fit": true,
+      "origins": [
+        "2025-10-31",
+        "2025-11-30",
+        "2025-12-31"
+      ],
+      "test_active_edge_instances": 0,
+      "test_edge_cases": [
+        "detroit-i94"
+      ],
+      "test_edge_instances": 3,
+      "test_positive_edge_cases": [],
+      "train_months": 77,
+      "train_positive_contracts": 285,
+      "train_positive_edge_cases": [
+        "grayling",
+        "haggerty",
+        "orion",
+        "sault"
+      ],
+      "trained_relations": [
+        0
+      ]
+    }
+  },
+  "followup_2026_lettings": [
+    "2026-01-09",
+    "2026-01-14",
+    "2026-02-06",
+    "2026-03-06",
+    "2026-03-11",
+    "2026-04-03",
+    "2026-04-08",
+    "2026-05-01",
+    "2026-05-06",
+    "2026-06-05",
+    "2026-07-10",
+    "2026-07-24",
+    "2026-08-07"
+  ],
+  "historical_ad_receipts": [
+    {
+      "day": "2017-01-02",
+      "kind": "ads",
+      "rows": 0,
+      "status": "missing_or_invalid",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2017-01-02/ads.pdf"
+    },
+    {
+      "day": "2017-01-06",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 54,
+      "sha256": "7cfbfea0752f4507375810f006b550bd59ad0187a7086d4b18deb1998edb0ca8",
+      "status": "parsed",
+      "transcript_sha256": "998125a6c7c8b391ea6cafe6b3161abd77c043360288f3218d8be9112b9120c9",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2017-01-06/ads.pdf"
+    },
+    {
+      "day": "2017-01-11",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "2da867e598f42d2585804016d60c76f24dc6c6ae6dc04100d9137f3365f16a91",
+      "status": "parsed",
+      "transcript_sha256": "e367a7e996ae6125f04455b51d3cd0c779a488c28433642fabbedec3540ebaea",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2017-01-11/ads.pdf"
+    },
+    {
+      "day": "2017-01-13",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 2,
+      "sha256": "de69c9a76f924a40702b9c58e120a448daa53d32ce5431f904159add2e60f499",
+      "status": "parsed",
+      "transcript_sha256": "91d8f959a9adfee022b8eb75006c48908f17ea9e77ea059e03cd52caa78adb9b",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2017-01-13/ads.pdf"
+    },
+    {
+      "day": "2017-02-03",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 64,
+      "sha256": "4cf2129cd114bda93ca03554abfe87eb664887f1ac06341aa59dfb67c917f55c",
+      "status": "parsed",
+      "transcript_sha256": "c7e177faa544bbccbcf895487d889d7c51ed03523fcab8e31c945807ecaed3a0",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2017-02-03/ads.pdf"
+    },
+    {
+      "day": "2017-02-08",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 3,
+      "sha256": "6f83c861c4f4136db7aefa105321891b68b986ab5e817222dcbcf5cb297c3c52",
+      "status": "parsed",
+      "transcript_sha256": "a8e7e42138aea6ca1eb856bed6b3e144900aa065f6e451c0625c8cb73f333def",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2017-02-08/ads.pdf"
+    },
+    {
+      "day": "2017-03-03",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 77,
+      "sha256": "00b5a3ec13cbe547e4fbc477a0063256fef0a1bf5e64056102b11e15145f6eee",
+      "status": "parsed",
+      "transcript_sha256": "705f9e8c3721cc9551b79aa3168c60e69bff38d2f8cd7d2a3470c4217f70f76d",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2017-03-03/ads.pdf"
+    },
+    {
+      "day": "2017-03-08",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 4,
+      "sha256": "ea23ef374efcbf86a8d2d0f8961e61a62da559369bc59b86a9e0e0d2470214d7",
+      "status": "parsed",
+      "transcript_sha256": "6d95bafa5f4e9e709f8f3efda117ce0461e3994ccf9967ecac5f48593d66a2e0",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2017-03-08/ads.pdf"
+    },
+    {
+      "day": "2017-03-15",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 2,
+      "sha256": "9bdb539e9cbb05f070baed9e5ce794cec705a1432dcce394dec9c219abf64570",
+      "status": "parsed",
+      "transcript_sha256": "49c04252b3887c025b3ac921afcb74903c1e3e46ef9335277e030ec80d91127d",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2017-03-15/ads.pdf"
+    },
+    {
+      "day": "2017-04-07",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 73,
+      "sha256": "1628c2f82de2a59297de5bec6240a964c1f4090914ea658cd7b4832b80337783",
+      "status": "parsed",
+      "transcript_sha256": "b2845f0be7df1a651f46a3116eafe42bd1c6caa84c0d6849bac26af8822070ee",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2017-04-07/ads.pdf"
+    },
+    {
+      "day": "2017-04-12",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 2,
+      "sha256": "7f924d00cb128c03bccfc190ac6f22cad3d7ec350e40b28fd280ca5e94988a6a",
+      "status": "parsed",
+      "transcript_sha256": "e9649ccce8b16a28bf25667f1518896d10a5fd643dd7991bccea189d89a543f7",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2017-04-12/ads.pdf"
+    },
+    {
+      "day": "2017-05-05",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 71,
+      "sha256": "08d1e2324d7ef2b108a3019c35f126dc5bed1eab9a304ea15b31f868de7a3810",
+      "status": "parsed",
+      "transcript_sha256": "af0327bac2f4955faa1f9e5840c61512026249f58f31ac5497b3eae940e7125f",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2017-05-05/ads.pdf"
+    },
+    {
+      "day": "2017-05-10",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 3,
+      "sha256": "d0cd87358c2cd87b810f02b661e36d1a6ab6963f59d0d25b8c803e5eb170420c",
+      "status": "parsed",
+      "transcript_sha256": "4e94172767f31976dd4e61195ee80531df6f9b59a4b47557c680af88989a9f50",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2017-05-10/ads.pdf"
+    },
+    {
+      "day": "2017-06-02",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 73,
+      "sha256": "12e20aed6c21329c3143024198f50ddf960c0e3a934922d5b65b5db4d01acb32",
+      "status": "parsed",
+      "transcript_sha256": "c3a8b2a526c0f3c589fdb25a43b21eda71805d016ab276070b788b067df88ad8",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2017-06-02/ads.pdf"
+    },
+    {
+      "day": "2017-06-21",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "02fff2852273a48995174fa8cc39d1f0facadf813e9cecaf724f1d4c8d31f0ee",
+      "status": "parsed",
+      "transcript_sha256": "1c1eb5e7ef3099005dfa08ea29e4a2f9da42f6f7a7ec4906b823ca6af0cab5b8",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2017-06-21/ads.pdf"
+    },
+    {
+      "day": "2017-07-07",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 61,
+      "sha256": "9e5724018417b2570b12a6c723bc5b4e5496d2a8fe2044bd9152f424a731094b",
+      "status": "parsed",
+      "transcript_sha256": "e0e72cec5988343d7f20a6dc561e841ecb1650a6dc747cfb3e30b23546cb01a4",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2017-07-07/ads.pdf"
+    },
+    {
+      "day": "2017-07-12",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 2,
+      "sha256": "2c5eb69335a1ada13f45336273cd8cc3e5fabb5353c309724f6702ec42514c04",
+      "status": "parsed",
+      "transcript_sha256": "aff9831ecaf0385371b730733d199c82ad68bc95694c11c5297559a25459e520",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2017-07-12/ads.pdf"
+    },
+    {
+      "day": "2017-07-21",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "4afae00915250cc0f0dfa977e9f2e7f81a12f8b222cd34a45a9d7d0d450466fc",
+      "status": "parsed",
+      "transcript_sha256": "d06c01141fe9e3501a00230560a391a7e29231a81c76e8781e56b8644d080cb5",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2017-07-21/ads.pdf"
+    },
+    {
+      "day": "2017-08-04",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 63,
+      "sha256": "003e7173591195649b6d284c7b5029296d2e43ddb794a33de1607b8c36aa3012",
+      "status": "parsed",
+      "transcript_sha256": "c0e00c9eb002f22fc43c51c7e9f2f1a1ee2a9d34d8b0807e4ee6aa284ca2dca1",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2017-08-04/ads.pdf"
+    },
+    {
+      "day": "2017-09-01",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 19,
+      "sha256": "45b676813cc1268cc1f6a7d0041661f9fb041ea4909c838708e3610978115aca",
+      "status": "parsed",
+      "transcript_sha256": "c1f72891f47af60264561159fc0c94176d16773aa42770d4f4c141a35c2cdc8c",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2017-09-01/ads.pdf"
+    },
+    {
+      "day": "2017-09-06",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "4072db5fa78da8a632aa3ea39475af5c77269f74a224025cb00529c8d5c0ef3d",
+      "status": "parsed",
+      "transcript_sha256": "7aad16b3b0f2369221c7b1bf76cba672b629ea20525b7d6dd63faecb37d17730",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2017-09-06/ads.pdf"
+    },
+    {
+      "day": "2017-10-06",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 25,
+      "sha256": "488dd98b3e482e7e5213cbfc435ac46d1b63eeecd1ad3c8e87b8baa6f406d756",
+      "status": "parsed",
+      "transcript_sha256": "8d848f969d483c136407a36b0a6885fe6940b2db08cf7b7752e273906f229adb",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2017-10-06/ads.pdf"
+    },
+    {
+      "day": "2017-10-11",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "910c20aab6f90184830f81614e972a76067ed5039091dcf4dceee8ecf63053fb",
+      "status": "parsed",
+      "transcript_sha256": "75abdfb781b610579b001b62c225cf2ebfccb25550e1fe9676d2a3ab1b7e1f08",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2017-10-11/ads.pdf"
+    },
+    {
+      "day": "2017-11-03",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 58,
+      "sha256": "9eb60a6ada57c80c02ed156e4929f0745bf076a0aab2778317d5522b6ee929f6",
+      "status": "parsed",
+      "transcript_sha256": "6bf0b321ffb6ebe2e59c9cf21f4b8f44a5dbadd40cae878bc47532cbf0fcbe8f",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2017-11-03/ads.pdf"
+    },
+    {
+      "day": "2017-11-08",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 2,
+      "sha256": "8911328b014c43f6a35fc247de26ed2e81764dce756a4a75ad70cb0765d3bb5b",
+      "status": "parsed",
+      "transcript_sha256": "c6a9b84baa3594a1e02054552124295def0ce72e7b370d6b7fa13db3f8c245ec",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2017-11-08/ads.pdf"
+    },
+    {
+      "day": "2017-12-01",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 52,
+      "sha256": "767231cf54f261b00e4a6daff961ca209d3cd167e91365e6f8e6876e84b15ff3",
+      "status": "parsed",
+      "transcript_sha256": "32f6b43ab472b91bb2926c3b1fce885c9174c4583fb43bc11982aef123227737",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2017-12-01/ads.pdf"
+    },
+    {
+      "day": "2017-12-06",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "c7559db71af51e14923fc70f47315375d9075cc593f51fbe130413993d7ac758",
+      "status": "parsed",
+      "transcript_sha256": "fb43ebe0945db4abc52b7a4564c5e66287979ce68ff63b45e1045afe13f29bc3",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2017-12-06/ads.pdf"
+    },
+    {
+      "day": "2017-12-15",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 3,
+      "sha256": "3cbf076a040fe06a93fced0f91cff090ce02957e9d0525226e4c135a3363c7dd",
+      "status": "parsed",
+      "transcript_sha256": "d319fb3ffdbae6e25f0c94e31c2eaeb53676e6592f2686cac47c8ce84a9e255a",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2017-12-15/ads.pdf"
+    },
+    {
+      "day": "2018-01-05",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 50,
+      "sha256": "b1de7eb58947c807531ccfa649c2604d9d7b1b8ea8fcdc2b461b4c38778f1ced",
+      "status": "parsed",
+      "transcript_sha256": "cdf0a35dc93edf43a040a37c029c477a71fc4a52a3c5b14524d8bb35575b4891",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-01-05/ads.pdf"
+    },
+    {
+      "day": "2018-01-10",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "e1454b3297570733bfe69b2ffe73657ff4354e72e972c0cd421ad4d8e340ef6a",
+      "status": "parsed",
+      "transcript_sha256": "9da98d63383fa13a2cb4fe447a8978bd2ffe9dd6cd49a4f53efaebdccced143a",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-01-10/ads.pdf"
+    },
+    {
+      "day": "2018-02-02",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 73,
+      "sha256": "b8fb8f863e079c98eb02aa20bb9057a46f9f6db06ca415ccb32913c2631d7060",
+      "status": "parsed",
+      "transcript_sha256": "98f8ffd8628817ff02d7850efc6ca52a668814d92ea7e35d0ec3fe8ada59a6a2",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-02-02/ads.pdf"
+    },
+    {
+      "day": "2018-02-07",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 2,
+      "sha256": "d27cda21932e816fdbf3d6768eb2ce7043633fe475cfb6b5a2be052ef6ec129d",
+      "status": "parsed",
+      "transcript_sha256": "af2d443ad27c48fcb3135d2015ec9671274ad8b7a1368f76e0d3dd211957986c",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-02-07/ads.pdf"
+    },
+    {
+      "day": "2018-03-02",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 78,
+      "sha256": "3b897a979c3cc0d34df21a95d0c3bc7da8c848c541c00b99a857f5e30b795632",
+      "status": "parsed",
+      "transcript_sha256": "d7d1f72964fb98109d0dfef51b8b0fe1778d22c0b28f265ed9081d59b616709f",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-03-02/ads.pdf"
+    },
+    {
+      "day": "2018-03-07",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 3,
+      "sha256": "59a466fd3f05bdb114c68226cfc1baa868aeb20d30682108fee82db8b876b4a1",
+      "status": "parsed",
+      "transcript_sha256": "a58bbf780262600cd9cc99a319152205a17cef9d77a94364259ff9c6d38f2f98",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-03-07/ads.pdf"
+    },
+    {
+      "day": "2018-03-16",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 3,
+      "sha256": "15f06d944052cd94beb26ae3ca0c79116116b50ea782be29ff560d261ec1d712",
+      "status": "parsed",
+      "transcript_sha256": "b853d8b87d0c840acde2734ca7ab764c772bd53e532f125e50245a1c7a10c05f",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-03-16/ads.pdf"
+    },
+    {
+      "day": "2018-03-28",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "dcd9c43105f7ade1fecbcb201d28a4f6da80df9537ec4121ffd300c95bd7800e",
+      "status": "parsed",
+      "transcript_sha256": "9df40e99e1e0a5f226bbc53ea44685198216b0174964d9470cceade56cd4f754",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-03-28/ads.pdf"
+    },
+    {
+      "day": "2018-04-06",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 73,
+      "sha256": "777fee9d29a7405eb3f09273161cb81c93452d2214574a7bc27a4e5749280d00",
+      "status": "parsed",
+      "transcript_sha256": "5a789b1f5bf8164a84fe525d0fb5c05df04e62f00d25f48f9b8030de44eaca87",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-04-06/ads.pdf"
+    },
+    {
+      "day": "2018-04-11",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 3,
+      "sha256": "180c132672d564c1005745889b624608580f26b460dd7591d0bf7a226f618d06",
+      "status": "parsed",
+      "transcript_sha256": "3fd6cf408a5f3507ac7ab9bac183f23e172ed934700890d520b9eca8aa986ab3",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-04-11/ads.pdf"
+    },
+    {
+      "day": "2018-04-18",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 2,
+      "sha256": "136c6ee8e1da042f7426f0964ede0a4be3ebca0b4751efc8cd801de60a4c47df",
+      "status": "parsed",
+      "transcript_sha256": "ea0779c31fbd1aadadabe8d3354a75976a70bb878ca6703732aac1678a79f554",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-04-18/ads.pdf"
+    },
+    {
+      "day": "2018-05-04",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 89,
+      "sha256": "b90a21bcf69b3a253b602030cf20080035d14612cc9f33bddbedc247c9a85181",
+      "status": "parsed",
+      "transcript_sha256": "eeaffa1f8a720b085162c8eb63c856932784e3c21b11d1eabd57aae6ab19a82c",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-05-04/ads.pdf"
+    },
+    {
+      "day": "2018-05-09",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 3,
+      "sha256": "ad5d2ea2ae2fe69f4376c3c48612b1d93851fa58e1d1c7632012e0dc76d6acc7",
+      "status": "parsed",
+      "transcript_sha256": "c38bbcfc5e4092fea3f60b1019c9e87f213e5f5a8b962ef38ef03199cfb8b0f4",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-05-09/ads.pdf"
+    },
+    {
+      "day": "2018-05-18",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 4,
+      "sha256": "74e5ebf81897e5778ec266cabb2906d28b76da26012c476b268335f3f77dc7f7",
+      "status": "parsed",
+      "transcript_sha256": "eb2dd6f91632cee0db6eb61329b427c2d46e1714cb68516034ecad87cb7f8ad1",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-05-18/ads.pdf"
+    },
+    {
+      "day": "2018-06-01",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 99,
+      "sha256": "ca16d3f376eabf25ece9fbd93ecc7a6d856dadc7067e0df2567ba92444ce4c68",
+      "status": "parsed",
+      "transcript_sha256": "3fb40590a230aef3c7d0d7619836c7efce78ae00bc27369c4b3d302e7a5ebed6",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-06-01/ads.pdf"
+    },
+    {
+      "day": "2018-06-06",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "b910c77518c91c6279a7275442bbf4a5f20b40e727d0cba8a3fc21343138aa9c",
+      "status": "parsed",
+      "transcript_sha256": "8bdb97cb342c15240e39308adad5bba991801e13bd051bbf02a1201e1c1dd48d",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-06-06/ads.pdf"
+    },
+    {
+      "day": "2018-06-27",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "1554c600dcaa70b13a6e8d5f6cef24d4df01f26e11367ada50324cb4bfbe6896",
+      "status": "parsed",
+      "transcript_sha256": "ad65c3728219c1faf8aef06dfef7d7d71f41826fbb818c7e70fa75ac26357da2",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-06-27/ads.pdf"
+    },
+    {
+      "day": "2018-06-29",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 6,
+      "sha256": "a490650b371c27b0bca314c3f0eac6813c8f53604d270ff27ee489fb72e8948d",
+      "status": "parsed",
+      "transcript_sha256": "58222b276f16773d318af96a17f11d46a88f4c7a9c8c4701a594f1da13841d8a",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-06-29/ads.pdf"
+    },
+    {
+      "day": "2018-07-13",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 70,
+      "sha256": "f47606404260e76862d69fc1960dbf805f0a35d562f2af50643987af88b2d039",
+      "status": "parsed",
+      "transcript_sha256": "1d7215da2cdd30ec62c6c147d9a3694cf6fe511df8382b4c4af99a6921d6c3a2",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-07-13/ads.pdf"
+    },
+    {
+      "day": "2018-07-18",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 3,
+      "sha256": "0459593dc99de8990b4d661f96da03a540047ac16541169342fad8240a75c942",
+      "status": "parsed",
+      "transcript_sha256": "8fa05414618b86a0525071d8664de0f42e166bff7a6f78b99d446031e1173be1",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-07-18/ads.pdf"
+    },
+    {
+      "day": "2018-07-27",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "467a19c14874da4e64c6cb7db339d4def1c84f304c77b4c3f37c54b32a4419ea",
+      "status": "parsed",
+      "transcript_sha256": "de53e52ac7762c2fbd7ae2e9c9d578277267898b540cc57e42f1265ff3c91cab",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-07-27/ads.pdf"
+    },
+    {
+      "day": "2018-08-03",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 37,
+      "sha256": "b14872f616394052b8cf86d5a0fcbea2825a898fcb6b23ec2fabcd78441b8d54",
+      "status": "parsed",
+      "transcript_sha256": "43072259287d53e442be74b76a8848f1f112810a62ab21933488f31653f79c20",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-08-03/ads.pdf"
+    },
+    {
+      "day": "2018-08-08",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "e9b23c934e5a6355eec72fa2b1499398293d469a391a8cccaba3c844a4a7fd52",
+      "status": "parsed",
+      "transcript_sha256": "9d7cf46a4b3f241ac640f0c25fe089437b3b03f8bbdcb1d889b6f299fd42e6bf",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-08-08/ads.pdf"
+    },
+    {
+      "day": "2018-08-10",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "9d56960053a351b24e1c501df6d182021b8a86acabfe75b880e4c893c540eee2",
+      "status": "parsed",
+      "transcript_sha256": "a690baa3215df04c3e0f9938bf4e473536dde4525ab6cb4bc8ff6c3f41b3f13c",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-08-10/ads.pdf"
+    },
+    {
+      "day": "2018-08-16",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "e5b7322cc147900131a23056d65c03f0d4d6770ccb5dc0207dd113d499411975",
+      "status": "parsed",
+      "transcript_sha256": "7239695c6ff27572615f96b46f3eb6864fcc9186baf26b98ef2baa620d42384d",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-08-16/ads.pdf"
+    },
+    {
+      "day": "2018-09-07",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 25,
+      "sha256": "2b08e0556793926d6221634f41f8d082a2e2080396cdfec75663f62f1757e06a",
+      "status": "parsed",
+      "transcript_sha256": "46b8979a5b55c3a371adf3128323bc28ab813d44b7e4decb222b42fdf70baf73",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-09-07/ads.pdf"
+    },
+    {
+      "day": "2018-09-12",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "11635d032b7f58a5ba4071df868ac2712be336db99727184d8d0ea58591ee66a",
+      "status": "parsed",
+      "transcript_sha256": "204ff4a58de1b76c17174fa1204ed828b69305b67b3bc7e7698b61243598cb5f",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-09-12/ads.pdf"
+    },
+    {
+      "day": "2018-09-13",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "8f62047988afaa957b8963284520fcb351bcbc9476378d5640fa141614ed3d4b",
+      "status": "parsed",
+      "transcript_sha256": "0638e9c488893236ba7b473c8274e4ce572a9f886db18c3c4875e301644f5e68",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-09-13/ads.pdf"
+    },
+    {
+      "day": "2018-09-14",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "893b3efdf3111d185db239921fe92bae4d6575de1aa79faeca6916648f5963a8",
+      "status": "parsed",
+      "transcript_sha256": "9f51371b2a214987d5aa5c6c2decffb8a9e1c2f8a0ce822e8498ed6298b90d95",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-09-14/ads.pdf"
+    },
+    {
+      "day": "2018-10-05",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 26,
+      "sha256": "98a7fd92479476dfe77db6e38078e282db1de04e52a1bc34bb2f0ac47c831ac1",
+      "status": "parsed",
+      "transcript_sha256": "6a8e7e96bcbc84c74cf338d0e3287e3d34eb547d181baa7e86714fe8f5a57b15",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-10-05/ads.pdf"
+    },
+    {
+      "day": "2018-11-02",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 38,
+      "sha256": "b30b390e8cc176c97260be15cebd9679c9133104eb3217098d657369afe0e75e",
+      "status": "parsed",
+      "transcript_sha256": "8e7f9a582728b0e0f75b512c949bbda0145350c681965d080581336ae90bee58",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-11-02/ads.pdf"
+    },
+    {
+      "day": "2018-12-07",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 52,
+      "sha256": "cd79d192ddc0f1e0154c5abd9eb7c2379c0fd06ea901756ba7c8144975ea8576",
+      "status": "parsed",
+      "transcript_sha256": "d6e84171186a11bf6fb3116c49bf5b90583321f9a48f31a671e7cf6a0b423c82",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-12-07/ads.pdf"
+    },
+    {
+      "day": "2019-01-04",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 53,
+      "sha256": "caec545e4bfc7ea396c44b339541eefa0c173c9e603ca6ec9517c7494f27ba19",
+      "status": "parsed",
+      "transcript_sha256": "cf19fd250dff16f44767bfd578f0b32892c05b1123fd5d594fde2583049a5c54",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-01-04/ads.pdf"
+    },
+    {
+      "day": "2019-01-18",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "c10d10d16241be7b3e0c0fbbd614ae688b5538ff6486bba65affa3994a7257dc",
+      "status": "parsed",
+      "transcript_sha256": "381202c685078b88cb161d832f5437bf95295dc25d1ca1c1ae02efce7e799fd4",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-01-18/ads.pdf"
+    },
+    {
+      "day": "2019-02-01",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 74,
+      "sha256": "e6846b2d22df8e88eb892834c1ecfbf2497ee3658badddf173839c6aee57cc4f",
+      "status": "parsed",
+      "transcript_sha256": "084b63ecb2794c6328668a6b479364f0e186cf6ff1286aafdb3c9f128be4887c",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-02-01/ads.pdf"
+    },
+    {
+      "day": "2019-02-06",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 2,
+      "sha256": "8ee901c5ccda526033e08b0d2e3668dd5a6b9763528f91fe616440a9022335b8",
+      "status": "parsed",
+      "transcript_sha256": "d6493da3ebf6a1ad60a949569b4db84a021f3fed92432df9f7971417619988ab",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-02-06/ads.pdf"
+    },
+    {
+      "day": "2019-02-13",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 9,
+      "sha256": "31bd836f9b811e495fdeb14a99901a51f45570e7ed382b72dfb810de9fb73dc4",
+      "status": "parsed",
+      "transcript_sha256": "1bb5963650377310a2142d5155c3966544598504e9dce3eb18ed0cbea785d9c9",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-02-13/ads.pdf"
+    },
+    {
+      "day": "2019-02-15",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "59f9d9ea7fa471d980efa3f741943103f0287c52333eebaf0500d9ba519ecdce",
+      "status": "parsed",
+      "transcript_sha256": "4babbe928715389046c6f7508ce70dc46098b5213f3762cd366d65f1500cf48e",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-02-15/ads.pdf"
+    },
+    {
+      "day": "2019-03-01",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 80,
+      "sha256": "415e62cd84c045349cba0bc56ca01bcbf5cafba77716dfa277392eb92575bf89",
+      "status": "parsed",
+      "transcript_sha256": "4709330dfc0cf0c26056a48eb1553a6e039565da213849feed69916ab32edb26",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-03-01/ads.pdf"
+    },
+    {
+      "day": "2019-03-06",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "6ab0f2e0aa6fdd04745cc0d9994012428f7b68f6f693f37ed863e84a335f75f1",
+      "status": "parsed",
+      "transcript_sha256": "febcef388f661f4a0dd275d65cb94b189b9b5aa01c8ac01c2667384e7eb34335",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-03-06/ads.pdf"
+    },
+    {
+      "day": "2019-03-15",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 40,
+      "sha256": "539a745b812de8bae90feb0aeeb583f7321dd989ea3875a10bc00f60904936c5",
+      "status": "parsed",
+      "transcript_sha256": "c7026ae28d1b5914061a9583535831fbb4d44447ce55b55d61a57032910e37a7",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-03-15/ads.pdf"
+    },
+    {
+      "day": "2019-04-05",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 100,
+      "sha256": "5712c0c6acb9d4c622f93821a76d428018c7670649e0e3ea2a271cfa64f61b58",
+      "status": "parsed",
+      "transcript_sha256": "2af1d5c2672c83ea3f07f9ac0707eb1fe9c7bd8329f695bd8e65f3ed1c0bace0",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-04-05/ads.pdf"
+    },
+    {
+      "day": "2019-04-10",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "d50d33ebf018491a2f98bc3c68b8464052cb004930bd36b0d6dc9411b0305fc9",
+      "status": "parsed",
+      "transcript_sha256": "dae2c3fd124b94766233c29d373c0f064e8351058126ee4ed1919804aef9f43d",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-04-10/ads.pdf"
+    },
+    {
+      "day": "2019-04-19",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 4,
+      "sha256": "cd03f20031af8764fea1a066a9f32f151d764c0bdb0999241e241f5d6513a12d",
+      "status": "parsed",
+      "transcript_sha256": "4a8ff3c47515e1332e1f214de638040b9e303c90f3737d797833af95be41ffb1",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-04-19/ads.pdf"
+    },
+    {
+      "day": "2019-05-03",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 83,
+      "sha256": "ab81d2e1589845cd54254590fe144cecd913e02ec2deb960d792774947659121",
+      "status": "parsed",
+      "transcript_sha256": "003729feaa7ee24e614d9a19b73e6f5e0105475ec86d8973c97faba713314a72",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-05-03/ads.pdf"
+    },
+    {
+      "day": "2019-05-08",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 3,
+      "sha256": "04527c761dd9ffaec131ac56f726a378e097ccd201d1b13034d983037b24cb37",
+      "status": "parsed",
+      "transcript_sha256": "6357cdc24a52384bacbd7ab7176788f826cdc8c19dee25260e7bcbbeaa60fa46",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-05-08/ads.pdf"
+    },
+    {
+      "day": "2019-06-07",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 11,
+      "sha256": "51d9a7c80b44b9b705968831baa0f5eeb5cc04d70dd86b9985e8b48875c0b68f",
+      "status": "parsed",
+      "transcript_sha256": "37bcdce6bb78567cbe987c1687de3673e76d451a17345c4285e67b394b6e9614",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-06-07/ads.pdf"
+    },
+    {
+      "day": "2019-06-12",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 2,
+      "sha256": "fff9d67edd68b77e3302e2a12258547238c8957840828af065cf0440d944ae7d",
+      "status": "parsed",
+      "transcript_sha256": "26a7fcedb3a9ebda08c2adc9ede52a5cf9ec6d69739b09068dbcb1aced086478",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-06-12/ads.pdf"
+    },
+    {
+      "day": "2019-06-28",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 16,
+      "sha256": "f69ea4995578cd3d1d8c7cce483f7f87c311a22eabffca47312f58c58a696444",
+      "status": "parsed",
+      "transcript_sha256": "23d593dc0cae992fc6fded672b9a1f86d0def56e4df3613d9963e303eeb1db7c",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-06-28/ads.pdf"
+    },
+    {
+      "day": "2019-07-10",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "040fdb328cd1da268181b0c3f72383457201b5c499f63998cc4f23b169a7ec7e",
+      "status": "parsed",
+      "transcript_sha256": "bdcfe893fa5620c2c6e383e8dd5030f13441a6e3568bd17ebc1bafd00df8e2db",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-07-10/ads.pdf"
+    },
+    {
+      "day": "2019-07-12",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 41,
+      "sha256": "a4b23db93e1826e2b63ac12f593411e8e692272a2687461598bb36d050cc9a7d",
+      "status": "parsed",
+      "transcript_sha256": "85913f5304d12cdbe38900c8f9f1e9d40379da2f0285c2ebb831b59a61d102eb",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-07-12/ads.pdf"
+    },
+    {
+      "day": "2019-08-09",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 52,
+      "sha256": "f5314a65b6c413221325eebb399bf29f073ef8b90362934a7f121b2cd7b1b207",
+      "status": "parsed",
+      "transcript_sha256": "94a8afbc34798a8ccaff2a5cc40951b90c0e4bfd4bc9995859ea7019b9ce055e",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-08-09/ads.pdf"
+    },
+    {
+      "day": "2019-08-23",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "ae46f2ba3f55dda37e581bc630fee8585049f67a17217ec2551f676525bbaaa2",
+      "status": "parsed",
+      "transcript_sha256": "72593e88404fcc84f1b2eac25d7b30bf50471319a468d43a2e70866d042554f7",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-08-23/ads.pdf"
+    },
+    {
+      "day": "2019-09-06",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 26,
+      "sha256": "ef6edea48599e679c68073dde295f36ae60328113c0c76e0c9249d936ff189d2",
+      "status": "parsed",
+      "transcript_sha256": "8a6dcfdffe25e708732b8a8b8f7b2599e23f63de2bbdd094be1a6f419953ac7c",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-09-06/ads.pdf"
+    },
+    {
+      "day": "2019-09-20",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "7bfe1b94a70235ac534bfefd3adf90732fe9b91a53af874f824195f5a47dbf79",
+      "status": "parsed",
+      "transcript_sha256": "d2778e7909a21edfbf7e4889709b4ca4ed7b1226db232f931fa55da061f3c177",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-09-20/ads.pdf"
+    },
+    {
+      "day": "2019-10-04",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 49,
+      "sha256": "e96a8d84fea0b664db3cd473affa322a71e8d0fa1e59a4f208070ff778844dd8",
+      "status": "parsed",
+      "transcript_sha256": "87a3b29e0b5f8beb858505a6d9f334515ee1c4f4549828fd05c8db3ab8259971",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-10-04/ads.pdf"
+    },
+    {
+      "day": "2019-10-16",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "8a30631976dd94ecc4236824f274db3a35c9d959252b8f8d8bd2944ded952e56",
+      "status": "parsed",
+      "transcript_sha256": "7111da8f2d23e4dec9ed7eb070e3d4283d3fb2917119a65b0c5a79b399ee2753",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-10-16/ads.pdf"
+    },
+    {
+      "day": "2019-10-18",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 3,
+      "sha256": "5868bebdeb3053936eebe957e64e6c1409ed378cb560250ee5306df82b963133",
+      "status": "parsed",
+      "transcript_sha256": "3e7da732ef87ddd1bb869aeca21cbd66ac1876f08c90138a7187017042a0cb21",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-10-18/ads.pdf"
+    },
+    {
+      "day": "2019-10-25",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 2,
+      "sha256": "fd6837c01ba61fddf7051213f7815e0041b703db5a5a8ece8ecfc31382586239",
+      "status": "parsed",
+      "transcript_sha256": "126e7694b2c8d5d1d1a53946dc22c420b594f5807493e9dd585fdc283a628734",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-10-25/ads.pdf"
+    },
+    {
+      "day": "2019-11-01",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 66,
+      "sha256": "299e33c3d249c010f66b24fe4ebac844b4189b24238423f18c36af8bf7879a16",
+      "status": "parsed",
+      "transcript_sha256": "ffd30fa5fa0c2eaf1d65090b57fd67a6c1649565712b89061a4bd67bb7c5af18",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-11-01/ads.pdf"
+    },
+    {
+      "day": "2019-11-22",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 3,
+      "sha256": "7a4f61a95993e08ab000dd506505077ba44b8872ebe6cf91e7730204864bd34f",
+      "status": "parsed",
+      "transcript_sha256": "a02b36d0d9f1217ba114df3994ad6622236357e610f60d41d03ddeeee7d86d52",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-11-22/ads.pdf"
+    },
+    {
+      "day": "2019-12-06",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 70,
+      "sha256": "d02438bfb156f3a659abde5565da6ad89be01405d8531f12d3f135b6145d0bf8",
+      "status": "parsed",
+      "transcript_sha256": "f91f2dcbb6d60aec2d470297a4f0913df9421687db36399870325e9de5a88ced",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-12-06/ads.pdf"
+    },
+    {
+      "day": "2019-12-20",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 3,
+      "sha256": "733e0a4de1bb5fe0f95954b504d20ba25b66c104a7374534331f70c5c947ec74",
+      "status": "parsed",
+      "transcript_sha256": "8b1d14f4cde7793a1c9e3dc02b0f2cbfa00e91c8525aaedbb66b622b2c1e6ff0",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-12-20/ads.pdf"
+    },
+    {
+      "day": "2020-01-10",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 54,
+      "sha256": "10267fca933e061d2776cf264a828668103cb2154c23040c721158197fc86e31",
+      "status": "parsed",
+      "transcript_sha256": "60aba0be831f2e36f787e1232e29ae3c08eb18748c835ab9aec4e19af2f9507e",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-01-10/ads.pdf"
+    },
+    {
+      "day": "2020-01-15",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 2,
+      "sha256": "ed09fa75e0c5641e8f7271ef6250cb4fa1c8f4b88755d4d2a098400ed8c3a15e",
+      "status": "parsed",
+      "transcript_sha256": "68d662d27ad813fa4000954af5342bc96cd5815bb237db210c94a1fe97ab40f9",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-01-15/ads.pdf"
+    },
+    {
+      "day": "2020-02-07",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 79,
+      "sha256": "d541f221e53fbde1a7327f8493f28679131d335242d4259ce728993df460cf90",
+      "status": "parsed",
+      "transcript_sha256": "d190af113807c368a17c94f46decf8e5d9ad85b6d8a7e2845620c74b0dae8c45",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-02-07/ads.pdf"
+    },
+    {
+      "day": "2020-02-12",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "38db44f28dadeba600ac075a42506c9867a0a2bc90029fd4c80b589e7b3802b3",
+      "status": "parsed",
+      "transcript_sha256": "4c2701d50fdcd4d4481dff776d3a8651959ae4e250a937029acd04f5ce525de4",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-02-12/ads.pdf"
+    },
+    {
+      "day": "2020-02-21",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 5,
+      "sha256": "625a2bd990e94c8bd520d414879417f0d7950fcb09b6ea0d4038df0d24d8499f",
+      "status": "parsed",
+      "transcript_sha256": "c220599093ab65b176e9b854905e8cf5da490f5186607e0fddd1226b7ea60a5f",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-02-21/ads.pdf"
+    },
+    {
+      "day": "2020-03-06",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 88,
+      "sha256": "c963f9214e83834e286e4d2a68c8816a93e8edd4d025ffd9fd6c1826459da171",
+      "status": "parsed",
+      "transcript_sha256": "1615822f60d78dc57d967e33047c8763e5c2038d154974de4de0ed99a37fb538",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-03-06/ads.pdf"
+    },
+    {
+      "day": "2020-03-11",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "1d3f6b456bb70acf115c359428f5959f6c18df57c3affb28cb16eef6d2e8fc13",
+      "status": "parsed",
+      "transcript_sha256": "c6f14ceec7a76beb77c603d79487dd443d2be256d6d83c0d1366cebe7432beef",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-03-11/ads.pdf"
+    },
+    {
+      "day": "2020-03-20",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 5,
+      "sha256": "6313033f93d47aeb2eb4c5e533771a615a60323c74b172f96c8c96d550a787c7",
+      "status": "parsed",
+      "transcript_sha256": "c37f667f7454b427a235a504311002c0970ffcc957247bf146f21c9751037d4e",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-03-20/ads.pdf"
+    },
+    {
+      "day": "2020-04-03",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 93,
+      "sha256": "e3f2f346ecee2a3f4032a59c03e4489f97ca0109e3d6e0b8737180813e2e35f8",
+      "status": "parsed",
+      "transcript_sha256": "147b62897ede3c6a956d77d766cd6a59d7be59084360187ebdbecffdfb2dcd0e",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-04-03/ads.pdf"
+    },
+    {
+      "day": "2020-04-17",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "f92536326c27c383164757167ab33baf9be2a564235c02bb39bd172173dca5d5",
+      "status": "parsed",
+      "transcript_sha256": "4812e1b1ade029736eef3e77ca80150e990d35fb0a0a69fc5f2977f1fe8b9412",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-04-17/ads.pdf"
+    },
+    {
+      "day": "2020-04-24",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "6f1465edb7c3f6c851d26af29bedecbdda37f44e333e445f718340c10ce91d87",
+      "status": "parsed",
+      "transcript_sha256": "c71f61e26d7776c1fce1ef78e240d0498ad1368d3d57b0678108e3458b12906a",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-04-24/ads.pdf"
+    },
+    {
+      "day": "2020-05-01",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 69,
+      "sha256": "5aa9e9abc7ae279b904a23646782df966bd92de86f5f7462da4fc5a1f81b68d4",
+      "status": "parsed",
+      "transcript_sha256": "bfd1fd6572c6c1ef0715a8b49d4bb7e5f54184346e1eb2933de86a37006c98e8",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-05-01/ads.pdf"
+    },
+    {
+      "day": "2020-05-06",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 5,
+      "sha256": "24c7c4b36e7b2ccfb78e7f27e55ca2ba6ad1d951e517438b8adb299e2cacdf9c",
+      "status": "parsed",
+      "transcript_sha256": "3441ef5f0169d91695a9ff03dc0c314504da1aa957392226e146148da359eea1",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-05-06/ads.pdf"
+    },
+    {
+      "day": "2020-05-27",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "a471e9727358dad5bdc40902a1f4feeb1088a84293d6b024bdf96faa1771e2c6",
+      "status": "parsed",
+      "transcript_sha256": "0cda74b5955abd3240bf331e5043430810b19655c2ce446963a0d28f00a0220c",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-05-27/ads.pdf"
+    },
+    {
+      "day": "2020-06-05",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 57,
+      "sha256": "1da611424e6f3a4d9ab4b201650b6718f842f9d8cd27f33a7d42002f1373b9d9",
+      "status": "parsed",
+      "transcript_sha256": "bfe4ad09e03b7b9bc456432d50861cc10fa428756c02f6787b1622f851ff5dc0",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-06-05/ads.pdf"
+    },
+    {
+      "day": "2020-06-10",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "90c01ecdb5331a7d3ab9f7b09cbd6faedfc15b38ad12856907d1db95e19183e9",
+      "status": "parsed",
+      "transcript_sha256": "805e60a5d43ddb8578f0c1601cbea4d15baa8152130525b072be5fa3b4e6d1b5",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-06-10/ads.pdf"
+    },
+    {
+      "day": "2020-06-19",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 2,
+      "sha256": "5a73e42047973d3b191836e25bf8d37532ba8632218101577a62c1b6b6d662c8",
+      "status": "parsed",
+      "transcript_sha256": "177a554e97e6eca43df590cb96de1d03db8dc5d0d702797c4582b87ddd39bab2",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-06-19/ads.pdf"
+    },
+    {
+      "day": "2020-07-10",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 43,
+      "sha256": "7d71c62a5b29e6f181b5dcea6ffc5cd2495a4b0fc7c0166c14cf083408db2e46",
+      "status": "parsed",
+      "transcript_sha256": "b3ac0aeeb08363080cc81911127e8f8f254c218f585d55b3173a9a95bac02bf8",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-07-10/ads.pdf"
+    },
+    {
+      "day": "2020-07-24",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 2,
+      "sha256": "a2a273adc1d51d67481aec5ce7f82101f1e35a55742236b5d6fe625b58ab1887",
+      "status": "parsed",
+      "transcript_sha256": "01adcb7de1c29a34d3faf17233a68dbda2e14d98e2e9d283a3728f13889b24e6",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-07-24/ads.pdf"
+    },
+    {
+      "day": "2020-08-07",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 47,
+      "sha256": "94a33219c0bd97e58a447069d8b06bfc12018560d9b7e52525d371d0af3e21b3",
+      "status": "parsed",
+      "transcript_sha256": "dcc079e07b58b048e395ccc462b678be60044a61f15503d7b8527d65b6e4ae49",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-08-07/ads.pdf"
+    },
+    {
+      "day": "2020-09-04",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 41,
+      "sha256": "970b2183677a8fd635f0049329db6ff33630004481d5db377f28919e7e3306aa",
+      "status": "parsed",
+      "transcript_sha256": "07bdab3969572eda0290c8a8ec52f851db543ef0ba97641e7baf1bc1a5f8bf9a",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-09-04/ads.pdf"
+    },
+    {
+      "day": "2020-10-02",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 40,
+      "sha256": "30c9670fc52966e5da2475c00d4c27ea396658ea2056517438bb00cd1f78526c",
+      "status": "parsed",
+      "transcript_sha256": "caf021b8e932a3021fd1d3095df8b14ca3b4200d3c1da2b8d6c5bbe9b98c76fe",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-10-02/ads.pdf"
+    },
+    {
+      "day": "2020-10-30",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "c8d94c4d148f9e65280b3c2d48665d36d76c11d34d1ff9171164c5276a926ec3",
+      "status": "parsed",
+      "transcript_sha256": "de4ceb9f30d0e7828859df17a132dae6b29227aedd6c1c8ca38d8779bcdbd903",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-10-30/ads.pdf"
+    },
+    {
+      "day": "2020-11-06",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 56,
+      "sha256": "af780f738313b2d70014c89b0498437821e1cc6829ab988c98d531792a08c56e",
+      "status": "parsed",
+      "transcript_sha256": "e04ad0119b1f5950d3c89caad2991dbb1315450eaf407d9674693166707b01a5",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-11-06/ads.pdf"
+    },
+    {
+      "day": "2020-11-24",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "fafcd793f2d219c473fd70f386c6e4303e34710eec2242a3ca32a007789c790f",
+      "status": "parsed",
+      "transcript_sha256": "658229567f650cd91874097fc34d5348b2316e266da0eabca60ae32148612ce6",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-11-24/ads.pdf"
+    },
+    {
+      "day": "2020-12-04",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 38,
+      "sha256": "5347a29450b786e6639a5b134ad64ae77e3280a53da7c34459f8bbda8e5a8091",
+      "status": "parsed",
+      "transcript_sha256": "524b3deabeb3535af908c948f17da12f182a3febb0dd9a83965b8ea55f394594",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-12-04/ads.pdf"
+    },
+    {
+      "day": "2020-12-09",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "791a46a9769ab1f13320bcb088aa4757beaf58a83df6125f6f97c3e3fe0cfac9",
+      "status": "parsed",
+      "transcript_sha256": "49cdb65e80c69a84f474d5675ffa41e04df34301d9056979bf2f4fa791966bba",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-12-09/ads.pdf"
+    },
+    {
+      "day": "2020-12-18",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 2,
+      "sha256": "c20127162b47179c7194a9b45a6b5ca56edf498f912150f9b68c50553c82b074",
+      "status": "parsed",
+      "transcript_sha256": "f8d677154c34f347eb4613b41ee99c328f4170040023a6d8744e83522ccb0376",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-12-18/ads.pdf"
+    },
+    {
+      "day": "2021-01-08",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 53,
+      "sha256": "6ad4f5320f0ce9bc787de0d0a9cb9433bfa4f3f79ba75d178f6e6743c520d49d",
+      "status": "parsed",
+      "transcript_sha256": "1f04449b85e553d18fd152f55b34f31c18563d58f955127e922dde576282ab71",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-01-08/ads.pdf"
+    },
+    {
+      "day": "2021-01-22",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "b69f403c9fa387ea30248d4d19a1bbf02d3676f2bbcc5667f58c9fdc15ffb421",
+      "status": "parsed",
+      "transcript_sha256": "6dc1f088ccc1eca17e88738e5dbb4814ff29b19aa292319d15cc7d8f78e17e86",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-01-22/ads.pdf"
+    },
+    {
+      "day": "2021-02-05",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 71,
+      "sha256": "667132ce27d6eadeb25c3bea885990f3aad65e5b401c4297cd39c6d54421ba10",
+      "status": "parsed",
+      "transcript_sha256": "eb7d2534d8db4eed114af5b242d3fd1240381c566c57ae2f6b9572fea611e855",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-02-05/ads.pdf"
+    },
+    {
+      "day": "2021-02-10",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "c6ee6a7f3fb270d4cddd106a19711702b3fe10d2703bcbacca346a4be65a7622",
+      "status": "parsed",
+      "transcript_sha256": "3b7da578b3028443ca7a568633fb01f80b96c853f3cd69ebf2d9d72e9cce6388",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-02-10/ads.pdf"
+    },
+    {
+      "day": "2021-02-12",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "bdb804b5dcdd0b953f56fb718c1977869fc5c4e6531af10aee36fb93f323139b",
+      "status": "parsed",
+      "transcript_sha256": "2ce9ee5d34ceee755dec91fa3430670b4a9de9810a3d8d9e32622545dd2630a4",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-02-12/ads.pdf"
+    },
+    {
+      "day": "2021-02-19",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 3,
+      "sha256": "8f126fc263e3e7c438c3fd0be5cdad9b45fe31545346e33a9a610225812377da",
+      "status": "parsed",
+      "transcript_sha256": "a59d234e2452f89998732ed889d4be657f545a7670755dd170ec704697257b43",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-02-19/ads.pdf"
+    },
+    {
+      "day": "2021-03-05",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 72,
+      "sha256": "cdd52bbd98b76983c4afa430a28e12e071425918ecd9698c509fea1302c90692",
+      "status": "parsed",
+      "transcript_sha256": "a4ce19414871421265c9e357f34070367ac8399cda11fbc3e5bdac89675d58a6",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-03-05/ads.pdf"
+    },
+    {
+      "day": "2021-03-10",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 2,
+      "sha256": "0269c68e35e8347bd3c8b9648a6eb7ba56fb536c2b5c50d34276f9cc8d67e977",
+      "status": "parsed",
+      "transcript_sha256": "cf52e5402d571849d7abb983f21060832a7cd9266d489452206e26e8abcc7ded",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-03-10/ads.pdf"
+    },
+    {
+      "day": "2021-04-02",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 56,
+      "sha256": "c39672ff7110208a73d421334b059ffa9761f55bee8131487212bc8433a799c2",
+      "status": "parsed",
+      "transcript_sha256": "67d671ee13466a4802a4d7429b184347e2e02855e35d6786c7c3c060978960c8",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-04-02/ads.pdf"
+    },
+    {
+      "day": "2021-04-09",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 3,
+      "sha256": "f7b7331eb11a9e4fe0bfc357d8bbf55311f3f5eaa55f38c3ae50d6218b2ecf1f",
+      "status": "parsed",
+      "transcript_sha256": "23d6d1cbc367e05934277960d0dd5a307d2ae88f8381a8012b241d51987b2c21",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-04-09/ads.pdf"
+    },
+    {
+      "day": "2021-05-07",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 75,
+      "sha256": "2f6b18e630de7d491d429239048965c74504192b09e7d0f61bfae19efa43c2f2",
+      "status": "parsed",
+      "transcript_sha256": "e4d235c893b3580166bff07cef4e3255d1945c04d6f2dc910bfd875b6bdc78c3",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-05-07/ads.pdf"
+    },
+    {
+      "day": "2021-05-12",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 3,
+      "sha256": "4968d1f66b7f461dd99e6f973009c3204b24ff401456cd6a0d6cd7de359c2ed3",
+      "status": "parsed",
+      "transcript_sha256": "d252d31ebb43e0f4ca9dd90c76a721e53e7bebd8bc8b98f6a3067c9b54f51bcb",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-05-12/ads.pdf"
+    },
+    {
+      "day": "2021-05-14",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "c786c38f8d85e4d6638fe2442f5a471c12e749ed369b5d54ab372ee77ecb76af",
+      "status": "parsed",
+      "transcript_sha256": "57e900fbf66172a901bff51879b96d0aa892ac21db52a14e698a5d388667df56",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-05-14/ads.pdf"
+    },
+    {
+      "day": "2021-06-04",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 55,
+      "sha256": "910a363a514c5534720f8e34c509031ced398c0d27753825b0548e684c2a37c6",
+      "status": "parsed",
+      "transcript_sha256": "aa251ee1160b9be854beb5b39156720aa83395e0ecee97f68aefec9f361394de",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-06-04/ads.pdf"
+    },
+    {
+      "day": "2021-06-09",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "aced0beaac4fab757a4b18e874657a44a9106e953b21ea10c920b560c8a7f050",
+      "status": "parsed",
+      "transcript_sha256": "e5e93accc969bf9ac5beb59bd0c8ace68c17f1af74e46e11cb4595c2a9dd2afc",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-06-09/ads.pdf"
+    },
+    {
+      "day": "2021-06-30",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "1f42fe6d0ddd7727470e8bb7a06774de25936731b42bc191b95457832d11bafd",
+      "status": "parsed",
+      "transcript_sha256": "55413261f51630a0fcfbb0261d8ec7a92ddba2a0b409d3912ca952ac84438c63",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-06-30/ads.pdf"
+    },
+    {
+      "day": "2021-07-09",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 68,
+      "sha256": "5b5b639e8223eb154c6a4ae381b9e3cba3820049e40fe8bd2ee47077180f23f0",
+      "status": "parsed",
+      "transcript_sha256": "9cf678965850ab75f06ec9f7b9fd624069d06ead6982dfe94790dbd165255455",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-07-09/ads.pdf"
+    },
+    {
+      "day": "2021-08-06",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 39,
+      "sha256": "3e715745c0e09d2b83acc41fab9989e12e1f6d7cdf09758071d711ece3d402b6",
+      "status": "parsed",
+      "transcript_sha256": "8ed0c1989353bd7e69bad0f9229f97ef74926ced1bdcfa91eaf3535ea0a6a238",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-08-06/ads.pdf"
+    },
+    {
+      "day": "2021-09-03",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 22,
+      "sha256": "129ea6598044eb1c8762707d8d419bb5aa6c4089a72de62e9e63fb1cfb95f701",
+      "status": "parsed",
+      "transcript_sha256": "d07a15324979504d51a291e1ce8e8b9109020a5cf4b2f90da751e6b8d8f1af1e",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-09-03/ads.pdf"
+    },
+    {
+      "day": "2021-09-10",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "a47df6d0b3bd2b5632147dd2844fe6a91bcb294246de7d1c4612a6b99513096b",
+      "status": "parsed",
+      "transcript_sha256": "46e6fdff36f91fba5b4149a82b076b2f15a20cfd0d30972f4cdbd0a01c06ad42",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-09-10/ads.pdf"
+    },
+    {
+      "day": "2021-09-17",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "362609f53288cabbd3cfb58e113d082dfbeb20f656e39fe1c414318d4c775d97",
+      "status": "parsed",
+      "transcript_sha256": "bc51d83f7b081feb7fd705b50d306b401972087f641fe7b6f26d4f91a6a1e5b0",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-09-17/ads.pdf"
+    },
+    {
+      "day": "2021-10-01",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 45,
+      "sha256": "32d7d7b53d35a8e1e7f96060c2eedb758769034f370c25fd8e0652c265129376",
+      "status": "parsed",
+      "transcript_sha256": "73d7e3ecdf77a706f3ed504b774650c6dffd1b020290bc45de7cb21ce39c3832",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-10-01/ads.pdf"
+    },
+    {
+      "day": "2021-11-05",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 60,
+      "sha256": "bad8553ef52161d2260780402f0e11f7846438d2cd9e5e99f627b84d67a3c754",
+      "status": "parsed",
+      "transcript_sha256": "bfb5f7c9072f2b1b4a91a2ff28bf94dc5b623dbc5abd51a13e6e5a487668009e",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-11-05/ads.pdf"
+    },
+    {
+      "day": "2021-12-03",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 41,
+      "sha256": "dbe3b1b1c53fab2e3d7d93801518d116c58236cda6a638e53230ddbb745cfa3e",
+      "status": "parsed",
+      "transcript_sha256": "035dbf9c842e100fd6b97de103e0b12326e97516762cbc9d47f8eefd57e90cf1",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-12-03/ads.pdf"
+    },
+    {
+      "day": "2021-12-15",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 2,
+      "sha256": "5adfa7a82b0aed3a0f6f28545d14e34db08f10fd68ea5ba8209c12304cf7ce4d",
+      "status": "parsed",
+      "transcript_sha256": "6d1a892508365c6bd6d62ef6cc2a1ec5f98364e8bcdcc4346d0789eb4f07ea4c",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-12-15/ads.pdf"
+    },
+    {
+      "day": "2022-01-07",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 50,
+      "sha256": "964952f5d23b6a3708fad5216d175c47c6eb11eef7c3988df49b364ca3aa2f5e",
+      "status": "parsed",
+      "transcript_sha256": "aa63e5c2be121681414eaab5f62c1877be75268b93984af6716e5c05294d8088",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-01-07/ads.pdf"
+    },
+    {
+      "day": "2022-02-04",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 65,
+      "sha256": "e6e1beacea521439ed253e81013eece9054591881191283f212c3fbebf7465a0",
+      "status": "parsed",
+      "transcript_sha256": "72a48af2788a3e966982f6a1fd835eb8ef81f1c32c01a39203805dc4f7ff84a0",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-02-04/ads.pdf"
+    },
+    {
+      "day": "2022-02-09",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "b147143176ce44ebd9c28f08b957a1beebe48e5c84f4d730dbe688d7339de7f3",
+      "status": "parsed",
+      "transcript_sha256": "75d475502ac6348c135a3d2cbed211c9b767e6498a065a5b3e6aaa525968debe",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-02-09/ads.pdf"
+    },
+    {
+      "day": "2022-02-18",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "fffc7ccb4215977c4232a44eca13901523aa06cfdcec66e8e1e4e3dee724f56f",
+      "status": "parsed",
+      "transcript_sha256": "1e8f36a4447363cb229bcff207c760ad264a234cb4623a85aff32e8824b1b08d",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-02-18/ads.pdf"
+    },
+    {
+      "day": "2022-02-23",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 2,
+      "sha256": "aef5817d61baf246d6c2043116317522773e2c96157c995ac8327074dace8cb2",
+      "status": "parsed",
+      "transcript_sha256": "ff92c13321260e79da9705d918bdc9def68786921ad524df165c79617ff36baa",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-02-23/ads.pdf"
+    },
+    {
+      "day": "2022-03-04",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 60,
+      "sha256": "035ecce4bb4a18e2e6a1e4268933c5e9850f730897b70478ec54e0ef509d6300",
+      "status": "parsed",
+      "transcript_sha256": "d2a39fbe7d9614183eb9b8395c140065aead0d93d3bd257ef98c9cbc028f985a",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-03-04/ads.pdf"
+    },
+    {
+      "day": "2022-03-09",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "e6799774ce4a25d070fc4fb12166070db54cbfc0c4b054a14c396cdfacbec1e4",
+      "status": "parsed",
+      "transcript_sha256": "7f307316b2779478fa52d7c89cc19339b035edec7502b8c38277d4b94a8084f1",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-03-09/ads.pdf"
+    },
+    {
+      "day": "2022-04-01",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 61,
+      "sha256": "f8ff390a274287c64af7ce0202ed8acd560843be7b17d7220f9fcee231e41d8d",
+      "status": "parsed",
+      "transcript_sha256": "a433e445443f1d605e93b94a79cd83baf16de79c9f5a5188c9efb491c551d89f",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-04-01/ads.pdf"
+    },
+    {
+      "day": "2022-04-06",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "48558504448f1542f3253c78cce67359ea7c8857d447de39423159eb01878741",
+      "status": "parsed",
+      "transcript_sha256": "681b030d339f059f4035a5977550683a4a1977b3319ad8b9897c79deac4f4277",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-04-06/ads.pdf"
+    },
+    {
+      "day": "2022-05-06",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 70,
+      "sha256": "d32942bfa7735262f2c23d290e2721ad1ed4d0cd64e7580731f28b52706309bb",
+      "status": "parsed",
+      "transcript_sha256": "5c5de39c05007efb20947861e70e43816a937605600979a08e1c6850dc8ede90",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-05-06/ads.pdf"
+    },
+    {
+      "day": "2022-05-11",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 5,
+      "sha256": "f2f8b23cf8f797060e701c96483fbe13161ebf9e8e9516d1ea28a42861c80479",
+      "status": "parsed",
+      "transcript_sha256": "1900479c727b3fbdde8cce5a02bb5ddcc79fe14c8cb72290dad788cbd8447c84",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-05-11/ads.pdf"
+    },
+    {
+      "day": "2022-06-03",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 60,
+      "sha256": "ca63b11b9cdd3886536433955b110179414772afc9994af7656a1fe0d0136436",
+      "status": "parsed",
+      "transcript_sha256": "3f22d740b39a3bde71fe49cdd78e2d34b111e328d7b0812ad27172d673a76c9b",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-06-03/ads.pdf"
+    },
+    {
+      "day": "2022-07-01",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 53,
+      "sha256": "773c6254bf526a365ebb6121e670d2988d151e4fd92cbd69c527b36193a7761b",
+      "status": "parsed",
+      "transcript_sha256": "2b8929431e815998da41becd06998300b8b69de6e860fefdeb9508d5ebfab697",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-07-01/ads.pdf"
+    },
+    {
+      "day": "2022-07-08",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "aa9d4cad6656388e6957fa70a5429773776900c5532d549f28c9c73bd24b104d",
+      "status": "parsed",
+      "transcript_sha256": "b2514330af256a602b0705db4bc9982048818aca920194f8bc63624941dcdc2c",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-07-08/ads.pdf"
+    },
+    {
+      "day": "2022-07-22",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "fed6bb01a719a35c4554bf5d28dd7b47ee65205b269a6f5de26b3b6b0f007322",
+      "status": "parsed",
+      "transcript_sha256": "07010c15f5010f175acc390eec8df14b9a301b07ae55893db10081902c5f4ceb",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-07-22/ads.pdf"
+    },
+    {
+      "day": "2022-08-03",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "b0fb670acebb94b817031a5b11167ab98563fc93a8bde9009f057e7fe0e30caf",
+      "status": "parsed",
+      "transcript_sha256": "943ba94b0c7457ac6c30cdd387d79fc8cb0264201a76130769b6aece76465f80",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-08-03/ads.pdf"
+    },
+    {
+      "day": "2022-08-05",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 49,
+      "sha256": "b5752f8aa3eb87a7ebe93982133e20c40ee7568d078fc541107d338b14743901",
+      "status": "parsed",
+      "transcript_sha256": "0318984aeb1d2eaab00f87b5e0002e4865ffcf807b93aa7aabbc689eaccdec7e",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-08-05/ads.pdf"
+    },
+    {
+      "day": "2022-08-19",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "dd965250519a7065d6f40c501aaebe3c6ded7ac3ce0e69461d020de98da59c68",
+      "status": "parsed",
+      "transcript_sha256": "3b3121a898fb6976ab8f3518c4091a3fc74dbb10dec76699ca1deeb37f398209",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-08-19/ads.pdf"
+    },
+    {
+      "day": "2022-09-02",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 30,
+      "sha256": "68bf18202f15b86ac01f5a8be3ee1fb9a50fae316edd6e7c5d45b67c24ffa134",
+      "status": "parsed",
+      "transcript_sha256": "5e9b60e652ee886035aac003a2518244504c47948ba1fdd047062db8f31a59a2",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-09-02/ads.pdf"
+    },
+    {
+      "day": "2022-09-16",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 0,
+      "sha256": "f34d5895dcaeb06c85f48ef8082fd91868d2b9f56c1a9a42020260f7f348b406",
+      "status": "no_parseable_rows",
+      "transcript_sha256": "08c6f63f37605516f9383c47c31a37ac38cb4c50bb3019b4adc49f60c561f045",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-09-16/ads.pdf"
+    },
+    {
+      "day": "2022-10-07",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 49,
+      "sha256": "418233fa3ab57b869b57e8536e708be418572bafa194f18783e89346c7f5a12a",
+      "status": "parsed",
+      "transcript_sha256": "1c53872db66945168e6ad045bbc12f8d4f5157b4333a73dc2b180a7688d90514",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-10-07/ads.pdf"
+    },
+    {
+      "day": "2022-11-04",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 66,
+      "sha256": "2f33fabe860f0b7673acc002a74281556414ef0eea62e3996cab4fdfee8ba302",
+      "status": "parsed",
+      "transcript_sha256": "eb0cb1306826213cc0e91a134f2acc2137e41f0fe65ba9bd3839bac180654883",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-11-04/ads.pdf"
+    },
+    {
+      "day": "2022-11-09",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 2,
+      "sha256": "9a2972bab865221d1870d0c5bb77632a7fc727a8286e47621ed4e6726e375fda",
+      "status": "parsed",
+      "transcript_sha256": "642a5b71cc8a92cd616b165b3fe086cf4d25fd70fec118770d967b3e92478433",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-11-09/ads.pdf"
+    },
+    {
+      "day": "2022-11-18",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "af047f8d21fe6a8c73bf3ffabc090da3ff3f001bbc0b07f2b0c9a570da7d7ec3",
+      "status": "parsed",
+      "transcript_sha256": "cf427fa2fc4d8117d7824ac630cf83779eded04be5d732676a5dd888e0d44122",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-11-18/ads.pdf"
+    },
+    {
+      "day": "2022-12-02",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 74,
+      "sha256": "93d41a87ba2097cd758ccc7e5de82255e88236581bbe2b90aae1127134ad1cc4",
+      "status": "parsed",
+      "transcript_sha256": "9ab387d0c9f29872df664b362ef7f45f5fdb425184c6ffa7cd0d73f857d326b4",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-12-02/ads.pdf"
+    },
+    {
+      "day": "2023-01-06",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 47,
+      "sha256": "8e3a72a4de38bd088795e8126c275f40ec2ddcc4e232025e05df07fce272841c",
+      "status": "parsed",
+      "transcript_sha256": "2be0266242cb51f9f3876d3021578bb5ecc1e1cc82bcd9f87393fbb5e8fb8a18",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-01-06/ads.pdf"
+    },
+    {
+      "day": "2023-02-03",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 51,
+      "sha256": "56405c4cbf56b1e6c8af4d16558b5943ec14186e0cc2e2f244b60d1d08070ffe",
+      "status": "parsed",
+      "transcript_sha256": "cf50744a030b7e030b516a2fc08eced630c4d63157419df0c924c93f9be0b584",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-02-03/ads.pdf"
+    },
+    {
+      "day": "2023-02-08",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 3,
+      "sha256": "7a553f8cd6d3004fc0ef37fe078cf76fd235239c68f7269f6aed2056a8ebb2d0",
+      "status": "parsed",
+      "transcript_sha256": "1972eb111ed2ca6b57a738dfb8d3de4497542489af974d29c3b57abaa95f0929",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-02-08/ads.pdf"
+    },
+    {
+      "day": "2023-03-03",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 83,
+      "sha256": "7c4433ef0c33f37e68cecc276c895e31d4a74730a1bccb359be45afcfd9a783d",
+      "status": "parsed",
+      "transcript_sha256": "4ca51670d1bee436052421af193f914c2cefb372a8b33674828ccbe8bae772bf",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-03-03/ads.pdf"
+    },
+    {
+      "day": "2023-04-07",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 61,
+      "sha256": "691f17e88721a2c573d0e3830e1fadf00e56be541d6533a6551e436c8788a4fb",
+      "status": "parsed",
+      "transcript_sha256": "0652167a94706a2828e769970032368b30525b7bb2bd3297a3e24cae94e24cdb",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-04-07/ads.pdf"
+    },
+    {
+      "day": "2023-04-12",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 2,
+      "sha256": "5241a5b5bd17dd561e5243f80011eaf6b199b75ba3536e42ccebb821628370d2",
+      "status": "parsed",
+      "transcript_sha256": "835f711e5e4fec05779f6f05607e8e9329225d7a7190b3fa56a94595328e0169",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-04-12/ads.pdf"
+    },
+    {
+      "day": "2023-05-05",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 56,
+      "sha256": "e6755380ad4cc6b272e574e55e07a11831380e0fb544286c1a30a05944e20582",
+      "status": "parsed",
+      "transcript_sha256": "79606f11c8cbf17ee111815b7e1316e22ac365e9b0a230c77bfa6ebb202ba1c9",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/ads.pdf"
+    },
+    {
+      "day": "2023-05-10",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 4,
+      "sha256": "09a84c1094baf95e1fd44a692e67b6671b5e97b304c0c4fff7e4d00f2f135f15",
+      "status": "parsed",
+      "transcript_sha256": "d1c7165a9ced0f6a6efafabc55196898050e2c2874c418a186eb29ea1b99c3f8",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-10/ads.pdf"
+    },
+    {
+      "day": "2023-06-02",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 54,
+      "sha256": "8c605de11dfb0e03d744888cf129ac7a39b933be025b0567950feb9ecd0ce496",
+      "status": "parsed",
+      "transcript_sha256": "d97f400c129df9d37abe642c5ed5e3cfb36e4efb56aeb80d92d9e24204652ad2",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-06-02/ads.pdf"
+    },
+    {
+      "day": "2023-07-07",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 55,
+      "sha256": "13a1610e1a7452c774283920bdc2df1b01ae40d60c7456909647c254029fae4e",
+      "status": "parsed",
+      "transcript_sha256": "f9fdb177f1402a2917151390eeae3aff1c33a83164c1f388ebca0e3bfa291359",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-07-07/ads.pdf"
+    },
+    {
+      "day": "2023-07-12",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 2,
+      "sha256": "1bf106f5f4f500dff098eca371f7d4f59fb039f0525234c61d80a9d937ba866c",
+      "status": "parsed",
+      "transcript_sha256": "10299a42b6ff414e4586da8aaac9bf91d7ae39e0a8ce67be767eb1cb50b7032a",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-07-12/ads.pdf"
+    },
+    {
+      "day": "2023-07-21",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "bf3d26120e3a3181752edc866475d279387c0fb822b0b071c09724458c27d162",
+      "status": "parsed",
+      "transcript_sha256": "be586502712302aa2912934af7e33b2882f07df071c48d574ff2162688422fc3",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-07-21/ads.pdf"
+    },
+    {
+      "day": "2023-08-04",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 45,
+      "sha256": "0475e774333cbb7a701a5a4671dd040bebb9508ab6d09081601725f4c0963d9b",
+      "status": "parsed",
+      "transcript_sha256": "a766b402d0a7535c538b833bad8f7f1305566a6bc4b0be9db5ba74ce86f6a5c6",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-08-04/ads.pdf"
+    },
+    {
+      "day": "2023-08-09",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "087f41a440a201f6359498107b8c0c714b351584ef524cf711990a4879d45481",
+      "status": "parsed",
+      "transcript_sha256": "513789338f99077f1a19c4f2c5ab1248cd81b8f84061254e2ad67aff03bd14c1",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-08-09/ads.pdf"
+    },
+    {
+      "day": "2023-09-01",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 38,
+      "sha256": "2fd8a6f54db2b70f1a97acedd1accca5b2cd5370a5689b77006a02e2f49dbb86",
+      "status": "parsed",
+      "transcript_sha256": "884817b0feaa54e92e7fe3045e87639ea4809c54fe91957306d2205aa63d30ca",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-09-01/ads.pdf"
+    },
+    {
+      "day": "2023-09-06",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "0fceab314530c7cde77aa4ff0f34909a30a840de65c9bdf97ef3ec7302f23c99",
+      "status": "parsed",
+      "transcript_sha256": "2ace82d21dbeb2ad6361752a333a80d71028c27778c34d0a929078edddff4daa",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-09-06/ads.pdf"
+    },
+    {
+      "day": "2023-10-06",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 66,
+      "sha256": "e18d79e1e9c07126cc8217b46f4ba5edcd0c55e79f4414f859c593e66f590212",
+      "status": "parsed",
+      "transcript_sha256": "0ccfc9e5c9644804d20c64010c23f42a90afe899a4f840673c1498ce00c622ee",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-10-06/ads.pdf"
+    },
+    {
+      "day": "2023-10-11",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "6ca1ca08a8a6e6f74690ab0b7fb3fdfc8467620cd6361071b0bcca043dead7ac",
+      "status": "parsed",
+      "transcript_sha256": "e358de3f9f2e372883e20e92d5522329e907ba02b34e7da8001a32c6cfd7260e",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-10-11/ads.pdf"
+    },
+    {
+      "day": "2023-10-20",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "2f1ba38ece69af244592be764beb67da7c8a4d7a3908fed06ef40596644771a2",
+      "status": "parsed",
+      "transcript_sha256": "7b518d27f025cdc654b165c7301bb2178fa9207bdc779a4d3ee4d769d46d1c2d",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-10-20/ads.pdf"
+    },
+    {
+      "day": "2023-10-27",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "f06346ce72f66fad996d02380678b4907a08b5ec006ce14b3cb89aaf16aa6aef",
+      "status": "parsed",
+      "transcript_sha256": "5846988d0ece0513e5d6c74d543aaccb1fbce9b388f85f369d71f7faff33d574",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-10-27/ads.pdf"
+    },
+    {
+      "day": "2023-11-03",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 57,
+      "sha256": "6e70c142ab8e1ebea7fbf1d71b7cf3d0b9b3c82307e4b51a22a67b9d451022eb",
+      "status": "parsed",
+      "transcript_sha256": "d3f26847dcba9e33a9cf32fdf5a09be8da728d41e36fd812f1bae7eab7aaf676",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-11-03/ads.pdf"
+    },
+    {
+      "day": "2023-11-17",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 2,
+      "sha256": "945655efd0cb6e42c2cc2e626702cdc51affba2e1df9740080fd9be9119b0255",
+      "status": "parsed",
+      "transcript_sha256": "a60373e5fd0d19fff91be217fe95dc543bc574cd8ee88c5bb49cadd355e2e43e",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-11-17/ads.pdf"
+    },
+    {
+      "day": "2023-12-01",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 68,
+      "sha256": "27517b5806525c0c6dad99ba98241c88308627bd4259647812d2e3b1455f0542",
+      "status": "parsed",
+      "transcript_sha256": "e9ec8543997d76e92364c56c86f79e279589a8a3279c82dedd1cba9d9ff475ee",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-12-01/ads.pdf"
+    },
+    {
+      "day": "2024-01-05",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 55,
+      "sha256": "ce66dc649f532e65e4a2cfcbe6eaf773819af0f07384c52ac6fba952294f2fbb",
+      "status": "parsed",
+      "transcript_sha256": "3328a9f1688a00c31bb5a23205c41870b0c25ce82161ac71f9631ea8895c145f",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-01-05/ads.pdf"
+    },
+    {
+      "day": "2024-01-19",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "1fa38cfc97a13387cb754d629319c2d3b98c19d79020063c6afd7b3ff829246d",
+      "status": "parsed",
+      "transcript_sha256": "cac5f10c4f6513096a149f4b2e390c10d1944888faf80a96d63fa6d7c786bb3c",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-01-19/ads.pdf"
+    },
+    {
+      "day": "2024-01-26",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "46dec728225f330d16aeccb0e2e673588d2115d0dd379b5bb1432ef8160279eb",
+      "status": "parsed",
+      "transcript_sha256": "5ee57e573af6f4b6a77e80c4355606c8ac25ba4a0ea6894eb60091ff3ac9df51",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-01-26/ads.pdf"
+    },
+    {
+      "day": "2024-02-02",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 42,
+      "sha256": "456364c4f5fbe3cdb37d5e9671feec73ed06c02ff0ab6a78e8b547d4d3ff43b9",
+      "status": "parsed",
+      "transcript_sha256": "863c26403e7d5f8bc8b8fd676e766a3b20ad8b52b8f7cd86588f5978f63e882c",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-02-02/ads.pdf"
+    },
+    {
+      "day": "2024-02-09",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "7e9f7b1ea5ebd8fb7f2eb9e67688c49a1a16c69e8fc298d52091e53ce41cb05f",
+      "status": "parsed",
+      "transcript_sha256": "e39cab058a6cc1814b84cd03109a1ca9639fbee54d3e14459e7507aa0f91331d",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-02-09/ads.pdf"
+    },
+    {
+      "day": "2024-02-23",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "74daf401f29737ab12341c730283febfa46623906a7edb24c9b6c48435442aec",
+      "status": "parsed",
+      "transcript_sha256": "a47bc28186c7ac44c84d074623f668b76804acba5c65edf653cc07f70b661bf3",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-02-23/ads.pdf"
+    },
+    {
+      "day": "2024-03-01",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 47,
+      "sha256": "bb75f6cdd76c90b12cf8cefbc14ab3a102e13a626c157094c25cea4303903da1",
+      "status": "parsed",
+      "transcript_sha256": "bd0d22f1e64676675a3aa626cf3dcc81f1173af1268d6f8c3fedd08c83f028e6",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-03-01/ads.pdf"
+    },
+    {
+      "day": "2024-03-06",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "74b3e92a1ad213fb609d71e91e800dc10cf2e3c0a06d52656a8cbbff35ea559e",
+      "status": "parsed",
+      "transcript_sha256": "5f608937ff43be884379f2784eaffe5b6dc13b045549e62c5dd525fcdbbaa68d",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-03-06/ads.pdf"
+    },
+    {
+      "day": "2024-04-05",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 50,
+      "sha256": "3fa46b03a749052185bfd5d3908f721acc94abb3dedc677036da5e9a7671d96c",
+      "status": "parsed",
+      "transcript_sha256": "a9929b54e1a43ce832e0f738c10fd62397978e7e3a4bef9633626e371c2ab264",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-04-05/ads.pdf"
+    },
+    {
+      "day": "2024-04-19",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 2,
+      "sha256": "c3137a36e490fabad0815b9a4e9e05554e8750e6f4edc01ed41f2d3b1c2698ef",
+      "status": "parsed",
+      "transcript_sha256": "afb1fda7d2cdca93a6292360b84f7b1f2c8edacef75cc77c05d14c4ba2c1306c",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-04-19/ads.pdf"
+    },
+    {
+      "day": "2024-05-03",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 44,
+      "sha256": "8e8f0145b47853f94d05876355d517362d922051ee0b3d0610f0678dabf95d8a",
+      "status": "parsed",
+      "transcript_sha256": "a6b982b548130338ba0f989fb662cdd273abf2a6d8f16be8cc8724c994424ddd",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-05-03/ads.pdf"
+    },
+    {
+      "day": "2024-05-08",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 3,
+      "sha256": "9dc09ac06584f513df4b197e0d527c749be0661562b12e387b10271fc64a6a7d",
+      "status": "parsed",
+      "transcript_sha256": "708fa85204cfeb1e45ebf8050e3ce5f45cd57a6119542e5aa70aa68b727f4820",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-05-08/ads.pdf"
+    },
+    {
+      "day": "2024-06-07",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 31,
+      "sha256": "7283c32749e808fea0280098237c61b8e12cdbed4acb20f6bf818ad96589bd35",
+      "status": "parsed",
+      "transcript_sha256": "981bdb8265d195186c6f65c1527c8cc982070717f2e9c0d12d2d21b0aadc00b5",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-06-07/ads.pdf"
+    },
+    {
+      "day": "2024-06-12",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 2,
+      "sha256": "a263c0d1d95288dad95865a4a77f4e4f6840045500b0f1aef0687faca9b116ca",
+      "status": "parsed",
+      "transcript_sha256": "c6109d2008786add3719f02dda298d8613752c2609fb2bc51dd164b13c9a9f95",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-06-12/ads.pdf"
+    },
+    {
+      "day": "2024-07-12",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 45,
+      "sha256": "615e2fbac12ada41d20b89c23600aa6ef25a85c6ade66e2309dfc37ca23bc76b",
+      "status": "parsed",
+      "transcript_sha256": "12ccdbe826593fbcf39eebcc9ee1cda5a00fda07b85c0ca1d3ec8e5f919140de",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-07-12/ads.pdf"
+    },
+    {
+      "day": "2024-07-17",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "37dbee61cfead931e2bbf960fceff0871724a1c80bb63c737bfb9ef615d95dbe",
+      "status": "parsed",
+      "transcript_sha256": "85a66669df5dbb20d9b1c3576eae301866d3b74bb1144a48cb4170050f12cecb",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-07-17/ads.pdf"
+    },
+    {
+      "day": "2024-08-02",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 34,
+      "sha256": "94925a9701a31db5c13f4e1ada3f0bc4c14cfb57619080f84fbc12cd528a0ebf",
+      "status": "parsed",
+      "transcript_sha256": "a864df6a865a5baeae45e7180530ee72facea01772ba20d02268cdf0d9da56fb",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-08-02/ads.pdf"
+    },
+    {
+      "day": "2024-08-07",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "5a8c3d1130418ede99339ce393063dfd6c5264bee2ab8cef8ab72b0ed2456afc",
+      "status": "parsed",
+      "transcript_sha256": "38a7c113db9be4db4537e3dbdf9e7ee85615897d01f9d267db4fa9e12e251b37",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-08-07/ads.pdf"
+    },
+    {
+      "day": "2024-09-06",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 34,
+      "sha256": "88967a1a3cfb2aed68ccb3566fc121eb08030067a141516745476d6412ea36e8",
+      "status": "parsed",
+      "transcript_sha256": "2fd980194a68f465237c809e3dcaf5b1927847aa4c1fc3f8b73e7a31307dda25",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-09-06/ads.pdf"
+    },
+    {
+      "day": "2024-09-11",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 2,
+      "sha256": "7828b05c85cb1a42fe3896ea553d4eea538ec142f0c757fdaeeb1fd9b3d8a43a",
+      "status": "parsed",
+      "transcript_sha256": "a2dd55d1eaffb2d19179a45d7880699061a28219a1741fa69a1b9586419f2eb5",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-09-11/ads.pdf"
+    },
+    {
+      "day": "2024-10-04",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 55,
+      "sha256": "8ba342f7e70335438afc2529d7a48ec058c3f9cbcda459ec8656aafb485e3471",
+      "status": "parsed",
+      "transcript_sha256": "4798d3f082e00f1dd8c34db8d9883c2c34adc2069a5be8ea41c57c269b49759b",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-10-04/ads.pdf"
+    },
+    {
+      "day": "2024-10-09",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "7bcb92a1e904514ee236d4fd9349dd418d2c1c34e9ce186618f2fffb621a69ae",
+      "status": "parsed",
+      "transcript_sha256": "090a75cb40290dcbe2a29b54a88a7ab67de02e3d86e0be4cc1ec0b4321d33da6",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-10-09/ads.pdf"
+    },
+    {
+      "day": "2024-11-01",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 59,
+      "sha256": "292f9b02563b7f6d8a28dabeb1e8b4a4bf09dec4e3ff740784a627ce208019e5",
+      "status": "parsed",
+      "transcript_sha256": "a5b7f42fb2d42e5c36ba39506270b87bc404e4fbd974342fa87982257eeaf7ec",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-11-01/ads.pdf"
+    },
+    {
+      "day": "2024-11-06",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "cf9a80d703d63517bd098e92d1b8ec931ef38d97d21482b6cbfd566cfa1c58a0",
+      "status": "parsed",
+      "transcript_sha256": "a23c82e41fb6fb4b420eaad90e80de9bfc5d0c1f8d615fdbc7c4cf87a0db2a8d",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-11-06/ads.pdf"
+    },
+    {
+      "day": "2024-12-06",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 70,
+      "sha256": "1e6e67b4162fe38dfa0d4ffbe46383688e9cc0d633b4d65c56f1e91cb4e39eef",
+      "status": "parsed",
+      "transcript_sha256": "ae55580b86ac087d68acbde4406afe2f64aa954412c34802ce1d25d200b25799",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-12-06/ads.pdf"
+    },
+    {
+      "day": "2024-12-13",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "12f2cab8ae74692e002391da767bd60d54b8f140cd1bcbfdd38147b9d9bb36a4",
+      "status": "parsed",
+      "transcript_sha256": "b5332e6a097f9fce84550044f65e26057c7cf09452e720c4bba0e43f8c819bff",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-12-13/ads.pdf"
+    },
+    {
+      "day": "2025-01-10",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 53,
+      "sha256": "8d1c6990a578054982699c22540f3cb607705b502440924df842018f432fb86d",
+      "status": "parsed",
+      "transcript_sha256": "77fd84a28fd88344b42d4c73ebe98fc8f87c33247d090a681d1cd0fcebf03a83",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-01-10/ads.pdf"
+    },
+    {
+      "day": "2025-01-15",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "704b0cc53212e7fd5c574867ff7bfe0fe1fd71f28835ef9671b2d3ab714cf9d5",
+      "status": "parsed",
+      "transcript_sha256": "6b07374271e1b11f877e6d9aac210d1b368c699a0191f47b6598df9c7d079992",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-01-15/ads.pdf"
+    },
+    {
+      "day": "2025-02-07",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 39,
+      "sha256": "52ec2cffb1de735433564abaac14175d8ca39a8a0436118081e8aa4a93157385",
+      "status": "parsed",
+      "transcript_sha256": "030db8197f2147117ae711b213a7c61ea55516cecbc24c91fb0ebb9fc1ecb400",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-02-07/ads.pdf"
+    },
+    {
+      "day": "2025-02-12",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "17f70891ca4333cc207ce8b60848bbb1459b844f6ebf77e52a2e49620a19581e",
+      "status": "parsed",
+      "transcript_sha256": "8f2894c5e7653c437c491c9a76c7fb3b7c780e9dffeb24eee2fffac29dfe012d",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-02-12/ads.pdf"
+    },
+    {
+      "day": "2025-03-07",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 73,
+      "sha256": "ec501112db8dbcd5e658ad8edd786ec0b0cf49cebbce20f80edb3eb53b5e635b",
+      "status": "parsed",
+      "transcript_sha256": "6bd2b19eb020f460ae4d8b3ebc1778fca35db88de31bf0f081adb1618ad37a5a",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-03-07/ads.pdf"
+    },
+    {
+      "day": "2025-03-12",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "109837c6736536bc9e6b9932e899950320dda9f398ef98cd24f95085921082db",
+      "status": "parsed",
+      "transcript_sha256": "f8c02715401c029fc8a936dd849295542b3d0a96065ca052b17b96d317fa532a",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-03-12/ads.pdf"
+    },
+    {
+      "day": "2025-04-04",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 65,
+      "sha256": "4e234ce266988e2a8a0a75506e019182057d150cbe969a485c5376207cdfe8c6",
+      "status": "parsed",
+      "transcript_sha256": "8f49baab6e9683c95919358056529d11a6ec20c4a3c02496fd88ad31c423485a",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-04-04/ads.pdf"
+    },
+    {
+      "day": "2025-05-02",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 55,
+      "sha256": "6f5b1206e29bf418d2c630ffc54400140dfb185aace0462858293273b7f024df",
+      "status": "parsed",
+      "transcript_sha256": "37cd6a682bdfb3ed6a107f61e499114a91baedb6327e71a6830d14fe5d800243",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-05-02/ads.pdf"
+    },
+    {
+      "day": "2025-05-07",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 3,
+      "sha256": "e48cc1352524fce692592cb510a1cda0d3f6d4cd603f0aef543837fef88387ac",
+      "status": "parsed",
+      "transcript_sha256": "3e387fda9697c996e8ce26fcb614b45e4b9596ec0d5786a5def4cfdfcf062ab4",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-05-07/ads.pdf"
+    },
+    {
+      "day": "2025-06-06",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 61,
+      "sha256": "913b431adbfc23822e25ef026735e8d752b655a65555daa15593e9fc189570e4",
+      "status": "parsed",
+      "transcript_sha256": "9ec31550cb7f4cf48aefe82e43505357b2c11995d84a5e6dd095d840647e278b",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-06-06/ads.pdf"
+    },
+    {
+      "day": "2025-06-11",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 2,
+      "sha256": "7518e9688654eb31c881cee49473a4e27e2a49ec7119a54937093f5bd64ef667",
+      "status": "parsed",
+      "transcript_sha256": "932c54264897c5c181d5f60e38389c37cc4d91acad890ae87fd08443a07fde57",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-06-11/ads.pdf"
+    },
+    {
+      "day": "2025-07-11",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 58,
+      "sha256": "7a7f06161c83c2306ea1b9770d6e58ad3a5e4459abcb006f59162752b5c21c36",
+      "status": "parsed",
+      "transcript_sha256": "c22dc2a5010b79669d24721296987f17ea8c0697ce2c1873d7ff73b0fe8bda13",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-07-11/ads.pdf"
+    },
+    {
+      "day": "2025-08-01",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 26,
+      "sha256": "c899710d9dc103c4c35d1413475ceddaf5f265589b3a63c5987bdc52c9fdd9e0",
+      "status": "parsed",
+      "transcript_sha256": "5847aa5066a5d2b539342b810745372b90ab9611cbe6ca5e38f05a6b27af95f3",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-08-01/ads.pdf"
+    },
+    {
+      "day": "2025-08-06",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "ad8495bab19492152c309e8c3978ad0102172628b43059a141337e44e967ae85",
+      "status": "parsed",
+      "transcript_sha256": "fa18c233044bf7a8b55c970ef82d61f4b4bee8e27caebf8cac66bfda05627806",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-08-06/ads.pdf"
+    },
+    {
+      "day": "2025-09-05",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 42,
+      "sha256": "9808f5029cedae3e7d05776c1d03f8387f71dfd32d514322bdcdd649f0ea50ef",
+      "status": "parsed",
+      "transcript_sha256": "df31ed2f17b84df054458b1506f26c950dc5dd7fc33970e1a583d52fff4b70dd",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-09-05/ads.pdf"
+    },
+    {
+      "day": "2025-09-10",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "11fcd19d612e0ea5d3ad6f928b019534778c2c6ebd21962326c67a705288f619",
+      "status": "parsed",
+      "transcript_sha256": "c5271c188b5fba5e75ad1c2c9d5b0ba9bd586b41bbfb9f0ab2bf4e9409201ab1",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-09-10/ads.pdf"
+    },
+    {
+      "day": "2025-10-03",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 58,
+      "sha256": "326e645778ffc8756aa350719efb7d69f6be09fedd9c24d76ef868ec6da5665b",
+      "status": "parsed",
+      "transcript_sha256": "6deb6f9730edaad814a5b2ed823c86398d04f578172e97d7f0a217b59cb22327",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-10-03/ads.pdf"
+    },
+    {
+      "day": "2025-10-08",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "c8ab4447f5652d2fbab42b75c0239dbcc5aa70daf46146173ad2b23f355fd701",
+      "status": "parsed",
+      "transcript_sha256": "fd5e0b743405ecdb74f11739e5e033e2ef479275cc439880e4efe04a64083e7d",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-10-08/ads.pdf"
+    },
+    {
+      "day": "2025-10-17",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "42bd813602d941472f6046d9c83ee4361f19e12f4b7175f429e10da47db8f514",
+      "status": "parsed",
+      "transcript_sha256": "caa0854615dda3954801251236d355547a80160594e4ea3a21bd4ef3a9261b7b",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-10-17/ads.pdf"
+    },
+    {
+      "day": "2025-11-07",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 79,
+      "sha256": "d48496211c94c0e0bdd979d96bf8d6c8f6786e900330e5855cabbe132ebc0a20",
+      "status": "parsed",
+      "transcript_sha256": "4b48d6f989d4d620748cc4a078d17ae5e0bc17bd0445be797dd604608d3dbc71",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-11-07/ads.pdf"
+    },
+    {
+      "day": "2025-11-21",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 1,
+      "sha256": "f8a2fb79cad83e105068b8ce1d5f2e87e956fc34e7db5bf5334cc5c0484f2702",
+      "status": "parsed",
+      "transcript_sha256": "1315a3a4a7b8a4381a0a55e2c1c8fab2651e5f0e76cb891efce19a2ededb76fe",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-11-21/ads.pdf"
+    },
+    {
+      "day": "2025-12-05",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 39,
+      "sha256": "47cf0718b25f5efdd005ff6e729ef4e512b445ea523ae973a381d485d5c67412",
+      "status": "parsed",
+      "transcript_sha256": "81e32a9325f6119418408c44b1da5d606556394be036693377ba4de0d6ac8e58",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-12-05/ads.pdf"
+    },
+    {
+      "day": "2025-12-19",
+      "format": "pdf",
+      "kind": "ads",
+      "rows": 2,
+      "sha256": "62bb5455da14d97135aab1bf28cf7b06351825cc8b440dfb49bdb9a8fc034601",
+      "status": "parsed",
+      "transcript_sha256": "e1c9e2f99cc6bab138394bf352fa0e0a28383ad814032d52439918739316bf0e",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-12-19/ads.pdf"
+    }
+  ],
+  "hits": {
+    "flat": {
+      "38000-217024": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2025-07-11",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "38000-217024",
+        "lead_days": 161,
+        "origin": "2025-01-31",
+        "page": 25,
+        "project": "217039",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-08-01/ads.pdf"
+      },
+      "50000-202415": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2021-03-26",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "50000-202415",
+        "lead_days": 177,
+        "origin": "2020-09-30",
+        "page": 14,
+        "project": "202415",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-05-07/ads.pdf"
+      },
+      "50000-215809": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2024-10-25",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "50000-215809",
+        "lead_days": 178,
+        "origin": "2024-04-30",
+        "page": 2,
+        "project": "215809",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-12-06/ads.pdf"
+      },
+      "50000-217693": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2025-05-09",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "50000-217693",
+        "lead_days": 129,
+        "origin": "2024-12-31",
+        "page": 34,
+        "project": "217693",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-06-06/ads.pdf"
+      },
+      "58151-125868": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2022-01-07",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "58151-125868",
+        "lead_days": 160,
+        "origin": "2021-07-31",
+        "page": 3,
+        "project": "126916",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-02-23/ads.pdf"
+      },
+      "63000-205755": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2020-04-03",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "63000-205755",
+        "lead_days": 63,
+        "origin": "2020-01-31",
+        "page": 31,
+        "project": "205755",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-05-01/ads.pdf"
+      },
+      "63000-207705": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2021-07-16",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "63000-207705",
+        "lead_days": 107,
+        "origin": "2021-03-31",
+        "page": 40,
+        "project": "207705",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-08-06/ads.pdf"
+      },
+      "63000-210745": {
+        "basis": "printed Date Advertised",
+        "day": "2023-12-15",
+        "had_edge": true,
+        "had_plan": true,
+        "id": "63000-210745",
+        "lead_days": 106,
+        "origin": "2023-08-31",
+        "page": 49,
+        "project": "orion",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-01-05/ads.pdf"
+      },
+      "63000-218191": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2025-01-10",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "63000-218191",
+        "lead_days": 10,
+        "origin": "2024-12-31",
+        "page": 13,
+        "project": "220321",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-02-07/ads.pdf"
+      },
+      "63000-220567": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2025-02-07",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "63000-220567",
+        "lead_days": 38,
+        "origin": "2024-12-31",
+        "page": 27,
+        "project": "220567",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-03-07/ads.pdf"
+      },
+      "63022-128563": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2020-02-07",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "63022-128563",
+        "lead_days": 7,
+        "origin": "2020-01-31",
+        "page": 45,
+        "project": "128653",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-03-06/ads.pdf"
+      },
+      "63102-200122": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2024-09-20",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "63102-200122",
+        "lead_days": 173,
+        "origin": "2024-03-31",
+        "page": 2,
+        "project": "209084",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-11-01/ads.pdf"
+      },
+      "77000-207707": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2022-02-11",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "77000-207707",
+        "lead_days": 164,
+        "origin": "2021-08-31",
+        "page": 44,
+        "project": "207707",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-03-04/ads.pdf"
+      },
+      "82000-133062": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2021-03-05",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "82000-133062",
+        "lead_days": 156,
+        "origin": "2020-09-30",
+        "page": 24,
+        "project": "133062",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-04-02/ads.pdf"
+      },
+      "82000-212704": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2022-10-07",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "82000-212704",
+        "lead_days": 160,
+        "origin": "2022-04-30",
+        "page": 39,
+        "project": "212704",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-11-04/ads.pdf"
+      },
+      "82000-217037": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2023-08-25",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "82000-217037",
+        "lead_days": 178,
+        "origin": "2023-02-28",
+        "page": 2,
+        "project": "217037",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-10-06/ads.pdf"
+      },
+      "82000-219011": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2026-05-01",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "82000-219011",
+        "lead_days": 152,
+        "origin": "2025-11-30",
+        "page": 6,
+        "project": "219011",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2026-06-05/ads.pdf"
+      },
+      "82024-113553": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2020-10-30",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "82024-113553",
+        "lead_days": 152,
+        "origin": "2020-05-31",
+        "page": 8,
+        "project": "113553",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-12-04/ads.pdf"
+      },
+      "82025-113126": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2020-10-30",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "82025-113126",
+        "lead_days": 152,
+        "origin": "2020-05-31",
+        "page": 9,
+        "project": "113126",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-12-04/ads.pdf"
+      },
+      "82123-129149": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2026-02-27",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "82123-129149",
+        "lead_days": 180,
+        "origin": "2025-08-31",
+        "page": 12,
+        "project": "129149",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2026-04-03/ads.pdf"
+      },
+      "82700-200121": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2022-04-08",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "82700-200121",
+        "lead_days": 67,
+        "origin": "2022-01-31",
+        "page": 48,
+        "project": "200121",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-05-06/ads.pdf"
+      },
+      "wayne:37-23-085": {
+        "basis": "dated county solicitation notice",
+        "day": "2023-04-20",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "wayne:37-23-085",
+        "lead_days": 171,
+        "origin": "2022-10-31",
+        "project": "haggerty",
+        "url": "https://www.waynecountymi.gov/News/Executive/2023/Government-bid-opportunities-and-RFP"
+      }
+    },
+    "graph": {
+      "38000-217024": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2025-07-11",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "38000-217024",
+        "lead_days": 161,
+        "origin": "2025-01-31",
+        "page": 25,
+        "project": "217039",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-08-01/ads.pdf"
+      },
+      "50000-202415": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2021-03-26",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "50000-202415",
+        "lead_days": 177,
+        "origin": "2020-09-30",
+        "page": 14,
+        "project": "202415",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-05-07/ads.pdf"
+      },
+      "50000-215809": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2024-10-25",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "50000-215809",
+        "lead_days": 178,
+        "origin": "2024-04-30",
+        "page": 2,
+        "project": "215809",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-12-06/ads.pdf"
+      },
+      "50000-217693": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2025-05-09",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "50000-217693",
+        "lead_days": 129,
+        "origin": "2024-12-31",
+        "page": 34,
+        "project": "217693",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-06-06/ads.pdf"
+      },
+      "58151-125868": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2022-01-07",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "58151-125868",
+        "lead_days": 160,
+        "origin": "2021-07-31",
+        "page": 3,
+        "project": "126916",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-02-23/ads.pdf"
+      },
+      "63000-205755": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2020-04-03",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "63000-205755",
+        "lead_days": 63,
+        "origin": "2020-01-31",
+        "page": 31,
+        "project": "205755",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-05-01/ads.pdf"
+      },
+      "63000-207705": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2021-07-16",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "63000-207705",
+        "lead_days": 107,
+        "origin": "2021-03-31",
+        "page": 40,
+        "project": "207705",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-08-06/ads.pdf"
+      },
+      "63000-210745": {
+        "basis": "printed Date Advertised",
+        "day": "2023-12-15",
+        "had_edge": true,
+        "had_plan": true,
+        "id": "63000-210745",
+        "lead_days": 137,
+        "origin": "2023-07-31",
+        "page": 49,
+        "project": "orion",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-01-05/ads.pdf"
+      },
+      "63000-218191": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2025-01-10",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "63000-218191",
+        "lead_days": 10,
+        "origin": "2024-12-31",
+        "page": 13,
+        "project": "220321",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-02-07/ads.pdf"
+      },
+      "63000-220567": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2025-02-07",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "63000-220567",
+        "lead_days": 38,
+        "origin": "2024-12-31",
+        "page": 27,
+        "project": "220567",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-03-07/ads.pdf"
+      },
+      "63022-128563": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2020-02-07",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "63022-128563",
+        "lead_days": 7,
+        "origin": "2020-01-31",
+        "page": 45,
+        "project": "128653",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-03-06/ads.pdf"
+      },
+      "63102-200122": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2024-09-20",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "63102-200122",
+        "lead_days": 173,
+        "origin": "2024-03-31",
+        "page": 2,
+        "project": "209084",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-11-01/ads.pdf"
+      },
+      "77000-207707": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2022-02-11",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "77000-207707",
+        "lead_days": 164,
+        "origin": "2021-08-31",
+        "page": 44,
+        "project": "207707",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-03-04/ads.pdf"
+      },
+      "82000-133062": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2021-03-05",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "82000-133062",
+        "lead_days": 156,
+        "origin": "2020-09-30",
+        "page": 24,
+        "project": "133062",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-04-02/ads.pdf"
+      },
+      "82000-212704": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2022-10-07",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "82000-212704",
+        "lead_days": 160,
+        "origin": "2022-04-30",
+        "page": 39,
+        "project": "212704",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-11-04/ads.pdf"
+      },
+      "82000-217037": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2023-08-25",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "82000-217037",
+        "lead_days": 178,
+        "origin": "2023-02-28",
+        "page": 2,
+        "project": "217037",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-10-06/ads.pdf"
+      },
+      "82000-219011": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2026-05-01",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "82000-219011",
+        "lead_days": 152,
+        "origin": "2025-11-30",
+        "page": 6,
+        "project": "219011",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2026-06-05/ads.pdf"
+      },
+      "82024-113553": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2020-10-30",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "82024-113553",
+        "lead_days": 152,
+        "origin": "2020-05-31",
+        "page": 8,
+        "project": "113553",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-12-04/ads.pdf"
+      },
+      "82025-113126": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2020-10-30",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "82025-113126",
+        "lead_days": 152,
+        "origin": "2020-05-31",
+        "page": 9,
+        "project": "113126",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-12-04/ads.pdf"
+      },
+      "82123-129149": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2026-02-27",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "82123-129149",
+        "lead_days": 180,
+        "origin": "2025-08-31",
+        "page": 12,
+        "project": "129149",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2026-04-03/ads.pdf"
+      },
+      "82700-200121": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2022-04-08",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "82700-200121",
+        "lead_days": 67,
+        "origin": "2022-01-31",
+        "page": 48,
+        "project": "200121",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-05-06/ads.pdf"
+      },
+      "sault:B-43-23": {
+        "basis": "city notice specifies first day specifications/bid forms were available",
+        "day": "2023-12-11",
+        "had_edge": true,
+        "had_plan": true,
+        "id": "sault:B-43-23",
+        "lead_days": 102,
+        "origin": "2023-08-31",
+        "project": "sault",
+        "url": "https://go.boarddocs.com/mi/sault/Board.nsf/files/CZXQ2L66972B/%24file/RFP%20B-43-23.pdf"
+      },
+      "wayne:37-23-085": {
+        "basis": "dated county solicitation notice",
+        "day": "2023-04-20",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "wayne:37-23-085",
+        "lead_days": 171,
+        "origin": "2022-10-31",
+        "project": "haggerty",
+        "url": "https://www.waynecountymi.gov/News/Executive/2023/Government-bid-opportunities-and-RFP"
+      }
+    },
+    "plan": {
+      "41027-123922": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2019-02-01",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "41027-123922",
+        "lead_days": 1,
+        "origin": "2019-01-31",
+        "page": 27,
+        "project": "123922",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2019-03-01/ads.pdf"
+      },
+      "50000-207178": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2021-01-26",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "50000-207178",
+        "lead_days": 179,
+        "origin": "2020-07-31",
+        "page": 4,
+        "project": "207178",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-04-09/ads.pdf"
+      },
+      "50000-215809": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2024-10-25",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "50000-215809",
+        "lead_days": 25,
+        "origin": "2024-09-30",
+        "page": 2,
+        "project": "215809",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-12-06/ads.pdf"
+      },
+      "58151-125868": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2022-01-07",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "58151-125868",
+        "lead_days": 7,
+        "origin": "2021-12-31",
+        "page": 3,
+        "project": "126916",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-02-23/ads.pdf"
+      },
+      "63022-124103": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2021-10-29",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "63022-124103",
+        "lead_days": 151,
+        "origin": "2021-05-31",
+        "page": 1,
+        "project": "124103",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-12-15/ads.pdf"
+      },
+      "63102-200122": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2024-09-20",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "63102-200122",
+        "lead_days": 173,
+        "origin": "2024-03-31",
+        "page": 2,
+        "project": "204305",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-11-01/ads.pdf"
+      },
+      "63112-121505": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2020-01-17",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "63112-121505",
+        "lead_days": 17,
+        "origin": "2019-12-31",
+        "page": 2,
+        "project": "121505",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-02-21/ads.pdf"
+      },
+      "63173-209677": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2023-01-27",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "63173-209677",
+        "lead_days": 27,
+        "origin": "2022-12-31",
+        "page": 19,
+        "project": "210074",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-03-03/ads.pdf"
+      },
+      "81000-204889": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2022-04-15",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "81000-204889",
+        "lead_days": 166,
+        "origin": "2021-10-31",
+        "page": 66,
+        "project": "204889",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-05-06/ads.pdf"
+      },
+      "82000-217037": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2023-08-25",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "82000-217037",
+        "lead_days": 178,
+        "origin": "2023-02-28",
+        "page": 2,
+        "project": "217037",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-10-06/ads.pdf"
+      },
+      "82022-201225": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2025-10-03",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "82022-201225",
+        "lead_days": 156,
+        "origin": "2025-04-30",
+        "page": 1,
+        "project": "208609",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-11-21/ads.pdf"
+      },
+      "82024-113553": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2020-10-30",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "82024-113553",
+        "lead_days": 152,
+        "origin": "2020-05-31",
+        "page": 8,
+        "project": "113553",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-12-04/ads.pdf"
+      },
+      "82025-113126": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2020-10-30",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "82025-113126",
+        "lead_days": 152,
+        "origin": "2020-05-31",
+        "page": 9,
+        "project": "113126",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-12-04/ads.pdf"
+      },
+      "82062-202534": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2021-10-22",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "82062-202534",
+        "lead_days": 175,
+        "origin": "2021-04-30",
+        "page": 2,
+        "project": "202534",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-12-03/ads.pdf"
+      },
+      "82700-200121": {
+        "basis": "printed Date Advertised, exact JobNet ID",
+        "day": "2022-04-08",
+        "had_edge": false,
+        "had_plan": true,
+        "id": "82700-200121",
+        "lead_days": 67,
+        "origin": "2022-01-31",
+        "page": 48,
+        "project": "200121",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-05-06/ads.pdf"
+      }
+    }
+  },
+  "horizon_days": 180,
+  "label": "First retained dated public bid invitation. Unknown job matches masked for training.",
+  "origins": 96,
+  "pins": {
+    "ADS-CUTOFF.json": "54b1eb06914112cc06d4b79b3bbe0a8623bfbb061ed03f6d7bb5329f68393f09",
+    "SIX-YEAR-LOCK.json": "69cf0c736b0ec15d001e4b2c88f7805d786ceb3d773a4e70ab804ade7e7adfbb",
+    "archive.py": "5fdd0d1988d1d9d61b003d2e3ecef7d5843b5e5d655b2626f6d2a9e339234d55",
+    "cases.json": "eb42cbb13aa066a073a6ff951e7d4a3af238a087fb7106182f2944aa4ce01754",
+    "dependency_replay.py": "033c093375e49e21f65a5cc09f185f5056b64f930a00bb05a0106b910d2a725c",
+    "graph_model.py": "3f13e286ac7a65c4372868363b66e333602313ddd0b7d06b608120be8df4b589",
+    "mdot-index.capture": "c8073ac84961b59f664984c4fe4edcc2372203ab96041af3bf83ace501499f50"
+  },
+  "queues": {
+    "2019-01-31": {
+      "flat": [
+        "128597",
+        "128601",
+        "129949",
+        "117992",
+        "113387"
+      ],
+      "graph": [
+        "128597",
+        "128601",
+        "129949",
+        "117992",
+        "113387"
+      ],
+      "plan": [
+        "123922",
+        "128096",
+        "113387",
+        "129949",
+        "128597"
+      ]
+    },
+    "2019-02-28": {
+      "flat": [
+        "128597",
+        "128601",
+        "129949",
+        "117992",
+        "113387"
+      ],
+      "graph": [
+        "128597",
+        "128601",
+        "129949",
+        "117992",
+        "113387"
+      ],
+      "plan": [
+        "128096",
+        "129949",
+        "113387",
+        "128597",
+        "128601"
+      ]
+    },
+    "2019-03-31": {
+      "flat": [
+        "128597",
+        "128601",
+        "129949",
+        "117992",
+        "113387"
+      ],
+      "graph": [
+        "128597",
+        "128601",
+        "129949",
+        "117992",
+        "113387"
+      ],
+      "plan": [
+        "128096",
+        "129949",
+        "113387",
+        "128597",
+        "128601"
+      ]
+    },
+    "2019-04-30": {
+      "flat": [
+        "128597",
+        "117992",
+        "122575",
+        "117335",
+        "128601"
+      ],
+      "graph": [
+        "128597",
+        "117992",
+        "122575",
+        "117335",
+        "128601"
+      ],
+      "plan": [
+        "128096",
+        "129949",
+        "113387",
+        "128597",
+        "128601"
+      ]
+    },
+    "2019-05-31": {
+      "flat": [
+        "128597",
+        "117992",
+        "122575",
+        "117335",
+        "128601"
+      ],
+      "graph": [
+        "128597",
+        "117992",
+        "122575",
+        "117335",
+        "128601"
+      ],
+      "plan": [
+        "128096",
+        "129949",
+        "113387",
+        "128597",
+        "128601"
+      ]
+    },
+    "2019-06-30": {
+      "flat": [
+        "128597",
+        "117992",
+        "122575",
+        "117335",
+        "128601"
+      ],
+      "graph": [
+        "128597",
+        "117992",
+        "122575",
+        "117335",
+        "128601"
+      ],
+      "plan": [
+        "128096",
+        "129949",
+        "113387",
+        "128597",
+        "128601"
+      ]
+    },
+    "2019-07-31": {
+      "flat": [
+        "128597",
+        "117992",
+        "122575",
+        "117335",
+        "128601"
+      ],
+      "graph": [
+        "128597",
+        "117992",
+        "122575",
+        "117335",
+        "128601"
+      ],
+      "plan": [
+        "128096",
+        "129949",
+        "113387",
+        "128597",
+        "128601"
+      ]
+    },
+    "2019-08-31": {
+      "flat": [
+        "128597",
+        "117992",
+        "122575",
+        "117335",
+        "128601"
+      ],
+      "graph": [
+        "128597",
+        "117992",
+        "122575",
+        "117335",
+        "128601"
+      ],
+      "plan": [
+        "128096",
+        "129949",
+        "113387",
+        "128597",
+        "128601"
+      ]
+    },
+    "2019-09-30": {
+      "flat": [
+        "128597",
+        "117992",
+        "122575",
+        "117335",
+        "128601"
+      ],
+      "graph": [
+        "128597",
+        "117992",
+        "122575",
+        "117335",
+        "128601"
+      ],
+      "plan": [
+        "128096",
+        "129949",
+        "113387",
+        "128597",
+        "128601"
+      ]
+    },
+    "2019-10-31": {
+      "flat": [
+        "128597",
+        "117992",
+        "122575",
+        "117335",
+        "128601"
+      ],
+      "graph": [
+        "128597",
+        "117992",
+        "122575",
+        "117335",
+        "128601"
+      ],
+      "plan": [
+        "128096",
+        "129949",
+        "113387",
+        "128597",
+        "128601"
+      ]
+    },
+    "2019-11-30": {
+      "flat": [
+        "128597",
+        "117992",
+        "122575",
+        "117335",
+        "128601"
+      ],
+      "graph": [
+        "128597",
+        "117992",
+        "122575",
+        "117335",
+        "128601"
+      ],
+      "plan": [
+        "128096",
+        "129949",
+        "113387",
+        "128597",
+        "128601"
+      ]
+    },
+    "2019-12-31": {
+      "flat": [
+        "128597",
+        "117992",
+        "122575",
+        "117335",
+        "113553"
+      ],
+      "graph": [
+        "128597",
+        "117992",
+        "122575",
+        "117335",
+        "113553"
+      ],
+      "plan": [
+        "128096",
+        "207178",
+        "121505",
+        "202534",
+        "113553"
+      ]
+    },
+    "2020-01-31": {
+      "flat": [
+        "113553",
+        "113126",
+        "205755",
+        "133062",
+        "128653"
+      ],
+      "graph": [
+        "113553",
+        "113126",
+        "205755",
+        "133062",
+        "128653"
+      ],
+      "plan": [
+        "207178",
+        "202534",
+        "113553",
+        "113126",
+        "124103"
+      ]
+    },
+    "2020-02-29": {
+      "flat": [
+        "113553",
+        "113126",
+        "205755",
+        "133062",
+        "202519"
+      ],
+      "graph": [
+        "113553",
+        "113126",
+        "205755",
+        "133062",
+        "202519"
+      ],
+      "plan": [
+        "207178",
+        "202534",
+        "113553",
+        "113126",
+        "124103"
+      ]
+    },
+    "2020-03-31": {
+      "flat": [
+        "113553",
+        "113126",
+        "205755",
+        "133062",
+        "202519"
+      ],
+      "graph": [
+        "113553",
+        "113126",
+        "205755",
+        "133062",
+        "202519"
+      ],
+      "plan": [
+        "207178",
+        "202534",
+        "113553",
+        "113126",
+        "124103"
+      ]
+    },
+    "2020-04-30": {
+      "flat": [
+        "113553",
+        "113126",
+        "133062",
+        "202519",
+        "202415"
+      ],
+      "graph": [
+        "113553",
+        "113126",
+        "133062",
+        "202519",
+        "202415"
+      ],
+      "plan": [
+        "207178",
+        "202534",
+        "113553",
+        "113126",
+        "124103"
+      ]
+    },
+    "2020-05-31": {
+      "flat": [
+        "113553",
+        "113126",
+        "133062",
+        "202519",
+        "202415"
+      ],
+      "graph": [
+        "113553",
+        "113126",
+        "133062",
+        "202519",
+        "202415"
+      ],
+      "plan": [
+        "207178",
+        "202534",
+        "113553",
+        "113126",
+        "124103"
+      ]
+    },
+    "2020-06-30": {
+      "flat": [
+        "113553",
+        "113126",
+        "133062",
+        "202519",
+        "202415"
+      ],
+      "graph": [
+        "113553",
+        "113126",
+        "133062",
+        "202519",
+        "202415"
+      ],
+      "plan": [
+        "207178",
+        "202534",
+        "113553",
+        "113126",
+        "124103"
+      ]
+    },
+    "2020-07-31": {
+      "flat": [
+        "113553",
+        "113126",
+        "133062",
+        "202519",
+        "202415"
+      ],
+      "graph": [
+        "113553",
+        "113126",
+        "133062",
+        "202519",
+        "202415"
+      ],
+      "plan": [
+        "207178",
+        "202534",
+        "113553",
+        "113126",
+        "124103"
+      ]
+    },
+    "2020-08-31": {
+      "flat": [
+        "113553",
+        "113126",
+        "133062",
+        "202519",
+        "202415"
+      ],
+      "graph": [
+        "113553",
+        "113126",
+        "133062",
+        "202519",
+        "202415"
+      ],
+      "plan": [
+        "207178",
+        "202534",
+        "113553",
+        "113126",
+        "124103"
+      ]
+    },
+    "2020-09-30": {
+      "flat": [
+        "113553",
+        "113126",
+        "133062",
+        "202519",
+        "202415"
+      ],
+      "graph": [
+        "113553",
+        "113126",
+        "133062",
+        "202519",
+        "202415"
+      ],
+      "plan": [
+        "207178",
+        "202534",
+        "113553",
+        "113126",
+        "124103"
+      ]
+    },
+    "2020-10-31": {
+      "flat": [
+        "133062",
+        "202415",
+        "200216",
+        "200217",
+        "126916"
+      ],
+      "graph": [
+        "133062",
+        "202415",
+        "200216",
+        "200217",
+        "126916"
+      ],
+      "plan": [
+        "207178",
+        "202534",
+        "124103",
+        "204002",
+        "200202"
+      ]
+    },
+    "2020-11-30": {
+      "flat": [
+        "133062",
+        "202415",
+        "200216",
+        "200217",
+        "126916"
+      ],
+      "graph": [
+        "133062",
+        "202415",
+        "200216",
+        "200217",
+        "126916"
+      ],
+      "plan": [
+        "207178",
+        "202534",
+        "124103",
+        "204002",
+        "200202"
+      ]
+    },
+    "2020-12-31": {
+      "flat": [
+        "133062",
+        "202415",
+        "200216",
+        "200217",
+        "126916"
+      ],
+      "graph": [
+        "133062",
+        "202415",
+        "200216",
+        "200217",
+        "126916"
+      ],
+      "plan": [
+        "207178",
+        "202534",
+        "124103",
+        "204002",
+        "200202"
+      ]
+    },
+    "2021-01-31": {
+      "flat": [
+        "133062",
+        "202415",
+        "200216",
+        "200217",
+        "126916"
+      ],
+      "graph": [
+        "133062",
+        "202415",
+        "200216",
+        "200217",
+        "126916"
+      ],
+      "plan": [
+        "202534",
+        "124103",
+        "204002",
+        "200202",
+        "204889"
+      ]
+    },
+    "2021-02-28": {
+      "flat": [
+        "133062",
+        "202415",
+        "200216",
+        "200217",
+        "126916"
+      ],
+      "graph": [
+        "133062",
+        "202415",
+        "200216",
+        "200217",
+        "126916"
+      ],
+      "plan": [
+        "202534",
+        "124103",
+        "204002",
+        "200202",
+        "204889"
+      ]
+    },
+    "2021-03-31": {
+      "flat": [
+        "200216",
+        "200217",
+        "126916",
+        "207707",
+        "207705"
+      ],
+      "graph": [
+        "200216",
+        "200217",
+        "126916",
+        "207707",
+        "207705"
+      ],
+      "plan": [
+        "202534",
+        "124103",
+        "204002",
+        "200202",
+        "204889"
+      ]
+    },
+    "2021-04-30": {
+      "flat": [
+        "200216",
+        "200217",
+        "126916",
+        "207707",
+        "207705"
+      ],
+      "graph": [
+        "200216",
+        "200217",
+        "126916",
+        "207707",
+        "207705"
+      ],
+      "plan": [
+        "202534",
+        "124103",
+        "204002",
+        "200202",
+        "204889"
+      ]
+    },
+    "2021-05-31": {
+      "flat": [
+        "200216",
+        "200217",
+        "126916",
+        "207707",
+        "207705"
+      ],
+      "graph": [
+        "200216",
+        "200217",
+        "126916",
+        "207707",
+        "207705"
+      ],
+      "plan": [
+        "202534",
+        "124103",
+        "204002",
+        "200202",
+        "204889"
+      ]
+    },
+    "2021-06-30": {
+      "flat": [
+        "200216",
+        "200217",
+        "126916",
+        "207707",
+        "207705"
+      ],
+      "graph": [
+        "200216",
+        "200217",
+        "126916",
+        "207707",
+        "207705"
+      ],
+      "plan": [
+        "202534",
+        "124103",
+        "204002",
+        "200202",
+        "204889"
+      ]
+    },
+    "2021-07-31": {
+      "flat": [
+        "200216",
+        "200217",
+        "126916",
+        "207707",
+        "132974"
+      ],
+      "graph": [
+        "200216",
+        "200217",
+        "126916",
+        "207707",
+        "132974"
+      ],
+      "plan": [
+        "202534",
+        "124103",
+        "204002",
+        "200202",
+        "204889"
+      ]
+    },
+    "2021-08-31": {
+      "flat": [
+        "200216",
+        "200217",
+        "126916",
+        "207707",
+        "132974"
+      ],
+      "graph": [
+        "200216",
+        "200217",
+        "126916",
+        "207707",
+        "132974"
+      ],
+      "plan": [
+        "202534",
+        "124103",
+        "204002",
+        "200202",
+        "204889"
+      ]
+    },
+    "2021-09-30": {
+      "flat": [
+        "200216",
+        "200217",
+        "126916",
+        "207707",
+        "132974"
+      ],
+      "graph": [
+        "200216",
+        "200217",
+        "126916",
+        "207707",
+        "132974"
+      ],
+      "plan": [
+        "202534",
+        "124103",
+        "204002",
+        "200202",
+        "204889"
+      ]
+    },
+    "2021-10-31": {
+      "flat": [
+        "200216",
+        "200217",
+        "126916",
+        "207707",
+        "132974"
+      ],
+      "graph": [
+        "200216",
+        "200217",
+        "126916",
+        "207707",
+        "132974"
+      ],
+      "plan": [
+        "204002",
+        "200202",
+        "204889",
+        "206475",
+        "204356"
+      ]
+    },
+    "2021-11-30": {
+      "flat": [
+        "200216",
+        "200217",
+        "126916",
+        "207707",
+        "132974"
+      ],
+      "graph": [
+        "200216",
+        "200217",
+        "126916",
+        "207707",
+        "132974"
+      ],
+      "plan": [
+        "204002",
+        "200202",
+        "204889",
+        "206475",
+        "204356"
+      ]
+    },
+    "2021-12-31": {
+      "flat": [
+        "200216",
+        "200217",
+        "207707",
+        "207703",
+        "207701"
+      ],
+      "graph": [
+        "200216",
+        "200217",
+        "207707",
+        "207703",
+        "207701"
+      ],
+      "plan": [
+        "130035",
+        "123138",
+        "126916",
+        "204968",
+        "113501"
+      ]
+    },
+    "2022-01-31": {
+      "flat": [
+        "204968",
+        "200121",
+        "115865",
+        "202036",
+        "212704"
+      ],
+      "graph": [
+        "204968",
+        "200121",
+        "115865",
+        "202036",
+        "212704"
+      ],
+      "plan": [
+        "130035",
+        "123138",
+        "204968",
+        "113501",
+        "200121"
+      ]
+    },
+    "2022-02-28": {
+      "flat": [
+        "204968",
+        "200121",
+        "115865",
+        "202036",
+        "212704"
+      ],
+      "graph": [
+        "204968",
+        "200121",
+        "115865",
+        "202036",
+        "212704"
+      ],
+      "plan": [
+        "130035",
+        "123138",
+        "204968",
+        "113501",
+        "200121"
+      ]
+    },
+    "2022-03-31": {
+      "flat": [
+        "204968",
+        "200121",
+        "115865",
+        "202036",
+        "212704"
+      ],
+      "graph": [
+        "204968",
+        "200121",
+        "115865",
+        "202036",
+        "212704"
+      ],
+      "plan": [
+        "130035",
+        "123138",
+        "204968",
+        "113501",
+        "200121"
+      ]
+    },
+    "2022-04-30": {
+      "flat": [
+        "212704",
+        "202036",
+        "115865",
+        "204968",
+        "206565"
+      ],
+      "graph": [
+        "212704",
+        "202036",
+        "115865",
+        "204968",
+        "206565"
+      ],
+      "plan": [
+        "130035",
+        "123138",
+        "204968",
+        "113501",
+        "115865"
+      ]
+    },
+    "2022-05-31": {
+      "flat": [
+        "212704",
+        "202036",
+        "115865",
+        "204968",
+        "206565"
+      ],
+      "graph": [
+        "212704",
+        "202036",
+        "115865",
+        "204968",
+        "206565"
+      ],
+      "plan": [
+        "130035",
+        "123138",
+        "204968",
+        "113501",
+        "115865"
+      ]
+    },
+    "2022-06-30": {
+      "flat": [
+        "212704",
+        "202036",
+        "115865",
+        "204968",
+        "206565"
+      ],
+      "graph": [
+        "212704",
+        "202036",
+        "115865",
+        "204968",
+        "206565"
+      ],
+      "plan": [
+        "130035",
+        "123138",
+        "204968",
+        "113501",
+        "115865"
+      ]
+    },
+    "2022-07-31": {
+      "flat": [
+        "212704",
+        "202036",
+        "115865",
+        "204968",
+        "206565"
+      ],
+      "graph": [
+        "212704",
+        "202036",
+        "115865",
+        "204968",
+        "206565"
+      ],
+      "plan": [
+        "130035",
+        "123138",
+        "204968",
+        "113501",
+        "115865"
+      ]
+    },
+    "2022-08-31": {
+      "flat": [
+        "212704",
+        "202036",
+        "115865",
+        "204968",
+        "206565"
+      ],
+      "graph": [
+        "212704",
+        "202036",
+        "115865",
+        "204968",
+        "206565"
+      ],
+      "plan": [
+        "130035",
+        "123138",
+        "204968",
+        "113501",
+        "115865"
+      ]
+    },
+    "2022-09-30": {
+      "flat": [
+        "212704",
+        "202036",
+        "115865",
+        "204968",
+        "206565"
+      ],
+      "graph": [
+        "212704",
+        "202036",
+        "115865",
+        "204968",
+        "206565"
+      ],
+      "plan": [
+        "130035",
+        "123138",
+        "204968",
+        "113501",
+        "115865"
+      ]
+    },
+    "2022-10-31": {
+      "flat": [
+        "204968",
+        "115865",
+        "202036",
+        "haggerty",
+        "130035"
+      ],
+      "graph": [
+        "204968",
+        "115865",
+        "202036",
+        "haggerty",
+        "130035"
+      ],
+      "plan": [
+        "130035",
+        "123138",
+        "204968",
+        "113501",
+        "115865"
+      ]
+    },
+    "2022-11-30": {
+      "flat": [
+        "204968",
+        "115865",
+        "202036",
+        "haggerty",
+        "130035"
+      ],
+      "graph": [
+        "204968",
+        "115865",
+        "202036",
+        "haggerty",
+        "130035"
+      ],
+      "plan": [
+        "130035",
+        "123138",
+        "204968",
+        "113501",
+        "115865"
+      ]
+    },
+    "2022-12-31": {
+      "flat": [
+        "204968",
+        "115865",
+        "202036",
+        "217037",
+        "217033"
+      ],
+      "graph": [
+        "204968",
+        "115865",
+        "202036",
+        "217037",
+        "217033"
+      ],
+      "plan": [
+        "130035",
+        "210074",
+        "217037",
+        "123138",
+        "204968"
+      ]
+    },
+    "2023-01-31": {
+      "flat": [
+        "204968",
+        "115865",
+        "202036",
+        "217037",
+        "217033"
+      ],
+      "graph": [
+        "204968",
+        "115865",
+        "202036",
+        "217037",
+        "217033"
+      ],
+      "plan": [
+        "130035",
+        "217037",
+        "123138",
+        "204968",
+        "113501"
+      ]
+    },
+    "2023-02-28": {
+      "flat": [
+        "204968",
+        "115865",
+        "202036",
+        "217037",
+        "217033"
+      ],
+      "graph": [
+        "204968",
+        "115865",
+        "202036",
+        "217037",
+        "217033"
+      ],
+      "plan": [
+        "130035",
+        "217037",
+        "123138",
+        "204968",
+        "113501"
+      ]
+    },
+    "2023-03-31": {
+      "flat": [
+        "204968",
+        "115865",
+        "202036",
+        "217037",
+        "217033"
+      ],
+      "graph": [
+        "204968",
+        "115865",
+        "202036",
+        "217037",
+        "217033"
+      ],
+      "plan": [
+        "130035",
+        "217037",
+        "123138",
+        "204968",
+        "113501"
+      ]
+    },
+    "2023-04-30": {
+      "flat": [
+        "204968",
+        "115865",
+        "202036",
+        "217037",
+        "130035"
+      ],
+      "graph": [
+        "204968",
+        "115865",
+        "202036",
+        "217037",
+        "130035"
+      ],
+      "plan": [
+        "130035",
+        "217037",
+        "123138",
+        "204968",
+        "113501"
+      ]
+    },
+    "2023-05-31": {
+      "flat": [
+        "204968",
+        "115865",
+        "202036",
+        "217037",
+        "130035"
+      ],
+      "graph": [
+        "204968",
+        "115865",
+        "202036",
+        "217037",
+        "130035"
+      ],
+      "plan": [
+        "130035",
+        "217037",
+        "123138",
+        "204968",
+        "113501"
+      ]
+    },
+    "2023-06-30": {
+      "flat": [
+        "204968",
+        "115865",
+        "202036",
+        "217037",
+        "130035"
+      ],
+      "graph": [
+        "204968",
+        "115865",
+        "202036",
+        "217037",
+        "130035"
+      ],
+      "plan": [
+        "130035",
+        "217037",
+        "123138",
+        "204968",
+        "113501"
+      ]
+    },
+    "2023-07-31": {
+      "flat": [
+        "130035",
+        "123138",
+        "206512",
+        "206556",
+        "204968"
+      ],
+      "graph": [
+        "orion",
+        "130035",
+        "123138",
+        "206512",
+        "206556"
+      ],
+      "plan": [
+        "130035",
+        "217037",
+        "123138",
+        "204968",
+        "113501"
+      ]
+    },
+    "2023-08-31": {
+      "flat": [
+        "130035",
+        "123138",
+        "206512",
+        "206556",
+        "orion"
+      ],
+      "graph": [
+        "orion",
+        "sault",
+        "130035",
+        "123138",
+        "206512"
+      ],
+      "plan": [
+        "130035",
+        "123138",
+        "204968",
+        "113501",
+        "217033"
+      ]
+    },
+    "2023-09-30": {
+      "flat": [
+        "130035",
+        "123138",
+        "206512",
+        "206556",
+        "orion"
+      ],
+      "graph": [
+        "orion",
+        "sault",
+        "130035",
+        "123138",
+        "206512"
+      ],
+      "plan": [
+        "130035",
+        "123138",
+        "204968",
+        "113501",
+        "217033"
+      ]
+    },
+    "2023-10-31": {
+      "flat": [
+        "130035",
+        "orion",
+        "123138",
+        "206512",
+        "206556"
+      ],
+      "graph": [
+        "orion",
+        "sault",
+        "130035",
+        "123138",
+        "206512"
+      ],
+      "plan": [
+        "130035",
+        "123138",
+        "204968",
+        "113501",
+        "217033"
+      ]
+    },
+    "2023-11-30": {
+      "flat": [
+        "orion",
+        "130035",
+        "123138",
+        "206512",
+        "206556"
+      ],
+      "graph": [
+        "sault",
+        "orion",
+        "130035",
+        "123138",
+        "206512"
+      ],
+      "plan": [
+        "130035",
+        "123138",
+        "204968",
+        "113501",
+        "217033"
+      ]
+    },
+    "2023-12-31": {
+      "flat": [
+        "123138",
+        "206512",
+        "206556",
+        "204968",
+        "115865"
+      ],
+      "graph": [
+        "123138",
+        "206512",
+        "206556",
+        "204968",
+        "115865"
+      ],
+      "plan": [
+        "204305",
+        "208609",
+        "213488",
+        "209084",
+        "123138"
+      ]
+    },
+    "2024-01-31": {
+      "flat": [
+        "217033",
+        "213262",
+        "217599",
+        "209084",
+        "217039"
+      ],
+      "graph": [
+        "217033",
+        "213262",
+        "217599",
+        "209084",
+        "215809"
+      ],
+      "plan": [
+        "204305",
+        "208609",
+        "213488",
+        "209084",
+        "217039"
+      ]
+    },
+    "2024-02-29": {
+      "flat": [
+        "217033",
+        "213262",
+        "217599",
+        "209084",
+        "217039"
+      ],
+      "graph": [
+        "217033",
+        "213262",
+        "217599",
+        "209084",
+        "215809"
+      ],
+      "plan": [
+        "204305",
+        "208609",
+        "213488",
+        "209084",
+        "217039"
+      ]
+    },
+    "2024-03-31": {
+      "flat": [
+        "217033",
+        "213262",
+        "217599",
+        "209084",
+        "217039"
+      ],
+      "graph": [
+        "217033",
+        "213262",
+        "217599",
+        "209084",
+        "215809"
+      ],
+      "plan": [
+        "204305",
+        "208609",
+        "213488",
+        "209084",
+        "217039"
+      ]
+    },
+    "2024-04-30": {
+      "flat": [
+        "217033",
+        "213262",
+        "217599",
+        "215809",
+        "217702"
+      ],
+      "graph": [
+        "217033",
+        "213262",
+        "217599",
+        "215809",
+        "217702"
+      ],
+      "plan": [
+        "204305",
+        "208609",
+        "213488",
+        "209084",
+        "217039"
+      ]
+    },
+    "2024-05-31": {
+      "flat": [
+        "217033",
+        "213262",
+        "217599",
+        "215809",
+        "217702"
+      ],
+      "graph": [
+        "217033",
+        "213262",
+        "217599",
+        "215809",
+        "217702"
+      ],
+      "plan": [
+        "204305",
+        "208609",
+        "213488",
+        "209084",
+        "217039"
+      ]
+    },
+    "2024-06-30": {
+      "flat": [
+        "217033",
+        "213262",
+        "217599",
+        "215809",
+        "209084"
+      ],
+      "graph": [
+        "217033",
+        "213262",
+        "217599",
+        "215809",
+        "217702"
+      ],
+      "plan": [
+        "204305",
+        "208609",
+        "213488",
+        "209084",
+        "217039"
+      ]
+    },
+    "2024-07-31": {
+      "flat": [
+        "217033",
+        "213262",
+        "217599",
+        "209084",
+        "217039"
+      ],
+      "graph": [
+        "217033",
+        "213262",
+        "217599",
+        "209084",
+        "217039"
+      ],
+      "plan": [
+        "204305",
+        "208609",
+        "213488",
+        "209084",
+        "217039"
+      ]
+    },
+    "2024-08-31": {
+      "flat": [
+        "217033",
+        "213262",
+        "217599",
+        "209084",
+        "217039"
+      ],
+      "graph": [
+        "217033",
+        "213262",
+        "217599",
+        "209084",
+        "217039"
+      ],
+      "plan": [
+        "204305",
+        "208609",
+        "213488",
+        "209084",
+        "217039"
+      ]
+    },
+    "2024-09-30": {
+      "flat": [
+        "217033",
+        "213262",
+        "217599",
+        "217039",
+        "129149"
+      ],
+      "graph": [
+        "217033",
+        "213262",
+        "217599",
+        "217039",
+        "129149"
+      ],
+      "plan": [
+        "208609",
+        "213488",
+        "217039",
+        "217033",
+        "215809"
+      ]
+    },
+    "2024-10-31": {
+      "flat": [
+        "217599",
+        "213262",
+        "217033",
+        "129149",
+        "217039"
+      ],
+      "graph": [
+        "217599",
+        "213262",
+        "217033",
+        "129149",
+        "217039"
+      ],
+      "plan": [
+        "208609",
+        "213488",
+        "217039",
+        "217033",
+        "219011"
+      ]
+    },
+    "2024-11-30": {
+      "flat": [
+        "217599",
+        "213262",
+        "217033",
+        "129149",
+        "217039"
+      ],
+      "graph": [
+        "217599",
+        "213262",
+        "217033",
+        "129149",
+        "217039"
+      ],
+      "plan": [
+        "208609",
+        "213488",
+        "217039",
+        "217033",
+        "219011"
+      ]
+    },
+    "2024-12-31": {
+      "flat": [
+        "129149",
+        "220567",
+        "220321",
+        "220323",
+        "217693"
+      ],
+      "graph": [
+        "129149",
+        "220567",
+        "220321",
+        "220323",
+        "217693"
+      ],
+      "plan": [
+        "130035",
+        "218427",
+        "208609",
+        "210324",
+        "214269"
+      ]
+    },
+    "2025-01-31": {
+      "flat": [
+        "129149",
+        "220567",
+        "217693",
+        "217039",
+        "214269"
+      ],
+      "graph": [
+        "129149",
+        "220567",
+        "217693",
+        "217039",
+        "214269"
+      ],
+      "plan": [
+        "130035",
+        "218427",
+        "208609",
+        "210324",
+        "214269"
+      ]
+    },
+    "2025-02-28": {
+      "flat": [
+        "129149",
+        "217693",
+        "217039",
+        "214269",
+        "218989"
+      ],
+      "graph": [
+        "129149",
+        "217693",
+        "217039",
+        "214269",
+        "218989"
+      ],
+      "plan": [
+        "130035",
+        "218427",
+        "208609",
+        "210324",
+        "214269"
+      ]
+    },
+    "2025-03-31": {
+      "flat": [
+        "129149",
+        "217693",
+        "217039",
+        "214269",
+        "218989"
+      ],
+      "graph": [
+        "129149",
+        "217693",
+        "217039",
+        "214269",
+        "218989"
+      ],
+      "plan": [
+        "130035",
+        "218427",
+        "208609",
+        "210324",
+        "214269"
+      ]
+    },
+    "2025-04-30": {
+      "flat": [
+        "129149",
+        "217693",
+        "217039",
+        "214269",
+        "218989"
+      ],
+      "graph": [
+        "129149",
+        "217693",
+        "217039",
+        "214269",
+        "218989"
+      ],
+      "plan": [
+        "130035",
+        "218427",
+        "208609",
+        "210324",
+        "214269"
+      ]
+    },
+    "2025-05-31": {
+      "flat": [
+        "129149",
+        "217039",
+        "214269",
+        "218989",
+        "207406"
+      ],
+      "graph": [
+        "129149",
+        "217039",
+        "214269",
+        "218989",
+        "207406"
+      ],
+      "plan": [
+        "130035",
+        "218427",
+        "208609",
+        "210324",
+        "214269"
+      ]
+    },
+    "2025-06-30": {
+      "flat": [
+        "129149",
+        "217039",
+        "214269",
+        "218989",
+        "207406"
+      ],
+      "graph": [
+        "129149",
+        "217039",
+        "214269",
+        "218989",
+        "207406"
+      ],
+      "plan": [
+        "130035",
+        "218427",
+        "208609",
+        "210324",
+        "214269"
+      ]
+    },
+    "2025-07-31": {
+      "flat": [
+        "129149",
+        "218969",
+        "219015",
+        "218989",
+        "207406"
+      ],
+      "graph": [
+        "129149",
+        "218969",
+        "219015",
+        "218989",
+        "207406"
+      ],
+      "plan": [
+        "130035",
+        "218427",
+        "208609",
+        "210324",
+        "214269"
+      ]
+    },
+    "2025-08-31": {
+      "flat": [
+        "129149",
+        "218969",
+        "219015",
+        "218989",
+        "207406"
+      ],
+      "graph": [
+        "129149",
+        "218969",
+        "219015",
+        "218989",
+        "207406"
+      ],
+      "plan": [
+        "130035",
+        "218427",
+        "208609",
+        "210324",
+        "214269"
+      ]
+    },
+    "2025-09-30": {
+      "flat": [
+        "129149",
+        "218969",
+        "219015",
+        "218989",
+        "207406"
+      ],
+      "graph": [
+        "129149",
+        "218969",
+        "219015",
+        "218989",
+        "207406"
+      ],
+      "plan": [
+        "130035",
+        "218427",
+        "208609",
+        "210324",
+        "214269"
+      ]
+    },
+    "2025-10-31": {
+      "flat": [
+        "218989",
+        "207406",
+        "219011",
+        "129149",
+        "219015"
+      ],
+      "graph": [
+        "219011",
+        "207406",
+        "218989",
+        "129149",
+        "219015"
+      ],
+      "plan": [
+        "130035",
+        "218427",
+        "210324",
+        "214269",
+        "211921"
+      ]
+    },
+    "2025-11-30": {
+      "flat": [
+        "218989",
+        "207406",
+        "219011",
+        "129149",
+        "219015"
+      ],
+      "graph": [
+        "219011",
+        "207406",
+        "218989",
+        "129149",
+        "219015"
+      ],
+      "plan": [
+        "130035",
+        "218427",
+        "210324",
+        "214269",
+        "211921"
+      ]
+    },
+    "2025-12-31": {
+      "flat": [
+        "220843",
+        "201581",
+        "210044",
+        "214269",
+        "130035"
+      ],
+      "graph": [
+        "210044",
+        "201581",
+        "220843",
+        "214269",
+        "130035"
+      ],
+      "plan": [
+        "130035",
+        "218427",
+        "210324",
+        "214269",
+        "211921"
+      ]
+    }
+  },
+  "scope": "Historical diagnostic on reviewed dependencies with a frozen, incomplete plan roster.",
+  "scored_origins": 84,
+  "seeds": [
+    41,
+    42,
+    43
+  ],
+  "slots": {
+    "flat": 420,
+    "graph": 420,
+    "plan": 420
+  },
+  "yearly": {
+    "2019": {
+      "flat": {
+        "hits": 0,
+        "slots": 60
+      },
+      "graph": {
+        "hits": 0,
+        "slots": 60
+      },
+      "plan": {
+        "hits": 2,
+        "slots": 60
+      }
+    },
+    "2020": {
+      "flat": {
+        "hits": 6,
+        "slots": 60
+      },
+      "graph": {
+        "hits": 6,
+        "slots": 60
+      },
+      "plan": {
+        "hits": 3,
+        "slots": 60
+      }
+    },
+    "2021": {
+      "flat": {
+        "hits": 5,
+        "slots": 60
+      },
+      "graph": {
+        "hits": 5,
+        "slots": 60
+      },
+      "plan": {
+        "hits": 4,
+        "slots": 60
+      }
+    },
+    "2022": {
+      "flat": {
+        "hits": 3,
+        "slots": 60
+      },
+      "graph": {
+        "hits": 3,
+        "slots": 60
+      },
+      "plan": {
+        "hits": 2,
+        "slots": 60
+      }
+    },
+    "2023": {
+      "flat": {
+        "hits": 2,
+        "slots": 60
+      },
+      "graph": {
+        "hits": 3,
+        "slots": 60
+      },
+      "plan": {
+        "hits": 1,
+        "slots": 60
+      }
+    },
+    "2024": {
+      "flat": {
+        "hits": 5,
+        "slots": 60
+      },
+      "graph": {
+        "hits": 5,
+        "slots": 60
+      },
+      "plan": {
+        "hits": 2,
+        "slots": 60
+      }
+    },
+    "2025": {
+      "flat": {
+        "hits": 5,
+        "slots": 60
+      },
+      "graph": {
+        "hits": 5,
+        "slots": 60
+      },
+      "plan": {
+        "hits": 1,
+        "slots": 60
+      }
+    }
+  }
+}

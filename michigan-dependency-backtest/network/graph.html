@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reviewed relationships | Michigan Project Network</title>
+<link rel="stylesheet" href="/graph.css">
+<script type="module" src="/graph.js"></script>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <a class="site-name" aria-current="page" href="/">Michigan Project Network</a>
+    <nav aria-label="Main navigation">
+      <a href="/history/">Historical road network</a>
+      <a href="/forecast/">Live road forecast</a>
+      <a href="/public-projects/">Source coverage</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <h1>Reviewed project relationships</h1>
+  <p class="intro">Each arrow points from enabling work to the project it supports. Select an arrow to read the exact passage and open the original record.</p>
+  <section aria-labelledby="graph-title">
+    <div class="toolbar">
+      <h2 id="graph-title">Project graph</h2>
+      <label for="project">Show links for <select id="project" disabled><option value="">All reviewed projects</option></select></label>
+    </div>
+    <p id="coverage" class="muted" role="status">Loading reviewed relationships.</p>
+    <div class="workspace">
+      <div class="diagram" aria-label="Directed relationships" id="diagram"></div>
+      <aside class="panel" aria-labelledby="evidence-heading">
+        <h2 tabindex="-1" id="evidence-heading">Source evidence</h2>
+        <div id="evidence"><p class="muted">Select a relationship to see the source.</p></div>
+      </aside>
+    </div>
+  </section>
+  <section class="metrics" aria-labelledby="metrics-title">
+    <h2 id="metrics-title">What the forecast test found</h2>
+    <p id="lead" role="status">Loading historical results.</p>
+    <p id="comparison"></p>
+    <details id="lead-details" hidden><summary>See matched advertisements and lead times</summary><ol id="lead-list"></ol></details>
+    <p id="live" role="status">Checking current forecast availability.</p>
+    <p><a href="/forecast/">See live forecast status</a></p>
+  </section>
+</main>
+</body>
+</html>

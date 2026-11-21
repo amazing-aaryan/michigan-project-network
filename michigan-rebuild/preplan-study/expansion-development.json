@@ -1,0 +1,52 @@
+[
+  {
+    "id": "bay-vantage-wilder-road-access",
+    "scope": "Wilder Road freight and access improvements associated with Vantage Plastics' new Bangor Township manufacturing facility; TEDF grant segment was Patterson Road to Marquette Avenue, while later construction ad bundled the segment with adjacent Wilder, Truman Parkway, and Tiernan work.",
+    "jobs": ["MDOT TEDF Category A application 1352", "MDOT project 220011A", "Contract 09000-220011-2", "Bay County Road Commission local agreement 24-5277", "Vantage Plastics 4675 E. Wilder Road"],
+    "signal": {
+      "day": "2023-06-28",
+      "url": "https://bangortownship.org/wp-content/uploads/2023/11/PLANNING-MINUTES-06-JUNE-29-2023.pdf",
+      "page": 1,
+      "quote": "Approval of the driveways must be secured by the developer prior to beginning manufacturing activities at the site."
+    },
+    "plan": {
+      "day": "2023-10-05",
+      "url": "https://www.michigan.gov/whitmer/news/press-releases/2023/10/05/whitmer-awards-funding-to-make-infrastructure-upgrades-in-bay-county-supporting-93-jobs-in-the-area",
+      "quote": "The Bay County Road Commission was awarded a Transportation Economic Development Fund Category A grant by the Michigan Department of Transportation (MDOT) to improve approximately one-half mile of Wilder Road between Patterson Road and Marquette Avenue...",
+      "prior_checks": [
+        {
+          "day": "2023-06-28",
+          "url": "https://bangortownship.org/wp-content/uploads/2023/11/PLANNING-MINUTES-06-JUNE-29-2023.pdf",
+          "result": "The contemporaneous Bangor Planning Commission minutes identify Vantage Plastics at 4675 E. Wilder Road, require Bay County Road Commission approval of its existing commercial access before manufacturing, and report the site plan was starting engineering. They do not mention the later Patterson-to-Marquette road reconstruction grant scope."
+        },
+        {
+          "day": "2023-07-20",
+          "url": "https://www.baycitymi.gov/DocumentCenter/View/7108/July-20-2023",
+          "result": "Bay City Coordinating Council minutes call a Wilder/Tiernan/Truman Parkway road reconstruction a partnership opportunity and TIFA project. This precedes the Oct. 5 TEDF award, but minutes describe a presented opportunity, not a formally adopted construction plan, and do not name Vantage."
+        },
+        {
+          "day": "2022-06-24",
+          "url": "https://www.baycounty-mi.gov/Docs/BCATS/BCATS%20Approved%20TIP%202023-24-25-26.pdf",
+          "result": "The dated FY 2023-2026 BCATS TIP was searched for Vantage, contract 220011, and Wilder Road. It has no Vantage or 220011 match. Wilder references include unrelated rail-crossing gates and Monitor/3 Mile projects, not the later Patterson-to-Marquette grant segment. This bounded TIP check does not establish absence from BCRC budgets, the TEDF application, or all later amendments."
+        }
+      ]
+    },
+    "edge": {
+      "day": "2023-06-28",
+      "url": "https://bangortownship.org/wp-content/uploads/2023/11/PLANNING-MINUTES-06-JUNE-29-2023.pdf",
+      "page": 1,
+      "quote": "Approval of the driveways must be secured by the developer prior to beginning manufacturing activities at the site.",
+      "upstream": "Vantage Plastics new 4675 E. Wilder Road manufacturing facility and expansion",
+      "relation": 0,
+      "basis": "Early evidence is an access-dependency signal, not proof that the TEDF-funded roadway segment was already required by the company. MDOT's Oct. 5, 2023 release later explicitly links the Patterson-to-Marquette all-season freight improvements to Vantage operations."
+    },
+    "outcome": {
+      "day": "2024-10-04",
+      "id": "MDOT Contract 09000-220011-2; project 220011A; Nov. 1, 2024 letting; first located exact ad",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-11-01%2Fads.pdf",
+      "basis": "Original MDOT Notice of Advertisement states Date Advertised 10/4/2024 and describes 2.87 mi of Wilder Road repairs, widening and markings, including Patterson Road to Marquette Avenue. The ad bundles the TEDF segment with Wilder Road Bangor-to-Patterson and Marquette-to-Tiernan, Truman Parkway, and Tiernan Road work; not all advertised work is attributable to Vantage. Earlier Aug. 2, 2024 letting call 2408-003 for the same bundle was withdrawn, so Oct. 4 is the first located non-withdrawn advertisement."
+    },
+    "opening": null,
+    "early_cutoff": "2023-06-28"
+  }
+]

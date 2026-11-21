@@ -1,0 +1,111 @@
+[
+  {
+    "id": "muskegon-adelaide-pointe-public-road-extensions",
+    "scope": "New public streets within Adelaide Pointe (about 3,350 feet) and public road-access/roadway work through the former industrial property at 1204 W. Western Avenue; do not conflate with unrelated Western Avenue/MDOT corridor projects.",
+    "jobs": [],
+    "signal": {
+      "day": "2022-03-22",
+      "url": "https://www.muskegon-mi.gov/documents/view/3/3923/",
+      "quote": "The structure of this development agreement is quite different than other recent projects due to the large amount of new public infrastructure that is required to build out the project. We would essentially be funding the roads, water, sewer and other public amenities for a whole new district of the Nims neighborhood and an extension/connection of downtown to the lakefront.",
+      "basis": "City Commission packet for the amended/restated development agreement; staff says development interest accelerated public-infrastructure timing and placed installation responsibility on developer with City oversight."
+    },
+    "plan": {
+      "day": "2022-03-22",
+      "url": "https://www.muskegon-mi.gov/documents/view/3/3923/",
+      "quote": "The city will still bond the same amount to finance these, and retain a third party engineering firm to sign off on all scopes and have onsite construction inspections to insure the assets are built to public standards.",
+      "prior_checks": [
+        {
+          "day": null,
+          "url": "https://muskegon-mi.gov/cresources/adelaide/adelaide%20rfp.pdf",
+          "result": "City RFP for design/construction-engineering services describes roads, public access, and public improvements through the development. Search result states clarifications due March 17, 2022; exact issue date not verified from retained original bytes."
+        },
+        {
+          "day": "2022-04-25",
+          "url": "https://www.muskegon-mi.gov/documents/view/3/4468/",
+          "result": "Commission packet records the RFP was issued in February 2022 and the selected engineering firm would provide third-party construction engineering for public roads/utilities. This is engineering procurement, not the construction solicitation."
+        }
+      ]
+    },
+    "edge": {
+      "day": "2022-03-22",
+      "url": "https://www.muskegon-mi.gov/documents/view/3/3923/",
+      "quote": "The commercial building and marina are progressing ahead of schedule.",
+      "upstream": "Adelaide Pointe mixed-use waterfront redevelopment at 1204 W. Western Avenue",
+      "relation": 0,
+      "basis": "Same packet ties accelerated development interest and ahead-of-schedule buildings/marina to accelerated installation of new public roads/utilities. This establishes a documented dependency, not an independently measured causal effect."
+    },
+    "outcome": null,
+    "eligibility": "Not a qualifying dated-construction-ad case yet",
+    "outcome_search": {
+      "checked": "2026-11-21",
+      "sources": [
+        "https://www.muskegon-mi.gov/documents/view/3/4468/",
+        "https://muskegon-mi.gov/business-engagement/bid-opportunities/",
+        "https://www.muskegon-mi.gov/documents/type/63/general/"
+      ],
+      "result": "City record confirms developer hired Terra Contractors to install roads and utilities; the 2022 City RFP is for engineering services. No dated public invitation for the matching public-road construction scope found in reviewed City bid/archive or agreement records. Do not substitute consultant RFP, developer's private contract, later award/receipt, or unrelated MDOT letting as the construction ad. No MDOT JobNet ID located."
+    }
+  },
+  {
+    "id": "big-rapids-rust-avenue-three-housing-lots",
+    "scope": "Extend Rust Avenue beyond Escott Street to a cul-de-sac, add sewer/water, and create access for three city-owned residential lots bordering Clay Cliffs nature area",
+    "jobs": [
+      "Rust Avenue Extension Project",
+      "Resolution 21-74",
+      "Resolution 22-24",
+      "Project P0034"
+    ],
+    "signal": {
+      "day": "2021-04-21",
+      "url": "https://cms6.revize.com/revize/bigrapids/Document%20Center/Goverment/Boards%20And%20Commission/Agendas%20And%20Minutes/Planning%20Commission/Archives/Minutes/2021%20Minutes%20Archives.pdf",
+      "quote": "the road extension project would take place on the west end of Rust Avenue in City limits. The project was brought forward by City Staff and the property is City-owned. Rust Avenue would be extended, and three new residential lots would be created.",
+      "basis": "Planning Commission public hearing on site plan review; approved with conditions. The source says there were six audience members, no favorable speakers, two opposing speakers and written inquiries. A more preliminary possible-Rust-avenue lead appeared in the Sept. 16, 2020 housing-market discussion."
+    },
+    "plan": {
+      "day": "2021-04-21",
+      "url": "https://cms6.revize.com/revize/bigrapids/Document%20Center/Goverment/Boards%20And%20Commission/Agendas%20And%20Minutes/Planning%20Commission/Archives/Minutes/2021%20Minutes%20Archives.pdf",
+      "quote": "Motion was made by Megan Eppley, seconded by Kacey Thompson, that the Site Plan Application for the road extension of Rust Avenue at 610 Rust Avenue Vacated be approved with conditions.",
+      "prior_checks": [
+        {
+          "day": "2020-09-16",
+          "url": "https://cms6.revize.com/revize/bigrapids/Document%20Center/Goverment/Boards%20And%20Commission/Agendas%20And%20Minutes/Planning%20Commission/Archives/Minutes/2020%20Minutes%20Archive.pdf",
+          "result": "Planning Commission housing-market discussion named possible street extensions, including Rust Avenue, to build new housing; exploratory/general, not project approval or exact road scope."
+        },
+        {
+          "day": "2021-04-21",
+          "url": "https://cms6.revize.com/revize/bigrapids/Document%20Center/Goverment/Boards%20And%20Commission/Agendas%20And%20Minutes/Planning%20Commission/Archives/2021%20Minutes%20Archives.pdf",
+          "result": "Specific Rust Avenue site plan approved with conditions; westward cul-de-sac and three residential lots described."
+        },
+        {
+          "day": "2021-06-07",
+          "url": "https://cms6.revize.com/revize/bigrapidsmi/document_center/City%20Commission/Agendas%20%26%20Minutes/Archive/2021%20Archives.pdf",
+          "result": "Resolution states City-owned land west of Rust Avenue could be developed for housing and extension had Planning Commission recommendation. Earlier plan/site-plan chronology and original published notice not established by this search."
+        }
+      ]
+    },
+    "edge": {
+      "day": "2021-04-21",
+      "url": "https://cms6.revize.com/revize/bigrapids/Document%20Center/Goverment/Boards%20And%20Commission/Agendas%20And%20Minutes/Planning%20Commission/Archives/Minutes/2021%20Minutes%20Archives.pdf",
+      "quote": "The City of Big Rapids owns property located to the west of Rust Avenue which can be developed for housing",
+      "upstream": "Three new residential lots on city-owned land near Clay Cliffs nature area",
+      "relation": 0,
+      "basis": "The road extension provides access and frontage for city-owned lots; June 2021 resolution links road design/bid preparation to land division. Later city planning record explicitly says extension creates three residential lots."
+    },
+    "outcome": {
+      "day": "2022-03-21",
+      "id": "Rust Avenue Extension Project / Project P0034; five bids; Morningstar Enterprise award $173,182",
+      "url": "https://cms6.revize.com/revize/bigrapidsmi/document_center/City%20Commission/Agendas%20%26%20Minutes/Archive/2022%20Minutes%20Archives.pdf",
+      "basis": "Official commission resolution 22-24 accepts five submitted bids. Newspaper reports the scope includes roadway extension and water/sewer installation. Exact first construction-ad publication/opening date not found; award date is not advertisement date."
+    },
+    "eligibility": "Dated bid award verified; original dated construction advertisement still missing",
+    "outcome_search": {
+      "checked": "2026-11-21",
+      "sources": [
+        "https://cms6.revize.com/revize/bigrapidsmi/document_center/City%20Commission/Agendas%20%26%20Minutes/Archive/2022%20Minutes%20Archives.pdf",
+        "https://www.bigrapidsnews.com/news/article/Rust-Avenue-extension-will-soon-get-underway-17020546.php",
+        "https://www.bigrapidsnews.com/file/100/10/10010-PIO%20PROOF%2003.24.2022.pdf"
+      ],
+      "result": "Official award record confirms five bids and 2022-03-21 acceptance, but gives no original notice/publication or bid-opening date. March 24 legal notice is condensed commission proceedings, not a solicitation. Do not impute ad date from award or notice of award."
+    }
+  }
+]

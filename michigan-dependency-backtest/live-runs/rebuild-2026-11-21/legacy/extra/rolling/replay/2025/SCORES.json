@@ -1,0 +1,256 @@
+{
+  "target": 2025,
+  "roster": 777,
+  "unresolved": 713,
+  "scores": {
+    "all": {
+      "statewide": {
+        "matches": 64,
+        "correct_scope": 28,
+        "common_priced": 64,
+        "median_cost_factor": 1.6659742708640883,
+        "median_abs_dollars": 520543
+      },
+      "frozen_2015": {
+        "matches": 64,
+        "correct_scope": 28,
+        "common_priced": 64,
+        "median_cost_factor": 2.2733416799357036,
+        "median_abs_dollars": 650011
+      },
+      "single_year": {
+        "matches": 64,
+        "correct_scope": 20,
+        "common_priced": 64,
+        "median_cost_factor": 1.7193099961701463,
+        "median_abs_dollars": 685588
+      },
+      "history": {
+        "matches": 64,
+        "correct_scope": 24,
+        "common_priced": 64,
+        "median_cost_factor": 2.0232354561125336,
+        "median_abs_dollars": 701343
+      },
+      "fixed_links": {
+        "matches": 64,
+        "correct_scope": 27,
+        "common_priced": 64,
+        "median_cost_factor": 2.0398739696730654,
+        "median_abs_dollars": 763883
+      },
+      "learned_links": {
+        "matches": 64,
+        "correct_scope": 28,
+        "common_priced": 64,
+        "median_cost_factor": 2.016693916163008,
+        "median_abs_dollars": 728995
+      }
+    },
+    "explicit_municipality": {
+      "statewide": {
+        "matches": 28,
+        "correct_scope": 10,
+        "common_priced": 28,
+        "median_cost_factor": 1.53380645624531,
+        "median_abs_dollars": 457191
+      },
+      "frozen_2015": {
+        "matches": 28,
+        "correct_scope": 10,
+        "common_priced": 28,
+        "median_cost_factor": 1.8832849691768998,
+        "median_abs_dollars": 499860
+      },
+      "single_year": {
+        "matches": 28,
+        "correct_scope": 9,
+        "common_priced": 28,
+        "median_cost_factor": 1.6218719456235295,
+        "median_abs_dollars": 647511
+      },
+      "history": {
+        "matches": 28,
+        "correct_scope": 8,
+        "common_priced": 28,
+        "median_cost_factor": 1.694398734853036,
+        "median_abs_dollars": 655418
+      },
+      "fixed_links": {
+        "matches": 28,
+        "correct_scope": 8,
+        "common_priced": 28,
+        "median_cost_factor": 1.8263146561838526,
+        "median_abs_dollars": 725527
+      },
+      "learned_links": {
+        "matches": 28,
+        "correct_scope": 9,
+        "common_priced": 28,
+        "median_cost_factor": 1.694398734853036,
+        "median_abs_dollars": 697293
+      }
+    },
+    "excluding_ann_arbor": {
+      "statewide": {
+        "matches": 63,
+        "correct_scope": 28,
+        "common_priced": 63,
+        "median_cost_factor": 1.6214972353631287,
+        "median_abs_dollars": 519893
+      },
+      "frozen_2015": {
+        "matches": 63,
+        "correct_scope": 28,
+        "common_priced": 63,
+        "median_cost_factor": 2.2341417222870477,
+        "median_abs_dollars": 638986
+      },
+      "single_year": {
+        "matches": 63,
+        "correct_scope": 19,
+        "common_priced": 63,
+        "median_cost_factor": 1.6699130379443925,
+        "median_abs_dollars": 665069
+      },
+      "history": {
+        "matches": 63,
+        "correct_scope": 24,
+        "common_priced": 63,
+        "median_cost_factor": 1.9863920712856884,
+        "median_abs_dollars": 699117
+      },
+      "fixed_links": {
+        "matches": 63,
+        "correct_scope": 27,
+        "common_priced": 63,
+        "median_cost_factor": 2.0191974580570746,
+        "median_abs_dollars": 754420
+      },
+      "learned_links": {
+        "matches": 63,
+        "correct_scope": 28,
+        "common_priced": 63,
+        "median_cost_factor": 1.9735680010078078,
+        "median_abs_dollars": 703570
+      }
+    },
+    "endpoint_link": {
+      "statewide": {
+        "matches": 30,
+        "correct_scope": 14,
+        "common_priced": 30,
+        "median_cost_factor": 1.4628712001194586,
+        "median_abs_dollars": 369622
+      },
+      "frozen_2015": {
+        "matches": 30,
+        "correct_scope": 18,
+        "common_priced": 30,
+        "median_cost_factor": 1.8618717194434693,
+        "median_abs_dollars": 415208
+      },
+      "single_year": {
+        "matches": 30,
+        "correct_scope": 9,
+        "common_priced": 30,
+        "median_cost_factor": 1.9531234842447713,
+        "median_abs_dollars": 695679
+      },
+      "history": {
+        "matches": 30,
+        "correct_scope": 12,
+        "common_priced": 30,
+        "median_cost_factor": 2.239786406599115,
+        "median_abs_dollars": 763883
+      },
+      "fixed_links": {
+        "matches": 30,
+        "correct_scope": 16,
+        "common_priced": 30,
+        "median_cost_factor": 2.239786406599115,
+        "median_abs_dollars": 897930
+      },
+      "learned_links": {
+        "matches": 30,
+        "correct_scope": 16,
+        "common_priced": 30,
+        "median_cost_factor": 2.239786406599115,
+        "median_abs_dollars": 861520
+      }
+    },
+    "other_municipality": {
+      "statewide": {
+        "matches": 10,
+        "correct_scope": 3,
+        "common_priced": 10,
+        "median_cost_factor": 1.7174068714538122,
+        "median_abs_dollars": 441063
+      },
+      "frozen_2015": {
+        "matches": 10,
+        "correct_scope": 4,
+        "common_priced": 10,
+        "median_cost_factor": 1.3590290582438207,
+        "median_abs_dollars": 282049
+      },
+      "single_year": {
+        "matches": 10,
+        "correct_scope": 2,
+        "common_priced": 10,
+        "median_cost_factor": 2.7311155348691085,
+        "median_abs_dollars": 1259752
+      },
+      "history": {
+        "matches": 10,
+        "correct_scope": 3,
+        "common_priced": 10,
+        "median_cost_factor": 2.630060632387544,
+        "median_abs_dollars": 1000334
+      },
+      "fixed_links": {
+        "matches": 10,
+        "correct_scope": 2,
+        "common_priced": 10,
+        "median_cost_factor": 2.630060632387544,
+        "median_abs_dollars": 1000334
+      },
+      "learned_links": {
+        "matches": 10,
+        "correct_scope": 3,
+        "common_priced": 10,
+        "median_cost_factor": 2.630060632387544,
+        "median_abs_dollars": 1000334
+      }
+    }
+  },
+  "queue": {
+    "frozen_2015": {
+      "slots": 50,
+      "hit": 14,
+      "correct_scope": 10
+    },
+    "single_year": {
+      "slots": 50,
+      "hit": 13,
+      "correct_scope": 3
+    },
+    "history": {
+      "slots": 50,
+      "hit": 13,
+      "correct_scope": 7
+    },
+    "fixed_links": {
+      "slots": 50,
+      "hit": 13,
+      "correct_scope": 7
+    },
+    "learned_links": {
+      "slots": 50,
+      "hit": 12,
+      "correct_scope": 7
+    }
+  },
+  "scope_history_only_correct": 0,
+  "scope_learned_only_correct": 4
+}

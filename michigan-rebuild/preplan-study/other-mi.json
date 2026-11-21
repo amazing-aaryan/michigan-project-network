@@ -1,0 +1,116 @@
+[
+  {
+    "id": "sawyer-superior-extrusion-11th-street-relocation",
+    "scope": "Relocate K.I. Sawyer Airport 11th Street access to an alternate entrance to accommodate Superior Extrusion's expansion; later records call the new road Gerry Corkin Drive",
+    "jobs": [],
+    "signal": {
+      "day": "2021-02-16",
+      "url": "https://cms4files.revize.com/marquettemi/county_government/board_of_commissioners/docs/Packets/2021/PacketFebruary162021.pdf",
+      "quote": "the proposed expansion ... will create the need to relocate K.I. Sawyer Airports 11th Street access to an alternate entrance"
+    },
+    "plan": null,
+    "edge": {
+      "day": "2021-02-16",
+      "url": "https://cms4files.revize.com/marquettemi/county_government/board_of_commissioners/docs/Packets/2021/PacketFebruary162021.pdf",
+      "quote": "the proposed expansion ... will create the need to relocate K.I. Sawyer Airports 11th Street access to an alternate entrance",
+      "upstream": "Superior Extrusion expansion at K.I. Sawyer Airport, Forsyth Township",
+      "relation": 0
+    },
+    "outcome": null
+  },
+  {
+    "id": "bridgman-industrial-fabrication-willard-mathieu",
+    "scope": "Reconstruct Willard Avenue from Red Arrow Highway to Mathieu Street and Mathieu Street from Willard Avenue to Lake Street; grant application scope as reported by City Corridor Improvement Authority",
+    "jobs": [],
+    "signal": {
+      "day": "2025-10-20",
+      "url": "https://bridgman.org/DocumentCenter/View/2786/10202025-CIA-Packet",
+      "quote": "Submitted grant application to Michigan Department of Transportation TEDF program for road reconstruction of Willard and Mathieu streets in furtherance of expansion project of Industrial Fabrication"
+    },
+    "plan": null,
+    "edge": {
+      "day": "2025-10-20",
+      "url": "https://bridgman.org/DocumentCenter/View/2786/10202025-CIA-Packet",
+      "quote": "in furtherance of expansion project of Industrial Fabrication",
+      "upstream": "Industrial Fabrication expansion in Bridgman",
+      "relation": 0
+    },
+    "outcome": null
+  },
+  {
+    "id": "holland-lg-40th-waverly",
+    "scope": "LG Phase III campus road improvements; route not specified in the April agreement, later identified as the 40th Street/Waverly grant project",
+    "jobs": [],
+    "signal": {
+      "day": "2024-04-08",
+      "url": "https://hollandbpw.com/en/docs/publications-and-financials/board-meeting-minutes/505-2024-04-08-minutes/file",
+      "page": 7,
+      "quote": "A grant application to the Michigan Department of Transportation (MDOT) has been submitted to assist in road improvements surrounding LG's campus. LG will pay all costs associated with the improvements including the required 20% local match and all costs not covered by a State grant."
+    },
+    "plan": null,
+    "edge": {
+      "day": "2024-04-08",
+      "url": "https://hollandbpw.com/en/docs/publications-and-financials/board-meeting-minutes/505-2024-04-08-minutes/file",
+      "page": 7,
+      "quote": "A grant application to the Michigan Department of Transportation (MDOT) has been submitted to assist in road improvements surrounding LG's campus. LG will pay all costs associated with the improvements including the required 20% local match and all costs not covered by a State grant.",
+      "upstream": "LG Energy Solution Michigan proposed Phase III facility expansion in Holland",
+      "relation": 0
+    },
+    "outcome": {
+      "day": "2026-03-05",
+      "id": "Holland City bid 203; no MDOT JobNet ID located",
+      "url": "https://www.cityofholland.com/bids.aspx?bidid=203",
+      "basis": "City advertisement published 696 days after the Apr. 8 HBPW Board approval; the related agreement is documented as dated Apr. 17. Feb. 2026 HBPW minutes later link 40th Street work to the agreement. Outside 180-day horizon."
+    }
+  },
+  {
+    "id": "saginaw-corning-orr-road",
+    "scope": "Orr Road resurfacing/all-season upgrades from Geddes Road to Tittabawassee Road and M-46/Orr Road traffic signal",
+    "jobs": [],
+    "signal": {
+      "day": "2024-05-15",
+      "url": "https://www.michigan.gov/whitmer/news/press-releases/2024/05/15/gov-whitmer-announces-funding-for-infrastructure-projects-in-allegan-and-saginaw-counties",
+      "quote": "Road improvements are needed to Orr Road to accommodate the proposed development."
+    },
+    "plan": {
+      "day": "2024-03-21",
+      "url": "https://satampo.org/wp-content/uploads/2024/06/June-20-2024-Techincal-Meeting-Materials.pdf",
+      "page": 2,
+      "quote": "SCRC Orr Road paving between Geddes and Tittabawassee estimate: $1,891,337.00. MDOT Intersection of Geddes and M-46 Traffic Signal (Pending Award)",
+      "prior_checks": [
+        {
+          "day": "2024-03-21",
+          "url": "https://satampo.org/wp-content/uploads/2024/06/June-20-2024-Techincal-Meeting-Materials.pdf",
+          "result": "Draft technical committee minutes say the proposed 2023-2026 TIP amendments/modifications list was approved; Orr Road and M-46 signal already listed before May 15 release."
+        }
+      ]
+    },
+    "edge": {
+      "day": "2024-05-15",
+      "url": "https://www.michigan.gov/whitmer/news/press-releases/2024/05/15/gov-whitmer-announces-funding-for-infrastructure-projects-in-allegan-and-saginaw-counties",
+      "quote": "Shipments between the proposed development location and a facility in Midland will require all-season roads.",
+      "upstream": "Corning proposed manufacturing facility near Hemlock Semiconductor on Geddes Road",
+      "relation": 0
+    },
+    "outcome": null
+  },
+  {
+    "id": "osceola-michigan-potash-access-roads",
+    "scope": "Rebuild 135th Avenue between 140th Avenue and Schofield Road and Schofield Road between 135th Avenue and 120th Avenue to all-season standards",
+    "jobs": [],
+    "signal": {
+      "day": "2025-12-17",
+      "url": "https://www.michigan.gov/mdot/news-outreach/pressreleases/2025/12/17/mdot-awards-grants-to-projects-that-will-support-jobs-and-investment-in-osceola-county-and-bridgman",
+      "quote": "Both roads are currently gravel and are not sufficient for anticipated traffic needs of the company or the public. Both sections of roadway will be rebuilt to all-season standards."
+    },
+    "plan": null,
+    "edge": {
+      "day": "2025-12-17",
+      "url": "https://www.michigan.gov/mdot/news-outreach/pressreleases/2025/12/17/mdot-awards-grants-to-projects-that-will-support-jobs-and-investment-in-osceola-county-and-bridgman",
+      "quote": "This critical road improvement will enable Michigan Potash and Salt Co. to advance development of its proposed potash plant",
+      "upstream": "Michigan Potash and Salt Co. proposed potash/salt facility near Schofield Road and 120th Avenue, Evart Township",
+      "relation": 0
+    },
+    "outcome": null
+  }
+]

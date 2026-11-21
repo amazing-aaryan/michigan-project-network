@@ -1,0 +1,5981 @@
+{
+  "mode": "retrospective_as_of_content",
+  "source_admission": [
+    {
+      "id": "2018-gr-biodigester",
+      "url": "https://www.grandrapidsmi.gov/files/assets/public/v/1/initatives/we-are-gr/we-are-gr-winter-2018.pdf",
+      "status": "review_did_not_admit"
+    },
+    {
+      "id": "2018-detroit-motor-city-makeover",
+      "url": "https://content.govdelivery.com/accounts/MIDETROIT/bulletins/1ea6470",
+      "status": "quotation_not_in_capture"
+    },
+    {
+      "id": "2018-detroit-metropolitan-building-wxyz",
+      "url": "https://www.youtube.com/watch?v=NRqhLugWbUE",
+      "status": "review_did_not_admit"
+    },
+    {
+      "id": "2019-detroit-dwsd-five-year-cip",
+      "url": "https://detroitmi.gov/sites/detroitmi.localhost/files/news/2019-06/News%20Release%20-%20DWSD%20Announces%20%24500M%20Improvement%20Program.pdf",
+      "status": "quotation_not_in_capture"
+    },
+    {
+      "id": "2019-detroit-blight-bond-local4",
+      "url": "https://www.clickondetroit.com/news/2019/11/20/detroit-mayor-duggans-250-million-bond-proposal-to-fight-blight-hits-roadblock/",
+      "status": "review_did_not_admit"
+    },
+    {
+      "id": "2020-ann-arbor-fernwood-traffic-calming",
+      "url": "https://www.a2gov.org/media/0xblhpoi/notification-of-final-poll-results_fernwood.pdf",
+      "status": "quotation_not_in_capture"
+    },
+    {
+      "id": "2020-detroit-93-mile-resurfacing",
+      "url": "https://www.clickondetroit.com/news/local/2020/07/09/detroit-plans-to-resurface-93-miles-of-neighborhood-streets-this-year/",
+      "status": "review_did_not_admit"
+    },
+    {
+      "id": "2020-detroit-cornerstone-water-sewer",
+      "url": "https://detroitmi.gov/news/dwsd-breaks-ground-first-ever-neighborhood-wide-projects-upgrade-both-water-and-sewer-systems",
+      "status": "review_did_not_admit"
+    },
+    {
+      "id": "2021-detroit-road-improvement-program",
+      "url": "https://detroitmi.gov/news/city-announces-2021-road-improvement-plans-installing-4500-speed-humps-resurfacing-65-miles-roads",
+      "status": "review_did_not_admit"
+    },
+    {
+      "id": "2021-detroit-joe-louis-greenway-groundbreaking",
+      "url": "https://detroitmi.gov/news/mayor-community-leaders-join-family-joe-louis-break-ground-first-phase-27-mile-greenway-named-boxing",
+      "status": "review_did_not_admit"
+    },
+    {
+      "id": "2022-ab-ford-community-center",
+      "url": "https://content.govdelivery.com/accounts/MIDETROIT/bulletins/31834df",
+      "status": "review_did_not_admit"
+    },
+    {
+      "id": "2022-grand-river-greenway-funding-wgvu",
+      "url": "https://www.wgvunews.org/news/2022-03-30/state-infrastructure-bill-will-help-fund-the-grand-river-greenway-project",
+      "status": "quotation_not_in_capture"
+    },
+    {
+      "id": "2022-grand-rapids-fulton-market-delay",
+      "url": "https://wgrd.com/fulton-st-market-ave-construction-delayed-again-downtown-grand-rapids/",
+      "status": "review_did_not_admit"
+    },
+    {
+      "id": "2023-ann-arbor-south-state-street",
+      "url": "https://www.a2dda.org/wp-content/uploads/2023/02/press-releaseSState_2023-02-27.pdf",
+      "status": "quotation_not_in_capture"
+    },
+    {
+      "id": "2023-detroit-95m-roads-program",
+      "url": "https://detroitmi.gov/news/city-announces-95m-2023-infrastructure-improvement-program-paving-81-miles-roads-and-replacing-70k",
+      "status": "review_did_not_admit"
+    },
+    {
+      "id": "2024-detroit-arts-alleys",
+      "url": "https://detroitmi.gov/news/construction-has-begun-arts-alleys-across-city",
+      "status": "review_did_not_admit"
+    },
+    {
+      "id": "2024-corktown-michigan-avenue-redesign-axios",
+      "url": "https://www.axios.com/local/detroit/2024/12/10/corktowns-michigan-ave-redesign-weighs-safety-business-concerns",
+      "status": "publisher_bytes_unavailable"
+    },
+    {
+      "id": "2025-grand-rapids-division-avenue",
+      "url": "https://www.grandrapidsmi.gov/files/assets/public/v/1/initatives/we-are-gr/we-are-gr_april-2025_-final_web%5B45%5D.pdf",
+      "status": "review_did_not_admit"
+    },
+    {
+      "id": "2025-detroit-packard-plant-proposal",
+      "url": "https://detroitmi.gov/news/mayor-duggan-announces-proposed-28-acre-redevelopment-southern-half-packard-plant",
+      "status": "publisher_bytes_unavailable"
+    },
+    {
+      "id": "2025-saline-data-center-axios",
+      "url": "https://www.axios.com/local/detroit/2025/10/31/openai-oracle-data-center-saline-michigan-whitmer",
+      "status": "publisher_bytes_unavailable"
+    },
+    {
+      "id": "2026-detroit-bseed-permit-plan",
+      "url": "https://detroitmi.gov/news/mayor-bseed-director-announce-sweeping-plan-fast-track-renovations-existing-homes-construction-new",
+      "status": "review_did_not_admit"
+    },
+    {
+      "id": "2026-ren-cen-2027-approvals-axios",
+      "url": "https://www.axios.com/local/detroit/2026/11/17/rencen-redevelopment-vote-november-24",
+      "status": "publisher_bytes_unavailable"
+    },
+    {
+      "id": "2026-detroit-roma-mid-2027-completion",
+      "url": "https://detroitmi.gov/news/roma-breaks-ground-bringing-mixed-income-mixed-use-development-growing-detroit-corridor",
+      "status": "review_did_not_admit"
+    },
+    {
+      "id": "2026-ann-arbor-signal-upgrade-2027",
+      "url": "https://www.a2gov.org/engineering/traffic/traffic-signal-upgrade-project/",
+      "status": "review_did_not_admit"
+    }
+  ],
+  "admitted_press": [],
+  "ann_arbor_press": [],
+  "training": {
+    "2018": {
+      "label_cutoff": "2017-12-31",
+      "months": 24,
+      "positive_contracts": 2,
+      "test_cross_edges": 0,
+      "test_edges_into_road_candidates": 0,
+      "training_edges_into_labeled_positives": 0
+    },
+    "2019": {
+      "label_cutoff": "2018-12-31",
+      "months": 36,
+      "positive_contracts": 2,
+      "test_cross_edges": 0,
+      "test_edges_into_road_candidates": 0,
+      "training_edges_into_labeled_positives": 0
+    },
+    "2020": {
+      "label_cutoff": "2019-12-31",
+      "months": 48,
+      "positive_contracts": 2,
+      "test_cross_edges": 0,
+      "test_edges_into_road_candidates": 0,
+      "training_edges_into_labeled_positives": 0
+    },
+    "2021": {
+      "label_cutoff": "2020-12-31",
+      "months": 60,
+      "positive_contracts": 5,
+      "test_cross_edges": 0,
+      "test_edges_into_road_candidates": 0,
+      "training_edges_into_labeled_positives": 0
+    },
+    "2022": {
+      "label_cutoff": "2021-12-31",
+      "months": 72,
+      "positive_contracts": 5,
+      "test_cross_edges": 12,
+      "test_edges_into_road_candidates": 0,
+      "training_edges_into_labeled_positives": 0
+    },
+    "2023": {
+      "label_cutoff": "2022-12-31",
+      "months": 84,
+      "positive_contracts": 7,
+      "test_cross_edges": 24,
+      "test_edges_into_road_candidates": 0,
+      "training_edges_into_labeled_positives": 0
+    },
+    "2024": {
+      "label_cutoff": "2023-12-31",
+      "months": 96,
+      "positive_contracts": 8,
+      "test_cross_edges": 24,
+      "test_edges_into_road_candidates": 0,
+      "training_edges_into_labeled_positives": 0
+    },
+    "2025": {
+      "label_cutoff": "2024-12-31",
+      "months": 108,
+      "positive_contracts": 8,
+      "test_cross_edges": 27,
+      "test_edges_into_road_candidates": 0,
+      "training_edges_into_labeled_positives": 0
+    }
+  },
+  "years": {
+    "2018": {
+      "plan": {
+        "hits": 0,
+        "slots": 60,
+        "matches": {}
+      },
+      "minutes": {
+        "hits": 0,
+        "slots": 60,
+        "matches": {}
+      },
+      "official_press": {
+        "hits": 0,
+        "slots": 60,
+        "matches": {}
+      },
+      "all_press": {
+        "hits": 0,
+        "slots": 60,
+        "matches": {}
+      },
+      "graph": {
+        "hits": 0,
+        "slots": 60,
+        "matches": {}
+      },
+      "zero": {
+        "hits": 0,
+        "slots": 60,
+        "matches": {}
+      },
+      "shuffled": {
+        "hits": 0,
+        "slots": 60,
+        "matches": {}
+      }
+    },
+    "2019": {
+      "plan": {
+        "hits": 2,
+        "slots": 60,
+        "matches": {
+          "81000-202926": {
+            "alert": "2019-10-31",
+            "lead_days": 134,
+            "ad": "2020-03-13",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-04-03/ads.pdf",
+            "page": 66,
+            "project": "Washtenaw Ann Arbor Citywide (Ann Arbor) SCOOT Traffic 0.000 Expansion of the",
+            "press": [],
+            "outside_plan": false
+          },
+          "81000-203639": {
+            "alert": "2019-10-31",
+            "lead_days": 162,
+            "ad": "2020-04-10",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-05-01/ads.pdf",
+            "page": 41,
+            "project": "Washtenaw Ann Arbor Plymouth Rd US-23 to Broadway 1.889 Restore and",
+            "press": [],
+            "outside_plan": false
+          }
+        }
+      },
+      "minutes": {
+        "hits": 0,
+        "slots": 60,
+        "matches": {}
+      },
+      "official_press": {
+        "hits": 0,
+        "slots": 60,
+        "matches": {}
+      },
+      "all_press": {
+        "hits": 0,
+        "slots": 60,
+        "matches": {}
+      },
+      "graph": {
+        "hits": 0,
+        "slots": 60,
+        "matches": {}
+      },
+      "zero": {
+        "hits": 0,
+        "slots": 60,
+        "matches": {}
+      },
+      "shuffled": {
+        "hits": 0,
+        "slots": 60,
+        "matches": {}
+      }
+    },
+    "2020": {
+      "plan": {
+        "hits": 3,
+        "slots": 60,
+        "matches": {
+          "81000-202926": {
+            "alert": "2020-01-31",
+            "lead_days": 42,
+            "ad": "2020-03-13",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-04-03/ads.pdf",
+            "page": 66,
+            "project": "Washtenaw Ann Arbor Citywide (Ann Arbor) SCOOT Traffic 0.000 Expansion of the",
+            "press": [],
+            "outside_plan": false
+          },
+          "81000-203639": {
+            "alert": "2020-01-31",
+            "lead_days": 70,
+            "ad": "2020-04-10",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-05-01/ads.pdf",
+            "page": 41,
+            "project": "Washtenaw Ann Arbor Plymouth Rd US-23 to Broadway 1.889 Restore and",
+            "press": [],
+            "outside_plan": false
+          },
+          "81000-203579": {
+            "alert": "2020-02-29",
+            "lead_days": 160,
+            "ad": "2020-08-07",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-09-04/ads.pdf",
+            "page": 32,
+            "project": "Washtenaw Ann Arbor Fuller Ct Fuller Ct 0.819 Fill sidewalk gaps",
+            "press": [],
+            "outside_plan": false
+          }
+        }
+      },
+      "minutes": {
+        "hits": 1,
+        "slots": 60,
+        "matches": {
+          "81000-203579": {
+            "alert": "2020-02-29",
+            "lead_days": 160,
+            "ad": "2020-08-07",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-09-04/ads.pdf",
+            "page": 32,
+            "project": "Proposed Fuller Court and Nixon/Traver Sidewalk Gap Project - Special Assessment , and Appropriate $130,000.00 from the General Fund Balance",
+            "press": [],
+            "outside_plan": false
+          }
+        }
+      },
+      "official_press": {
+        "hits": 1,
+        "slots": 60,
+        "matches": {
+          "81000-203579": {
+            "alert": "2020-02-29",
+            "lead_days": 160,
+            "ad": "2020-08-07",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-09-04/ads.pdf",
+            "page": 32,
+            "project": "Proposed Fuller Court and Nixon/Traver Sidewalk Gap Project - Special Assessment , and Appropriate $130,000.00 from the General Fund Balance",
+            "press": [],
+            "outside_plan": false
+          }
+        }
+      },
+      "all_press": {
+        "hits": 1,
+        "slots": 60,
+        "matches": {
+          "81000-203579": {
+            "alert": "2020-02-29",
+            "lead_days": 160,
+            "ad": "2020-08-07",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-09-04/ads.pdf",
+            "page": 32,
+            "project": "Proposed Fuller Court and Nixon/Traver Sidewalk Gap Project - Special Assessment , and Appropriate $130,000.00 from the General Fund Balance",
+            "press": [],
+            "outside_plan": false
+          }
+        }
+      },
+      "graph": {
+        "hits": 1,
+        "slots": 60,
+        "matches": {
+          "81000-203579": {
+            "alert": "2020-02-29",
+            "lead_days": 160,
+            "ad": "2020-08-07",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-09-04/ads.pdf",
+            "page": 32,
+            "project": "Proposed Fuller Court and Nixon/Traver Sidewalk Gap Project - Special Assessment , and Appropriate $130,000.00 from the General Fund Balance",
+            "press": [],
+            "outside_plan": false
+          }
+        }
+      },
+      "zero": {
+        "hits": 1,
+        "slots": 60,
+        "matches": {
+          "81000-203579": {
+            "alert": "2020-02-29",
+            "lead_days": 160,
+            "ad": "2020-08-07",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-09-04/ads.pdf",
+            "page": 32,
+            "project": "Proposed Fuller Court and Nixon/Traver Sidewalk Gap Project - Special Assessment , and Appropriate $130,000.00 from the General Fund Balance",
+            "press": [],
+            "outside_plan": false
+          }
+        }
+      },
+      "shuffled": {
+        "hits": 1,
+        "slots": 60,
+        "matches": {
+          "81000-203579": {
+            "alert": "2020-02-29",
+            "lead_days": 160,
+            "ad": "2020-08-07",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-09-04/ads.pdf",
+            "page": 32,
+            "project": "Proposed Fuller Court and Nixon/Traver Sidewalk Gap Project - Special Assessment , and Appropriate $130,000.00 from the General Fund Balance",
+            "press": [],
+            "outside_plan": false
+          }
+        }
+      }
+    },
+    "2021": {
+      "plan": {
+        "hits": 1,
+        "slots": 60,
+        "matches": {
+          "81000-205612": {
+            "alert": "2021-11-30",
+            "lead_days": 157,
+            "ad": "2022-05-06",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-06-03/ads.pdf",
+            "page": 38,
+            "project": "Washtenaw Ann Arbor I-94BL Citywide 0.000 Completion of",
+            "press": [],
+            "outside_plan": false
+          }
+        }
+      },
+      "minutes": {
+        "hits": 0,
+        "slots": 60,
+        "matches": {}
+      },
+      "official_press": {
+        "hits": 0,
+        "slots": 60,
+        "matches": {}
+      },
+      "all_press": {
+        "hits": 0,
+        "slots": 60,
+        "matches": {}
+      },
+      "graph": {
+        "hits": 0,
+        "slots": 60,
+        "matches": {}
+      },
+      "zero": {
+        "hits": 0,
+        "slots": 60,
+        "matches": {}
+      },
+      "shuffled": {
+        "hits": 0,
+        "slots": 60,
+        "matches": {}
+      }
+    },
+    "2022": {
+      "plan": {
+        "hits": 3,
+        "slots": 60,
+        "matches": {
+          "81000-205612": {
+            "alert": "2022-01-31",
+            "lead_days": 95,
+            "ad": "2022-05-06",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-06-03/ads.pdf",
+            "page": 38,
+            "project": "Washtenaw Ann Arbor I-94BL Citywide 0.000 Completion of",
+            "press": [],
+            "outside_plan": false
+          },
+          "81000-205591": {
+            "alert": "2022-06-30",
+            "lead_days": 169,
+            "ad": "2022-12-16",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-01-06/ads.pdf",
+            "page": 43,
+            "project": "Washtenaw Ann Arbor Scio Church Rd Seventh St to Maple 0.825 Rehabilitate roadway ACC 2022",
+            "press": [],
+            "outside_plan": false
+          },
+          "81000-210417": {
+            "alert": "2022-10-31",
+            "lead_days": 158,
+            "ad": "2023-04-07",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/ads.pdf",
+            "page": 29,
+            "project": "S State St South State",
+            "press": [],
+            "outside_plan": false
+          }
+        }
+      },
+      "minutes": {
+        "hits": 1,
+        "slots": 60,
+        "matches": {
+          "81000-210417": {
+            "alert": "2022-10-31",
+            "lead_days": 158,
+            "ad": "2023-04-07",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/ads.pdf",
+            "page": 29,
+            "project": "State and Hill Streets Improvements Project",
+            "press": [],
+            "outside_plan": false
+          }
+        }
+      },
+      "official_press": {
+        "hits": 1,
+        "slots": 60,
+        "matches": {
+          "81000-210417": {
+            "alert": "2022-10-31",
+            "lead_days": 158,
+            "ad": "2023-04-07",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/ads.pdf",
+            "page": 29,
+            "project": "State and Hill Streets Improvements Project",
+            "press": [],
+            "outside_plan": false
+          }
+        }
+      },
+      "all_press": {
+        "hits": 1,
+        "slots": 60,
+        "matches": {
+          "81000-210417": {
+            "alert": "2022-10-31",
+            "lead_days": 158,
+            "ad": "2023-04-07",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/ads.pdf",
+            "page": 29,
+            "project": "State and Hill Streets Improvements Project",
+            "press": [],
+            "outside_plan": false
+          }
+        }
+      },
+      "graph": {
+        "hits": 1,
+        "slots": 60,
+        "matches": {
+          "81000-210417": {
+            "alert": "2022-10-31",
+            "lead_days": 158,
+            "ad": "2023-04-07",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/ads.pdf",
+            "page": 29,
+            "project": "State and Hill Streets Improvements Project",
+            "press": [],
+            "outside_plan": false
+          }
+        }
+      },
+      "zero": {
+        "hits": 1,
+        "slots": 60,
+        "matches": {
+          "81000-210417": {
+            "alert": "2022-10-31",
+            "lead_days": 158,
+            "ad": "2023-04-07",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/ads.pdf",
+            "page": 29,
+            "project": "State and Hill Streets Improvements Project",
+            "press": [],
+            "outside_plan": false
+          }
+        }
+      },
+      "shuffled": {
+        "hits": 1,
+        "slots": 60,
+        "matches": {
+          "81000-210417": {
+            "alert": "2022-10-31",
+            "lead_days": 158,
+            "ad": "2023-04-07",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/ads.pdf",
+            "page": 29,
+            "project": "State and Hill Streets Improvements Project",
+            "press": [],
+            "outside_plan": false
+          }
+        }
+      }
+    },
+    "2023": {
+      "plan": {
+        "hits": 1,
+        "slots": 60,
+        "matches": {
+          "81000-210417": {
+            "alert": "2023-01-31",
+            "lead_days": 66,
+            "ad": "2023-04-07",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/ads.pdf",
+            "page": 29,
+            "project": "S State St South State",
+            "press": [],
+            "outside_plan": false
+          }
+        }
+      },
+      "minutes": {
+        "hits": 1,
+        "slots": 60,
+        "matches": {
+          "81000-210417": {
+            "alert": "2023-01-31",
+            "lead_days": 66,
+            "ad": "2023-04-07",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/ads.pdf",
+            "page": 29,
+            "project": "State and Hill Streets Improvements Project",
+            "press": [],
+            "outside_plan": false
+          }
+        }
+      },
+      "official_press": {
+        "hits": 1,
+        "slots": 60,
+        "matches": {
+          "81000-210417": {
+            "alert": "2023-01-31",
+            "lead_days": 66,
+            "ad": "2023-04-07",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/ads.pdf",
+            "page": 29,
+            "project": "State and Hill Streets Improvements Project",
+            "press": [],
+            "outside_plan": false
+          }
+        }
+      },
+      "all_press": {
+        "hits": 1,
+        "slots": 60,
+        "matches": {
+          "81000-210417": {
+            "alert": "2023-01-31",
+            "lead_days": 66,
+            "ad": "2023-04-07",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/ads.pdf",
+            "page": 29,
+            "project": "State and Hill Streets Improvements Project",
+            "press": [],
+            "outside_plan": false
+          }
+        }
+      },
+      "graph": {
+        "hits": 1,
+        "slots": 60,
+        "matches": {
+          "81000-210417": {
+            "alert": "2023-01-31",
+            "lead_days": 66,
+            "ad": "2023-04-07",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/ads.pdf",
+            "page": 29,
+            "project": "State and Hill Streets Improvements Project",
+            "press": [],
+            "outside_plan": false
+          }
+        }
+      },
+      "zero": {
+        "hits": 1,
+        "slots": 60,
+        "matches": {
+          "81000-210417": {
+            "alert": "2023-01-31",
+            "lead_days": 66,
+            "ad": "2023-04-07",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/ads.pdf",
+            "page": 29,
+            "project": "State and Hill Streets Improvements Project",
+            "press": [],
+            "outside_plan": false
+          }
+        }
+      },
+      "shuffled": {
+        "hits": 1,
+        "slots": 60,
+        "matches": {
+          "81000-210417": {
+            "alert": "2023-01-31",
+            "lead_days": 66,
+            "ad": "2023-04-07",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/ads.pdf",
+            "page": 29,
+            "project": "State and Hill Streets Improvements Project",
+            "press": [],
+            "outside_plan": false
+          }
+        }
+      }
+    },
+    "2024": {
+      "plan": {
+        "hits": 1,
+        "slots": 60,
+        "matches": {
+          "81000-214899": {
+            "alert": "2024-10-31",
+            "lead_days": 106,
+            "ad": "2025-02-14",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-03-07/ads.pdf",
+            "page": 66,
+            "project": "Pauline Blvd Pauline",
+            "press": [],
+            "outside_plan": false
+          }
+        }
+      },
+      "minutes": {
+        "hits": 0,
+        "slots": 60,
+        "matches": {}
+      },
+      "official_press": {
+        "hits": 0,
+        "slots": 60,
+        "matches": {}
+      },
+      "all_press": {
+        "hits": 0,
+        "slots": 60,
+        "matches": {}
+      },
+      "graph": {
+        "hits": 0,
+        "slots": 60,
+        "matches": {}
+      },
+      "zero": {
+        "hits": 0,
+        "slots": 60,
+        "matches": {}
+      },
+      "shuffled": {
+        "hits": 0,
+        "slots": 60,
+        "matches": {}
+      }
+    },
+    "2025": {
+      "plan": {
+        "hits": 2,
+        "slots": 60,
+        "matches": {
+          "81000-214899": {
+            "alert": "2025-01-31",
+            "lead_days": 14,
+            "ad": "2025-02-14",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-03-07/ads.pdf",
+            "page": 66,
+            "project": "Pauline Blvd Pauline",
+            "press": [],
+            "outside_plan": false
+          },
+          "81000-214725": {
+            "alert": "2025-02-28",
+            "lead_days": 14,
+            "ad": "2025-03-14",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-04-04/ads.pdf",
+            "page": 44,
+            "project": "Nixon Rd",
+            "press": [],
+            "outside_plan": false
+          }
+        }
+      },
+      "minutes": {
+        "hits": 0,
+        "slots": 60,
+        "matches": {}
+      },
+      "official_press": {
+        "hits": 0,
+        "slots": 60,
+        "matches": {}
+      },
+      "all_press": {
+        "hits": 0,
+        "slots": 60,
+        "matches": {}
+      },
+      "graph": {
+        "hits": 0,
+        "slots": 60,
+        "matches": {}
+      },
+      "zero": {
+        "hits": 0,
+        "slots": 60,
+        "matches": {}
+      },
+      "shuffled": {
+        "hits": 0,
+        "slots": 60,
+        "matches": {}
+      }
+    }
+  },
+  "queues": {
+    "2018-01-31": {
+      "plan": [
+        "cip:TR-AT-10-20",
+        "cip:TR-AT-12-04",
+        "cip:TR-AT-13-01",
+        "cip:TR-AT-14-04",
+        "cip:TR-AT-14-06"
+      ],
+      "minutes": [
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:2937b876684e944a",
+        "notes:331ce76b82d14877",
+        "notes:297aef4094288f80"
+      ],
+      "official_press": [
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:2937b876684e944a",
+        "notes:331ce76b82d14877",
+        "notes:297aef4094288f80"
+      ],
+      "all_press": [
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:2937b876684e944a",
+        "notes:331ce76b82d14877",
+        "notes:297aef4094288f80"
+      ],
+      "graph": [
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:2937b876684e944a",
+        "notes:331ce76b82d14877",
+        "notes:297aef4094288f80"
+      ],
+      "zero": [
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:2937b876684e944a",
+        "notes:331ce76b82d14877",
+        "notes:297aef4094288f80"
+      ],
+      "shuffled": [
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:2937b876684e944a",
+        "notes:331ce76b82d14877",
+        "notes:297aef4094288f80"
+      ]
+    },
+    "2018-02-28": {
+      "plan": [
+        "cip:TR-AT-10-20",
+        "cip:TR-AT-12-04",
+        "cip:TR-AT-13-01",
+        "cip:TR-AT-14-04",
+        "cip:TR-AT-14-06"
+      ],
+      "minutes": [
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:2937b876684e944a",
+        "notes:331ce76b82d14877",
+        "notes:297aef4094288f80"
+      ],
+      "official_press": [
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:2937b876684e944a",
+        "notes:331ce76b82d14877",
+        "notes:297aef4094288f80"
+      ],
+      "all_press": [
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:2937b876684e944a",
+        "notes:331ce76b82d14877",
+        "notes:297aef4094288f80"
+      ],
+      "graph": [
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:2937b876684e944a",
+        "notes:331ce76b82d14877",
+        "notes:297aef4094288f80"
+      ],
+      "zero": [
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:2937b876684e944a",
+        "notes:331ce76b82d14877",
+        "notes:297aef4094288f80"
+      ],
+      "shuffled": [
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:2937b876684e944a",
+        "notes:331ce76b82d14877",
+        "notes:297aef4094288f80"
+      ]
+    },
+    "2018-03-31": {
+      "plan": [
+        "cip:TR-AT-10-20",
+        "cip:TR-AT-12-04",
+        "cip:TR-AT-13-01",
+        "cip:TR-AT-14-04",
+        "cip:TR-AT-14-06"
+      ],
+      "minutes": [
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:d61ee479e0c7d74b",
+        "notes:2937b876684e944a"
+      ],
+      "official_press": [
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:d61ee479e0c7d74b",
+        "notes:2937b876684e944a"
+      ],
+      "all_press": [
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:d61ee479e0c7d74b",
+        "notes:2937b876684e944a"
+      ],
+      "graph": [
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:d61ee479e0c7d74b",
+        "notes:2937b876684e944a"
+      ],
+      "zero": [
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:d61ee479e0c7d74b",
+        "notes:2937b876684e944a"
+      ],
+      "shuffled": [
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:d61ee479e0c7d74b",
+        "notes:2937b876684e944a"
+      ]
+    },
+    "2018-04-30": {
+      "plan": [
+        "cip:TR-AT-10-20",
+        "cip:TR-AT-12-04",
+        "cip:TR-AT-13-01",
+        "cip:TR-AT-14-04",
+        "cip:TR-AT-14-06"
+      ],
+      "minutes": [
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:c84d636776b9523a",
+        "notes:d61ee479e0c7d74b"
+      ],
+      "official_press": [
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:c84d636776b9523a",
+        "notes:d61ee479e0c7d74b"
+      ],
+      "all_press": [
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:c84d636776b9523a",
+        "notes:d61ee479e0c7d74b"
+      ],
+      "graph": [
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:c84d636776b9523a",
+        "notes:d61ee479e0c7d74b"
+      ],
+      "zero": [
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:c84d636776b9523a",
+        "notes:d61ee479e0c7d74b"
+      ],
+      "shuffled": [
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:c84d636776b9523a",
+        "notes:d61ee479e0c7d74b"
+      ]
+    },
+    "2018-05-31": {
+      "plan": [
+        "cip:TR-AT-10-20",
+        "cip:TR-AT-12-04",
+        "cip:TR-AT-13-01",
+        "cip:TR-AT-14-04",
+        "cip:TR-AT-14-06"
+      ],
+      "minutes": [
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:c84d636776b9523a",
+        "notes:d61ee479e0c7d74b"
+      ],
+      "official_press": [
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:c84d636776b9523a",
+        "notes:d61ee479e0c7d74b"
+      ],
+      "all_press": [
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:c84d636776b9523a",
+        "notes:d61ee479e0c7d74b"
+      ],
+      "graph": [
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:c84d636776b9523a",
+        "notes:d61ee479e0c7d74b"
+      ],
+      "zero": [
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:c84d636776b9523a",
+        "notes:d61ee479e0c7d74b"
+      ],
+      "shuffled": [
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:c84d636776b9523a",
+        "notes:d61ee479e0c7d74b"
+      ]
+    },
+    "2018-06-30": {
+      "plan": [
+        "cip:TR-AT-10-20",
+        "cip:TR-AT-12-04",
+        "cip:TR-AT-13-01",
+        "cip:TR-AT-14-04",
+        "cip:TR-AT-14-06"
+      ],
+      "minutes": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:51c1c2107d8bb386"
+      ],
+      "official_press": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:51c1c2107d8bb386"
+      ],
+      "all_press": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:51c1c2107d8bb386"
+      ],
+      "graph": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:51c1c2107d8bb386"
+      ],
+      "zero": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:51c1c2107d8bb386"
+      ],
+      "shuffled": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:84325117efe85e4b",
+        "notes:51c1c2107d8bb386"
+      ]
+    },
+    "2018-07-31": {
+      "plan": [
+        "cip:TR-AT-13-01",
+        "cip:TR-AT-14-07",
+        "cip:TR-AT-14-08",
+        "cip:TR-AT-16-03",
+        "cip:TR-AT-18-17"
+      ],
+      "minutes": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:51c1c2107d8bb386",
+        "notes:c84d636776b9523a"
+      ],
+      "official_press": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:51c1c2107d8bb386",
+        "notes:c84d636776b9523a"
+      ],
+      "all_press": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:51c1c2107d8bb386",
+        "notes:c84d636776b9523a"
+      ],
+      "graph": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:51c1c2107d8bb386",
+        "notes:c84d636776b9523a"
+      ],
+      "zero": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:51c1c2107d8bb386",
+        "notes:c84d636776b9523a"
+      ],
+      "shuffled": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:51c1c2107d8bb386",
+        "notes:c84d636776b9523a"
+      ]
+    },
+    "2018-08-31": {
+      "plan": [
+        "cip:TR-AT-13-01",
+        "cip:TR-AT-14-07",
+        "cip:TR-AT-14-08",
+        "cip:TR-AT-16-03",
+        "cip:TR-AT-18-17"
+      ],
+      "minutes": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:913badacf8068084",
+        "notes:51c1c2107d8bb386"
+      ],
+      "official_press": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:913badacf8068084",
+        "notes:51c1c2107d8bb386"
+      ],
+      "all_press": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:913badacf8068084",
+        "notes:51c1c2107d8bb386"
+      ],
+      "graph": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:913badacf8068084",
+        "notes:51c1c2107d8bb386"
+      ],
+      "zero": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:913badacf8068084",
+        "notes:51c1c2107d8bb386"
+      ],
+      "shuffled": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:913badacf8068084",
+        "notes:51c1c2107d8bb386"
+      ]
+    },
+    "2018-09-30": {
+      "plan": [
+        "cip:TR-AT-13-01",
+        "cip:TR-AT-14-07",
+        "cip:TR-AT-14-08",
+        "cip:TR-AT-16-03",
+        "cip:TR-AT-18-17"
+      ],
+      "minutes": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:28f152344803ec60",
+        "notes:913badacf8068084"
+      ],
+      "official_press": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:28f152344803ec60",
+        "notes:913badacf8068084"
+      ],
+      "all_press": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:28f152344803ec60",
+        "notes:913badacf8068084"
+      ],
+      "graph": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:28f152344803ec60",
+        "notes:913badacf8068084"
+      ],
+      "zero": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:28f152344803ec60",
+        "notes:913badacf8068084"
+      ],
+      "shuffled": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:28f152344803ec60",
+        "notes:913badacf8068084"
+      ]
+    },
+    "2018-10-31": {
+      "plan": [
+        "cip:TR-AT-13-01",
+        "cip:TR-AT-14-07",
+        "cip:TR-AT-14-08",
+        "cip:TR-AT-16-03",
+        "cip:TR-AT-18-17"
+      ],
+      "minutes": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:28f152344803ec60",
+        "notes:913badacf8068084"
+      ],
+      "official_press": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:28f152344803ec60",
+        "notes:913badacf8068084"
+      ],
+      "all_press": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:28f152344803ec60",
+        "notes:913badacf8068084"
+      ],
+      "graph": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:28f152344803ec60",
+        "notes:913badacf8068084"
+      ],
+      "zero": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:28f152344803ec60",
+        "notes:913badacf8068084"
+      ],
+      "shuffled": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:28f152344803ec60",
+        "notes:913badacf8068084"
+      ]
+    },
+    "2018-11-30": {
+      "plan": [
+        "cip:TR-AT-13-01",
+        "cip:TR-AT-14-07",
+        "cip:TR-AT-14-08",
+        "cip:TR-AT-16-03",
+        "cip:TR-AT-18-17"
+      ],
+      "minutes": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:28f152344803ec60",
+        "notes:913badacf8068084"
+      ],
+      "official_press": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:28f152344803ec60",
+        "notes:913badacf8068084"
+      ],
+      "all_press": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:28f152344803ec60",
+        "notes:913badacf8068084"
+      ],
+      "graph": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:28f152344803ec60",
+        "notes:913badacf8068084"
+      ],
+      "zero": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:28f152344803ec60",
+        "notes:913badacf8068084"
+      ],
+      "shuffled": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:28f152344803ec60",
+        "notes:913badacf8068084"
+      ]
+    },
+    "2018-12-31": {
+      "plan": [
+        "cip:TR-AT-13-01",
+        "cip:TR-AT-14-07",
+        "cip:TR-AT-14-08",
+        "cip:TR-AT-16-03",
+        "cip:TR-AT-18-17"
+      ],
+      "minutes": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "official_press": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "all_press": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "graph": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "zero": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "shuffled": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ]
+    },
+    "2019-01-31": {
+      "plan": [
+        "cip:TR-AT-13-01",
+        "cip:TR-AT-14-07",
+        "cip:TR-AT-14-08",
+        "cip:TR-AT-16-03",
+        "cip:TR-AT-18-17"
+      ],
+      "minutes": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "official_press": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "all_press": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "graph": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "zero": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "shuffled": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ]
+    },
+    "2019-02-28": {
+      "plan": [
+        "cip:TR-AT-13-01",
+        "cip:TR-AT-14-07",
+        "cip:TR-AT-14-08",
+        "cip:TR-AT-16-03",
+        "cip:TR-AT-18-17"
+      ],
+      "minutes": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255"
+      ],
+      "official_press": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255"
+      ],
+      "all_press": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255"
+      ],
+      "graph": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255"
+      ],
+      "zero": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255"
+      ],
+      "shuffled": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:276e3606f6241662",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255"
+      ]
+    },
+    "2019-03-31": {
+      "plan": [
+        "cip:TR-AT-13-01",
+        "cip:TR-AT-14-07",
+        "cip:TR-AT-14-08",
+        "cip:TR-AT-16-03",
+        "cip:TR-AT-18-17"
+      ],
+      "minutes": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "official_press": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "all_press": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "graph": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "zero": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "shuffled": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ]
+    },
+    "2019-04-30": {
+      "plan": [
+        "cip:TR-AT-13-01",
+        "cip:TR-AT-14-07",
+        "cip:TR-AT-14-08",
+        "cip:TR-AT-16-03",
+        "cip:TR-AT-18-17"
+      ],
+      "minutes": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "official_press": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "all_press": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "graph": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "zero": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "shuffled": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ]
+    },
+    "2019-05-31": {
+      "plan": [
+        "cip:TR-AT-13-01",
+        "cip:TR-AT-14-07",
+        "cip:TR-AT-14-08",
+        "cip:TR-AT-16-03",
+        "cip:TR-AT-18-17"
+      ],
+      "minutes": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "official_press": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "all_press": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "graph": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "zero": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "shuffled": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ]
+    },
+    "2019-06-30": {
+      "plan": [
+        "cip:TR-AT-13-01",
+        "cip:TR-AT-14-07",
+        "cip:TR-AT-14-08",
+        "cip:TR-AT-16-03",
+        "cip:TR-AT-18-17"
+      ],
+      "minutes": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "official_press": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "all_press": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "graph": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "zero": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "shuffled": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ]
+    },
+    "2019-07-31": {
+      "plan": [
+        "cip:TR-AT-10-05",
+        "cip:TR-AT-10-09",
+        "cip:TR-AT-12-02",
+        "cip:TR-AT-13-01",
+        "cip:TR-AT-18-03"
+      ],
+      "minutes": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "official_press": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "all_press": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "graph": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "zero": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ],
+      "shuffled": [
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255",
+        "notes:28f152344803ec60"
+      ]
+    },
+    "2019-08-31": {
+      "plan": [
+        "cip:TR-AT-10-05",
+        "cip:TR-AT-10-09",
+        "cip:TR-AT-12-02",
+        "cip:TR-AT-13-01",
+        "cip:TR-AT-18-03"
+      ],
+      "minutes": [
+        "notes:b342c504af05a48b",
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255"
+      ],
+      "official_press": [
+        "notes:b342c504af05a48b",
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255"
+      ],
+      "all_press": [
+        "notes:b342c504af05a48b",
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255"
+      ],
+      "graph": [
+        "notes:b342c504af05a48b",
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255"
+      ],
+      "zero": [
+        "notes:b342c504af05a48b",
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255"
+      ],
+      "shuffled": [
+        "notes:b342c504af05a48b",
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276",
+        "notes:eb38ad8f61f00255"
+      ]
+    },
+    "2019-09-30": {
+      "plan": [
+        "cip:TR-AT-10-05",
+        "cip:TR-AT-10-09",
+        "cip:TR-AT-12-02",
+        "cip:TR-AT-13-01",
+        "cip:TR-AT-18-03"
+      ],
+      "minutes": [
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b",
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276"
+      ],
+      "official_press": [
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b",
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276"
+      ],
+      "all_press": [
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b",
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276"
+      ],
+      "graph": [
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b",
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276"
+      ],
+      "zero": [
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b",
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276"
+      ],
+      "shuffled": [
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b",
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240",
+        "notes:58bd1e255e453276"
+      ]
+    },
+    "2019-10-31": {
+      "plan": [
+        "mdot:202926",
+        "mdot:203579",
+        "mdot:203639",
+        "mdot:207447",
+        "cip:TR-AT-10-05"
+      ],
+      "minutes": [
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b",
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240"
+      ],
+      "official_press": [
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b",
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240"
+      ],
+      "all_press": [
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b",
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240"
+      ],
+      "graph": [
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b",
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240"
+      ],
+      "zero": [
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b",
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240"
+      ],
+      "shuffled": [
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b",
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240"
+      ]
+    },
+    "2019-11-30": {
+      "plan": [
+        "mdot:202926",
+        "mdot:203579",
+        "mdot:203639",
+        "mdot:207447",
+        "cip:TR-AT-10-05"
+      ],
+      "minutes": [
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b",
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240"
+      ],
+      "official_press": [
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b",
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240"
+      ],
+      "all_press": [
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b",
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240"
+      ],
+      "graph": [
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b",
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240"
+      ],
+      "zero": [
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b",
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240"
+      ],
+      "shuffled": [
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b",
+        "notes:532f1faa39bae26e",
+        "notes:2fe9816e87eed240"
+      ]
+    },
+    "2019-12-31": {
+      "plan": [
+        "mdot:202926",
+        "mdot:203579",
+        "mdot:203639",
+        "mdot:207447",
+        "cip:TR-AT-10-05"
+      ],
+      "minutes": [
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b"
+      ],
+      "official_press": [
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b"
+      ],
+      "all_press": [
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b"
+      ],
+      "graph": [
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b"
+      ],
+      "zero": [
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b"
+      ],
+      "shuffled": [
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b"
+      ]
+    },
+    "2020-01-31": {
+      "plan": [
+        "mdot:202926",
+        "mdot:203579",
+        "mdot:203639",
+        "mdot:207447",
+        "cip:TR-AT-10-05"
+      ],
+      "minutes": [
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b"
+      ],
+      "official_press": [
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b"
+      ],
+      "all_press": [
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b"
+      ],
+      "graph": [
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b"
+      ],
+      "zero": [
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b"
+      ],
+      "shuffled": [
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b"
+      ]
+    },
+    "2020-02-29": {
+      "plan": [
+        "mdot:202926",
+        "mdot:203579",
+        "mdot:203639",
+        "mdot:207447",
+        "cip:TR-AT-10-05"
+      ],
+      "minutes": [
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b"
+      ],
+      "official_press": [
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b"
+      ],
+      "all_press": [
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b"
+      ],
+      "graph": [
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b"
+      ],
+      "zero": [
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b"
+      ],
+      "shuffled": [
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b"
+      ]
+    },
+    "2020-03-31": {
+      "plan": [
+        "mdot:203579",
+        "mdot:203639",
+        "mdot:207447",
+        "cip:TR-AT-10-05",
+        "cip:TR-AT-10-09"
+      ],
+      "minutes": [
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b"
+      ],
+      "official_press": [
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b"
+      ],
+      "all_press": [
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b"
+      ],
+      "graph": [
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b"
+      ],
+      "zero": [
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b"
+      ],
+      "shuffled": [
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017",
+        "notes:d4ef9e3a500b952b",
+        "notes:b342c504af05a48b"
+      ]
+    },
+    "2020-04-30": {
+      "plan": [
+        "mdot:203579",
+        "mdot:207447",
+        "cip:TR-AT-10-05",
+        "cip:TR-AT-10-09",
+        "cip:TR-AT-12-02"
+      ],
+      "minutes": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017"
+      ],
+      "official_press": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017"
+      ],
+      "all_press": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017"
+      ],
+      "graph": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017"
+      ],
+      "zero": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017"
+      ],
+      "shuffled": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017"
+      ]
+    },
+    "2020-05-31": {
+      "plan": [
+        "mdot:203579",
+        "mdot:207447",
+        "cip:TR-AT-10-05",
+        "cip:TR-AT-10-09",
+        "cip:TR-AT-12-02"
+      ],
+      "minutes": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017"
+      ],
+      "official_press": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017"
+      ],
+      "all_press": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017"
+      ],
+      "graph": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017"
+      ],
+      "zero": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017"
+      ],
+      "shuffled": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017"
+      ]
+    },
+    "2020-06-30": {
+      "plan": [
+        "mdot:203579",
+        "mdot:207447",
+        "cip:TR-AT-10-05",
+        "cip:TR-AT-10-09",
+        "cip:TR-AT-12-02"
+      ],
+      "minutes": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017"
+      ],
+      "official_press": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017"
+      ],
+      "all_press": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017"
+      ],
+      "graph": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017"
+      ],
+      "zero": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017"
+      ],
+      "shuffled": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017"
+      ]
+    },
+    "2020-07-31": {
+      "plan": [
+        "mdot:203579",
+        "mdot:207447",
+        "cip:TR-AT-01-07",
+        "cip:TR-AT-10-38",
+        "cip:TR-AT-12-02"
+      ],
+      "minutes": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017"
+      ],
+      "official_press": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017"
+      ],
+      "all_press": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017"
+      ],
+      "graph": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017"
+      ],
+      "zero": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017"
+      ],
+      "shuffled": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:1f6e14c126816017"
+      ]
+    },
+    "2020-08-31": {
+      "plan": [
+        "mdot:207447",
+        "cip:TR-AT-01-07",
+        "cip:TR-AT-10-38",
+        "cip:TR-AT-12-02",
+        "cip:TR-AT-13-01"
+      ],
+      "minutes": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ],
+      "official_press": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ],
+      "all_press": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ],
+      "graph": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ],
+      "zero": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ],
+      "shuffled": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ]
+    },
+    "2020-09-30": {
+      "plan": [
+        "mdot:207447",
+        "cip:TR-AT-01-07",
+        "cip:TR-AT-10-38",
+        "cip:TR-AT-12-02",
+        "cip:TR-AT-13-01"
+      ],
+      "minutes": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ],
+      "official_press": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ],
+      "all_press": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ],
+      "graph": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ],
+      "zero": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ],
+      "shuffled": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ]
+    },
+    "2020-10-31": {
+      "plan": [
+        "mdot:205166",
+        "mdot:205594",
+        "mdot:205624",
+        "cip:TR-AT-01-07",
+        "cip:TR-AT-10-38"
+      ],
+      "minutes": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ],
+      "official_press": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ],
+      "all_press": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ],
+      "graph": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ],
+      "zero": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ],
+      "shuffled": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ]
+    },
+    "2020-11-30": {
+      "plan": [
+        "mdot:205166",
+        "mdot:205594",
+        "mdot:205624",
+        "cip:TR-AT-02-13",
+        "cip:TR-AT-10-20"
+      ],
+      "minutes": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ],
+      "official_press": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ],
+      "all_press": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ],
+      "graph": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ],
+      "zero": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ],
+      "shuffled": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ]
+    },
+    "2020-12-31": {
+      "plan": [
+        "mdot:205166",
+        "mdot:205594",
+        "mdot:205624",
+        "cip:TR-AT-02-13",
+        "cip:TR-AT-10-20"
+      ],
+      "minutes": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ],
+      "official_press": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ],
+      "all_press": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ],
+      "graph": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ],
+      "zero": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ],
+      "shuffled": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ]
+    },
+    "2021-01-31": {
+      "plan": [
+        "mdot:205166",
+        "mdot:205594",
+        "mdot:205624",
+        "cip:TR-AT-02-13",
+        "cip:TR-AT-10-20"
+      ],
+      "minutes": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ],
+      "official_press": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ],
+      "all_press": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ],
+      "graph": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ],
+      "zero": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ],
+      "shuffled": [
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1",
+        "notes:d4ef9e3a500b952b"
+      ]
+    },
+    "2021-02-28": {
+      "plan": [
+        "mdot:205166",
+        "mdot:205594",
+        "mdot:205624",
+        "cip:TR-AT-02-13",
+        "cip:TR-AT-10-20"
+      ],
+      "minutes": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "official_press": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "all_press": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "graph": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "zero": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "shuffled": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ]
+    },
+    "2021-03-31": {
+      "plan": [
+        "mdot:205166",
+        "mdot:205594",
+        "mdot:205624",
+        "cip:TR-AT-02-13",
+        "cip:TR-AT-10-20"
+      ],
+      "minutes": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "official_press": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "all_press": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "graph": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "zero": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "shuffled": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ]
+    },
+    "2021-04-30": {
+      "plan": [
+        "mdot:205166",
+        "mdot:205594",
+        "mdot:205624",
+        "cip:TR-AT-02-13",
+        "cip:TR-AT-10-20"
+      ],
+      "minutes": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "official_press": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "all_press": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "graph": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "zero": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "shuffled": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ]
+    },
+    "2021-05-31": {
+      "plan": [
+        "mdot:205166",
+        "mdot:205594",
+        "mdot:205624",
+        "cip:TR-AT-02-13",
+        "cip:TR-AT-10-20"
+      ],
+      "minutes": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "official_press": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "all_press": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "graph": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "zero": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "shuffled": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ]
+    },
+    "2021-06-30": {
+      "plan": [
+        "mdot:205166",
+        "mdot:205594",
+        "mdot:205624",
+        "cip:TR-AT-02-13",
+        "cip:TR-AT-10-20"
+      ],
+      "minutes": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "official_press": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "all_press": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "graph": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "zero": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "shuffled": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ]
+    },
+    "2021-07-31": {
+      "plan": [
+        "mdot:205166",
+        "mdot:205594",
+        "mdot:205624",
+        "cip:TR-AT-02-13",
+        "cip:TR-AT-10-05"
+      ],
+      "minutes": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "official_press": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "all_press": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "graph": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "zero": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "shuffled": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ]
+    },
+    "2021-08-31": {
+      "plan": [
+        "mdot:205166",
+        "mdot:205594",
+        "mdot:205624",
+        "cip:TR-AT-02-13",
+        "cip:TR-AT-10-05"
+      ],
+      "minutes": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "official_press": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "all_press": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "graph": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "zero": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ],
+      "shuffled": [
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c",
+        "notes:82211fd31b3fe7f1"
+      ]
+    },
+    "2021-09-30": {
+      "plan": [
+        "mdot:205166",
+        "mdot:205594",
+        "mdot:205624",
+        "cip:TR-AT-02-13",
+        "cip:TR-AT-10-05"
+      ],
+      "minutes": [
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c"
+      ],
+      "official_press": [
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c"
+      ],
+      "all_press": [
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c"
+      ],
+      "graph": [
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c"
+      ],
+      "zero": [
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c"
+      ],
+      "shuffled": [
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa",
+        "notes:656d2d4c5d299c2c"
+      ]
+    },
+    "2021-10-31": {
+      "plan": [
+        "mdot:205591",
+        "mdot:205612",
+        "mdot:205614",
+        "mdot:205615",
+        "mdot:205625"
+      ],
+      "minutes": [
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa"
+      ],
+      "official_press": [
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa"
+      ],
+      "all_press": [
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa"
+      ],
+      "graph": [
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa"
+      ],
+      "zero": [
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa"
+      ],
+      "shuffled": [
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa"
+      ]
+    },
+    "2021-11-30": {
+      "plan": [
+        "mdot:205591",
+        "mdot:205612",
+        "mdot:205614",
+        "mdot:205615",
+        "mdot:205625"
+      ],
+      "minutes": [
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa"
+      ],
+      "official_press": [
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa"
+      ],
+      "all_press": [
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa"
+      ],
+      "graph": [
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa"
+      ],
+      "zero": [
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa"
+      ],
+      "shuffled": [
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9",
+        "notes:26de5a1500c619aa"
+      ]
+    },
+    "2021-12-31": {
+      "plan": [
+        "mdot:205591",
+        "mdot:205612",
+        "mdot:205614",
+        "mdot:205615",
+        "mdot:205625"
+      ],
+      "minutes": [
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9"
+      ],
+      "official_press": [
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9"
+      ],
+      "all_press": [
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9"
+      ],
+      "graph": [
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9"
+      ],
+      "zero": [
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9"
+      ],
+      "shuffled": [
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9"
+      ]
+    },
+    "2022-01-31": {
+      "plan": [
+        "mdot:205591",
+        "mdot:205612",
+        "mdot:205614",
+        "mdot:205615",
+        "mdot:205625"
+      ],
+      "minutes": [
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9"
+      ],
+      "official_press": [
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9"
+      ],
+      "all_press": [
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9"
+      ],
+      "graph": [
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9"
+      ],
+      "zero": [
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9"
+      ],
+      "shuffled": [
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7",
+        "notes:18b07699ecab52f9"
+      ]
+    },
+    "2022-02-28": {
+      "plan": [
+        "mdot:205591",
+        "mdot:205612",
+        "mdot:205614",
+        "mdot:205615",
+        "mdot:205625"
+      ],
+      "minutes": [
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7"
+      ],
+      "official_press": [
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7"
+      ],
+      "all_press": [
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7"
+      ],
+      "graph": [
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7"
+      ],
+      "zero": [
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7"
+      ],
+      "shuffled": [
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a",
+        "notes:ec24ebd00a1d73a7"
+      ]
+    },
+    "2022-03-31": {
+      "plan": [
+        "mdot:205591",
+        "mdot:205612",
+        "mdot:205614",
+        "mdot:205615",
+        "mdot:205625"
+      ],
+      "minutes": [
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a"
+      ],
+      "official_press": [
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a"
+      ],
+      "all_press": [
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a"
+      ],
+      "graph": [
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a"
+      ],
+      "zero": [
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a"
+      ],
+      "shuffled": [
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a"
+      ]
+    },
+    "2022-04-30": {
+      "plan": [
+        "mdot:205591",
+        "mdot:205612",
+        "mdot:205614",
+        "mdot:205615",
+        "mdot:205625"
+      ],
+      "minutes": [
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a"
+      ],
+      "official_press": [
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a"
+      ],
+      "all_press": [
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a"
+      ],
+      "graph": [
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a"
+      ],
+      "zero": [
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a"
+      ],
+      "shuffled": [
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a"
+      ]
+    },
+    "2022-05-31": {
+      "plan": [
+        "mdot:205591",
+        "mdot:205614",
+        "mdot:205615",
+        "mdot:205625",
+        "mdot:205626"
+      ],
+      "minutes": [
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a"
+      ],
+      "official_press": [
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a"
+      ],
+      "all_press": [
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a"
+      ],
+      "graph": [
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a"
+      ],
+      "zero": [
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a"
+      ],
+      "shuffled": [
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a"
+      ]
+    },
+    "2022-06-30": {
+      "plan": [
+        "mdot:205591",
+        "mdot:205614",
+        "mdot:205615",
+        "mdot:205625",
+        "mdot:205626"
+      ],
+      "minutes": [
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a"
+      ],
+      "official_press": [
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a"
+      ],
+      "all_press": [
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a"
+      ],
+      "graph": [
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a"
+      ],
+      "zero": [
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a"
+      ],
+      "shuffled": [
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a"
+      ]
+    },
+    "2022-07-31": {
+      "plan": [
+        "mdot:205591",
+        "mdot:205614",
+        "mdot:205615",
+        "mdot:205625",
+        "mdot:205626"
+      ],
+      "minutes": [
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a"
+      ],
+      "official_press": [
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a"
+      ],
+      "all_press": [
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a"
+      ],
+      "graph": [
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a"
+      ],
+      "zero": [
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a"
+      ],
+      "shuffled": [
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a",
+        "notes:dc5133f37c63ff8a"
+      ]
+    },
+    "2022-08-31": {
+      "plan": [
+        "mdot:205591",
+        "mdot:205614",
+        "mdot:205615",
+        "mdot:205625",
+        "mdot:205626"
+      ],
+      "minutes": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "official_press": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "all_press": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "graph": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "zero": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "shuffled": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ]
+    },
+    "2022-09-30": {
+      "plan": [
+        "mdot:205591",
+        "mdot:205614",
+        "mdot:205615",
+        "mdot:205625",
+        "mdot:205626"
+      ],
+      "minutes": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "official_press": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "all_press": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "graph": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "zero": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "shuffled": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ]
+    },
+    "2022-10-31": {
+      "plan": [
+        "mdot:205627",
+        "mdot:205653",
+        "mdot:210417",
+        "cip:TR-AT-01-07",
+        "cip:TR-AT-10-20"
+      ],
+      "minutes": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "official_press": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "all_press": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "graph": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "zero": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "shuffled": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ]
+    },
+    "2022-11-30": {
+      "plan": [
+        "mdot:205627",
+        "mdot:205653",
+        "mdot:210417",
+        "cip:TR-AT-01-07",
+        "cip:TR-AT-10-20"
+      ],
+      "minutes": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "official_press": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "all_press": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "graph": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "zero": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "shuffled": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ]
+    },
+    "2022-12-31": {
+      "plan": [
+        "mdot:205627",
+        "mdot:205653",
+        "mdot:210417",
+        "cip:TR-AT-01-07",
+        "cip:TR-AT-10-20"
+      ],
+      "minutes": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "official_press": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "all_press": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "graph": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "zero": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "shuffled": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ]
+    },
+    "2023-01-31": {
+      "plan": [
+        "mdot:205627",
+        "mdot:205653",
+        "mdot:210417",
+        "cip:TR-AT-01-07",
+        "cip:TR-AT-10-20"
+      ],
+      "minutes": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "official_press": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "all_press": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "graph": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "zero": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "shuffled": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ]
+    },
+    "2023-02-28": {
+      "plan": [
+        "mdot:205627",
+        "mdot:205653",
+        "mdot:210417",
+        "cip:TR-AT-01-07",
+        "cip:TR-AT-10-20"
+      ],
+      "minutes": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "official_press": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "all_press": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "graph": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "zero": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "shuffled": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ]
+    },
+    "2023-03-31": {
+      "plan": [
+        "mdot:205627",
+        "mdot:205653",
+        "mdot:210417",
+        "cip:TR-AT-01-07",
+        "cip:TR-AT-10-20"
+      ],
+      "minutes": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "official_press": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "all_press": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "graph": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "zero": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "shuffled": [
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:955d83682e60a3f9",
+        "notes:0d3016b1ea6b797a"
+      ]
+    },
+    "2023-04-30": {
+      "plan": [
+        "mdot:205627",
+        "mdot:205653",
+        "cip:TR-AT-01-07",
+        "cip:TR-AT-10-20",
+        "cip:TR-AT-13-01"
+      ],
+      "minutes": [
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "official_press": [
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "all_press": [
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "graph": [
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "zero": [
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "shuffled": [
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:0d3016b1ea6b797a"
+      ]
+    },
+    "2023-05-31": {
+      "plan": [
+        "mdot:205627",
+        "mdot:205653",
+        "cip:TR-AT-01-07",
+        "cip:TR-AT-10-20",
+        "cip:TR-AT-13-01"
+      ],
+      "minutes": [
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "official_press": [
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "all_press": [
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "graph": [
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "zero": [
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "shuffled": [
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:0d3016b1ea6b797a"
+      ]
+    },
+    "2023-06-30": {
+      "plan": [
+        "mdot:205627",
+        "mdot:205653",
+        "cip:TR-AT-01-07",
+        "cip:TR-AT-10-20",
+        "cip:TR-AT-13-01"
+      ],
+      "minutes": [
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "official_press": [
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "all_press": [
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "graph": [
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "zero": [
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:0d3016b1ea6b797a"
+      ],
+      "shuffled": [
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4",
+        "notes:0d3016b1ea6b797a"
+      ]
+    },
+    "2023-07-31": {
+      "plan": [
+        "mdot:205627",
+        "mdot:205653",
+        "cip:TR-AT-01-07",
+        "cip:TR-AT-13-01",
+        "cip:TR-AT-18-05"
+      ],
+      "minutes": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "official_press": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "all_press": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "graph": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "zero": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "shuffled": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ]
+    },
+    "2023-08-31": {
+      "plan": [
+        "mdot:205627",
+        "mdot:205653",
+        "cip:TR-AT-01-07",
+        "cip:TR-AT-13-01",
+        "cip:TR-AT-18-05"
+      ],
+      "minutes": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "official_press": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "all_press": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "graph": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "zero": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "shuffled": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ]
+    },
+    "2023-09-30": {
+      "plan": [
+        "mdot:205627",
+        "mdot:205653",
+        "cip:TR-AT-01-07",
+        "cip:TR-AT-13-01",
+        "cip:TR-AT-18-05"
+      ],
+      "minutes": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "official_press": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "all_press": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "graph": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "zero": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "shuffled": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ]
+    },
+    "2023-10-31": {
+      "plan": [
+        "cip:TR-AT-01-07",
+        "cip:TR-AT-13-01",
+        "cip:TR-AT-18-05",
+        "cip:TR-AT-18-06",
+        "cip:TR-AT-18-13"
+      ],
+      "minutes": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "official_press": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "all_press": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "graph": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "zero": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "shuffled": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ]
+    },
+    "2023-11-30": {
+      "plan": [
+        "cip:TR-AT-01-07",
+        "cip:TR-AT-13-01",
+        "cip:TR-AT-18-05",
+        "cip:TR-AT-18-06",
+        "cip:TR-AT-18-13"
+      ],
+      "minutes": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "official_press": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "all_press": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "graph": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "zero": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "shuffled": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ]
+    },
+    "2023-12-31": {
+      "plan": [
+        "cip:TR-AT-02-13",
+        "cip:TR-AT-14-08",
+        "cip:TR-AT-20-04",
+        "cip:TR-AT-22-04",
+        "cip:TR-AT-22-11"
+      ],
+      "minutes": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "official_press": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "all_press": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "graph": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "zero": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "shuffled": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ]
+    },
+    "2024-01-31": {
+      "plan": [
+        "cip:TR-AT-02-13",
+        "cip:TR-AT-14-08",
+        "cip:TR-AT-20-04",
+        "cip:TR-AT-22-04",
+        "cip:TR-AT-22-11"
+      ],
+      "minutes": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "official_press": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "all_press": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "graph": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "zero": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "shuffled": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ]
+    },
+    "2024-02-29": {
+      "plan": [
+        "cip:TR-AT-02-13",
+        "cip:TR-AT-14-08",
+        "cip:TR-AT-20-04",
+        "cip:TR-AT-22-04",
+        "cip:TR-AT-22-11"
+      ],
+      "minutes": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "official_press": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "all_press": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "graph": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "zero": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "shuffled": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ]
+    },
+    "2024-03-31": {
+      "plan": [
+        "cip:TR-AT-02-13",
+        "cip:TR-AT-14-08",
+        "cip:TR-AT-20-04",
+        "cip:TR-AT-22-04",
+        "cip:TR-AT-22-11"
+      ],
+      "minutes": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "official_press": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "all_press": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "graph": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "zero": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "shuffled": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ]
+    },
+    "2024-04-30": {
+      "plan": [
+        "cip:TR-AT-02-13",
+        "cip:TR-AT-14-08",
+        "cip:TR-AT-20-04",
+        "cip:TR-AT-22-04",
+        "cip:TR-AT-22-11"
+      ],
+      "minutes": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "official_press": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "all_press": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "graph": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "zero": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "shuffled": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ]
+    },
+    "2024-05-31": {
+      "plan": [
+        "cip:TR-AT-02-13",
+        "cip:TR-AT-14-08",
+        "cip:TR-AT-20-04",
+        "cip:TR-AT-22-04",
+        "cip:TR-AT-22-11"
+      ],
+      "minutes": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "official_press": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "all_press": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "graph": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "zero": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "shuffled": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ]
+    },
+    "2024-06-30": {
+      "plan": [
+        "cip:TR-AT-02-13",
+        "cip:TR-AT-14-08",
+        "cip:TR-AT-20-04",
+        "cip:TR-AT-22-04",
+        "cip:TR-AT-22-11"
+      ],
+      "minutes": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "official_press": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "all_press": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "graph": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "zero": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ],
+      "shuffled": [
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231",
+        "notes:885a8fa030ff0ac4"
+      ]
+    },
+    "2024-07-31": {
+      "plan": [
+        "cip:TR-AT-02-13",
+        "cip:TR-AT-14-08",
+        "cip:TR-AT-18-02",
+        "cip:TR-AT-20-04",
+        "cip:TR-AT-22-04"
+      ],
+      "minutes": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231"
+      ],
+      "official_press": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231"
+      ],
+      "all_press": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231"
+      ],
+      "graph": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231"
+      ],
+      "zero": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231"
+      ],
+      "shuffled": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231"
+      ]
+    },
+    "2024-08-31": {
+      "plan": [
+        "mdot:214638",
+        "cip:TR-AT-02-13",
+        "cip:TR-AT-14-08",
+        "cip:TR-AT-18-02",
+        "cip:TR-AT-20-04"
+      ],
+      "minutes": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231"
+      ],
+      "official_press": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231"
+      ],
+      "all_press": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231"
+      ],
+      "graph": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231"
+      ],
+      "zero": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231"
+      ],
+      "shuffled": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:fabf1c8171d91231"
+      ]
+    },
+    "2024-09-30": {
+      "plan": [
+        "mdot:214638",
+        "cip:TR-AT-02-13",
+        "cip:TR-AT-14-08",
+        "cip:TR-AT-18-02",
+        "cip:TR-AT-20-04"
+      ],
+      "minutes": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:01c3274e5f05df65"
+      ],
+      "official_press": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:01c3274e5f05df65"
+      ],
+      "all_press": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:01c3274e5f05df65"
+      ],
+      "graph": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:01c3274e5f05df65"
+      ],
+      "zero": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:01c3274e5f05df65"
+      ],
+      "shuffled": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:01c3274e5f05df65"
+      ]
+    },
+    "2024-10-31": {
+      "plan": [
+        "mdot:214899",
+        "cip:TR-AT-02-13",
+        "cip:TR-AT-14-08",
+        "cip:TR-AT-18-02",
+        "cip:TR-AT-20-04"
+      ],
+      "minutes": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:01c3274e5f05df65"
+      ],
+      "official_press": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:01c3274e5f05df65"
+      ],
+      "all_press": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:01c3274e5f05df65"
+      ],
+      "graph": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:01c3274e5f05df65"
+      ],
+      "zero": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:01c3274e5f05df65"
+      ],
+      "shuffled": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:01c3274e5f05df65"
+      ]
+    },
+    "2024-11-30": {
+      "plan": [
+        "mdot:214899",
+        "cip:TR-AT-02-13",
+        "cip:TR-AT-14-08",
+        "cip:TR-AT-18-02",
+        "cip:TR-AT-20-04"
+      ],
+      "minutes": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:01c3274e5f05df65"
+      ],
+      "official_press": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:01c3274e5f05df65"
+      ],
+      "all_press": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:01c3274e5f05df65"
+      ],
+      "graph": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:01c3274e5f05df65"
+      ],
+      "zero": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:01c3274e5f05df65"
+      ],
+      "shuffled": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:01c3274e5f05df65"
+      ]
+    },
+    "2024-12-31": {
+      "plan": [
+        "mdot:214899",
+        "cip:TR-AT-02-13",
+        "cip:TR-AT-14-08",
+        "cip:TR-AT-18-02",
+        "cip:TR-AT-20-04"
+      ],
+      "minutes": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:01c3274e5f05df65"
+      ],
+      "official_press": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:01c3274e5f05df65"
+      ],
+      "all_press": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:01c3274e5f05df65"
+      ],
+      "graph": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:01c3274e5f05df65"
+      ],
+      "zero": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:01c3274e5f05df65"
+      ],
+      "shuffled": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:01c3274e5f05df65"
+      ]
+    },
+    "2025-01-31": {
+      "plan": [
+        "mdot:214899",
+        "cip:TR-AT-02-13",
+        "cip:TR-AT-14-08",
+        "cip:TR-AT-18-02",
+        "cip:TR-AT-20-04"
+      ],
+      "minutes": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:01c3274e5f05df65"
+      ],
+      "official_press": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:01c3274e5f05df65"
+      ],
+      "all_press": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:01c3274e5f05df65"
+      ],
+      "graph": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:01c3274e5f05df65"
+      ],
+      "zero": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:01c3274e5f05df65"
+      ],
+      "shuffled": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:685b4973fc9b881f",
+        "notes:01c3274e5f05df65"
+      ]
+    },
+    "2025-02-28": {
+      "plan": [
+        "mdot:215051",
+        "mdot:222872",
+        "cip:TR-AT-02-13",
+        "cip:TR-AT-14-08",
+        "cip:TR-AT-18-02"
+      ],
+      "minutes": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:01c3274e5f05df65",
+        "cip:TR-AT-24-11"
+      ],
+      "official_press": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:01c3274e5f05df65",
+        "cip:TR-AT-24-11"
+      ],
+      "all_press": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:01c3274e5f05df65",
+        "cip:TR-AT-24-11"
+      ],
+      "graph": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:01c3274e5f05df65",
+        "cip:TR-AT-24-11"
+      ],
+      "zero": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:01c3274e5f05df65",
+        "cip:TR-AT-24-11"
+      ],
+      "shuffled": [
+        "notes:e354b1fda982e62d",
+        "notes:bd2cd94a40575292",
+        "notes:e0d61e6aefd89a78",
+        "notes:01c3274e5f05df65",
+        "cip:TR-AT-24-11"
+      ]
+    },
+    "2025-03-31": {
+      "plan": [
+        "mdot:222872",
+        "cip:TR-AT-02-13",
+        "cip:TR-AT-14-08",
+        "cip:TR-AT-18-02",
+        "cip:TR-AT-20-04"
+      ],
+      "minutes": [
+        "notes:bd2cd94a40575292",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78",
+        "notes:01c3274e5f05df65",
+        "cip:TR-AT-24-11"
+      ],
+      "official_press": [
+        "notes:bd2cd94a40575292",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78",
+        "notes:01c3274e5f05df65",
+        "cip:TR-AT-24-11"
+      ],
+      "all_press": [
+        "notes:bd2cd94a40575292",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78",
+        "notes:01c3274e5f05df65",
+        "cip:TR-AT-24-11"
+      ],
+      "graph": [
+        "notes:bd2cd94a40575292",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78",
+        "notes:01c3274e5f05df65",
+        "cip:TR-AT-24-11"
+      ],
+      "zero": [
+        "notes:bd2cd94a40575292",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78",
+        "notes:01c3274e5f05df65",
+        "cip:TR-AT-24-11"
+      ],
+      "shuffled": [
+        "notes:bd2cd94a40575292",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78",
+        "notes:01c3274e5f05df65",
+        "cip:TR-AT-24-11"
+      ]
+    },
+    "2025-04-30": {
+      "plan": [
+        "mdot:222872",
+        "cip:TR-AT-02-13",
+        "cip:TR-AT-14-08",
+        "cip:TR-AT-18-02",
+        "cip:TR-AT-20-04"
+      ],
+      "minutes": [
+        "notes:bd2cd94a40575292",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78",
+        "notes:01c3274e5f05df65"
+      ],
+      "official_press": [
+        "notes:bd2cd94a40575292",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78",
+        "notes:01c3274e5f05df65"
+      ],
+      "all_press": [
+        "notes:bd2cd94a40575292",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78",
+        "notes:01c3274e5f05df65"
+      ],
+      "graph": [
+        "notes:bd2cd94a40575292",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78",
+        "notes:01c3274e5f05df65"
+      ],
+      "zero": [
+        "notes:bd2cd94a40575292",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78",
+        "notes:01c3274e5f05df65"
+      ],
+      "shuffled": [
+        "notes:bd2cd94a40575292",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78",
+        "notes:01c3274e5f05df65"
+      ]
+    },
+    "2025-05-31": {
+      "plan": [
+        "mdot:222872",
+        "cip:TR-AT-02-13",
+        "cip:TR-AT-14-08",
+        "cip:TR-AT-18-02",
+        "cip:TR-AT-20-04"
+      ],
+      "minutes": [
+        "notes:bd2cd94a40575292",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78",
+        "notes:01c3274e5f05df65"
+      ],
+      "official_press": [
+        "notes:bd2cd94a40575292",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78",
+        "notes:01c3274e5f05df65"
+      ],
+      "all_press": [
+        "notes:bd2cd94a40575292",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78",
+        "notes:01c3274e5f05df65"
+      ],
+      "graph": [
+        "notes:bd2cd94a40575292",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78",
+        "notes:01c3274e5f05df65"
+      ],
+      "zero": [
+        "notes:bd2cd94a40575292",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78",
+        "notes:01c3274e5f05df65"
+      ],
+      "shuffled": [
+        "notes:bd2cd94a40575292",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78",
+        "notes:01c3274e5f05df65"
+      ]
+    },
+    "2025-06-30": {
+      "plan": [
+        "mdot:222872",
+        "cip:TR-AT-02-13",
+        "cip:TR-AT-14-08",
+        "cip:TR-AT-18-02",
+        "cip:TR-AT-20-04"
+      ],
+      "minutes": [
+        "notes:bd2cd94a40575292",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78",
+        "notes:01c3274e5f05df65"
+      ],
+      "official_press": [
+        "notes:bd2cd94a40575292",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78",
+        "notes:01c3274e5f05df65"
+      ],
+      "all_press": [
+        "notes:bd2cd94a40575292",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78",
+        "notes:01c3274e5f05df65"
+      ],
+      "graph": [
+        "notes:bd2cd94a40575292",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78",
+        "notes:01c3274e5f05df65"
+      ],
+      "zero": [
+        "notes:bd2cd94a40575292",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78",
+        "notes:01c3274e5f05df65"
+      ],
+      "shuffled": [
+        "notes:bd2cd94a40575292",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78",
+        "notes:01c3274e5f05df65"
+      ]
+    },
+    "2025-07-31": {
+      "plan": [
+        "mdot:222872",
+        "cip:TR-AT-18-02",
+        "cip:TR-AT-20-02",
+        "cip:TR-AT-20-04",
+        "cip:TR-AT-22-05"
+      ],
+      "minutes": [
+        "notes:bd2cd94a40575292",
+        "notes:db6ad9f0529dfc9e",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78"
+      ],
+      "official_press": [
+        "notes:bd2cd94a40575292",
+        "notes:db6ad9f0529dfc9e",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78"
+      ],
+      "all_press": [
+        "notes:bd2cd94a40575292",
+        "notes:db6ad9f0529dfc9e",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78"
+      ],
+      "graph": [
+        "notes:bd2cd94a40575292",
+        "notes:db6ad9f0529dfc9e",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78"
+      ],
+      "zero": [
+        "notes:bd2cd94a40575292",
+        "notes:db6ad9f0529dfc9e",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78"
+      ],
+      "shuffled": [
+        "notes:bd2cd94a40575292",
+        "notes:db6ad9f0529dfc9e",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78"
+      ]
+    },
+    "2025-08-31": {
+      "plan": [
+        "mdot:222872",
+        "cip:TR-AT-18-02",
+        "cip:TR-AT-20-02",
+        "cip:TR-AT-20-04",
+        "cip:TR-AT-22-05"
+      ],
+      "minutes": [
+        "notes:bd2cd94a40575292",
+        "notes:db6ad9f0529dfc9e",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78"
+      ],
+      "official_press": [
+        "notes:bd2cd94a40575292",
+        "notes:db6ad9f0529dfc9e",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78"
+      ],
+      "all_press": [
+        "notes:bd2cd94a40575292",
+        "notes:db6ad9f0529dfc9e",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78"
+      ],
+      "graph": [
+        "notes:bd2cd94a40575292",
+        "notes:db6ad9f0529dfc9e",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78"
+      ],
+      "zero": [
+        "notes:bd2cd94a40575292",
+        "notes:db6ad9f0529dfc9e",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78"
+      ],
+      "shuffled": [
+        "notes:bd2cd94a40575292",
+        "notes:db6ad9f0529dfc9e",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "notes:e0d61e6aefd89a78"
+      ]
+    },
+    "2025-09-30": {
+      "plan": [
+        "mdot:222872",
+        "cip:TR-AT-18-02",
+        "cip:TR-AT-20-02",
+        "cip:TR-AT-20-04",
+        "cip:TR-AT-22-05"
+      ],
+      "minutes": [
+        "notes:bd2cd94a40575292",
+        "notes:db6ad9f0529dfc9e",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "cip:TR-AT-02-13"
+      ],
+      "official_press": [
+        "notes:bd2cd94a40575292",
+        "notes:db6ad9f0529dfc9e",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "cip:TR-AT-02-13"
+      ],
+      "all_press": [
+        "notes:bd2cd94a40575292",
+        "notes:db6ad9f0529dfc9e",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "cip:TR-AT-02-13"
+      ],
+      "graph": [
+        "notes:bd2cd94a40575292",
+        "notes:db6ad9f0529dfc9e",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "cip:TR-AT-02-13"
+      ],
+      "zero": [
+        "notes:bd2cd94a40575292",
+        "notes:db6ad9f0529dfc9e",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "cip:TR-AT-02-13"
+      ],
+      "shuffled": [
+        "notes:bd2cd94a40575292",
+        "notes:db6ad9f0529dfc9e",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "cip:TR-AT-02-13"
+      ]
+    },
+    "2025-10-31": {
+      "plan": [
+        "mdot:219147",
+        "cip:TR-AT-18-02",
+        "cip:TR-AT-20-02",
+        "cip:TR-AT-20-04",
+        "cip:TR-AT-22-05"
+      ],
+      "minutes": [
+        "notes:bd2cd94a40575292",
+        "notes:db6ad9f0529dfc9e",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "cip:TR-AT-02-13"
+      ],
+      "official_press": [
+        "notes:bd2cd94a40575292",
+        "notes:db6ad9f0529dfc9e",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "cip:TR-AT-02-13"
+      ],
+      "all_press": [
+        "notes:bd2cd94a40575292",
+        "notes:db6ad9f0529dfc9e",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "cip:TR-AT-02-13"
+      ],
+      "graph": [
+        "notes:bd2cd94a40575292",
+        "notes:db6ad9f0529dfc9e",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "cip:TR-AT-02-13"
+      ],
+      "zero": [
+        "notes:bd2cd94a40575292",
+        "notes:db6ad9f0529dfc9e",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "cip:TR-AT-02-13"
+      ],
+      "shuffled": [
+        "notes:bd2cd94a40575292",
+        "notes:db6ad9f0529dfc9e",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "cip:TR-AT-02-13"
+      ]
+    },
+    "2025-11-30": {
+      "plan": [
+        "mdot:219147",
+        "cip:TR-AT-18-02",
+        "cip:TR-AT-20-02",
+        "cip:TR-AT-20-04",
+        "cip:TR-AT-22-05"
+      ],
+      "minutes": [
+        "notes:bd2cd94a40575292",
+        "notes:db6ad9f0529dfc9e",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "cip:TR-AT-02-13"
+      ],
+      "official_press": [
+        "notes:bd2cd94a40575292",
+        "notes:db6ad9f0529dfc9e",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "cip:TR-AT-02-13"
+      ],
+      "all_press": [
+        "notes:bd2cd94a40575292",
+        "notes:db6ad9f0529dfc9e",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "cip:TR-AT-02-13"
+      ],
+      "graph": [
+        "notes:bd2cd94a40575292",
+        "notes:db6ad9f0529dfc9e",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "cip:TR-AT-02-13"
+      ],
+      "zero": [
+        "notes:bd2cd94a40575292",
+        "notes:db6ad9f0529dfc9e",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "cip:TR-AT-02-13"
+      ],
+      "shuffled": [
+        "notes:bd2cd94a40575292",
+        "notes:db6ad9f0529dfc9e",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "cip:TR-AT-02-13"
+      ]
+    },
+    "2025-12-31": {
+      "plan": [
+        "mdot:219147",
+        "cip:TR-AT-18-02",
+        "cip:TR-AT-20-02",
+        "cip:TR-AT-20-04",
+        "cip:TR-AT-22-05"
+      ],
+      "minutes": [
+        "notes:db6ad9f0529dfc9e",
+        "notes:784e572cb863efb3",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "cip:TR-AT-02-13"
+      ],
+      "official_press": [
+        "notes:db6ad9f0529dfc9e",
+        "notes:784e572cb863efb3",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "cip:TR-AT-02-13"
+      ],
+      "all_press": [
+        "notes:db6ad9f0529dfc9e",
+        "notes:784e572cb863efb3",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "cip:TR-AT-02-13"
+      ],
+      "graph": [
+        "notes:db6ad9f0529dfc9e",
+        "notes:784e572cb863efb3",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "cip:TR-AT-02-13"
+      ],
+      "zero": [
+        "notes:db6ad9f0529dfc9e",
+        "notes:784e572cb863efb3",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "cip:TR-AT-02-13"
+      ],
+      "shuffled": [
+        "notes:db6ad9f0529dfc9e",
+        "notes:784e572cb863efb3",
+        "notes:6346aa396809a6ac",
+        "notes:e354b1fda982e62d",
+        "cip:TR-AT-02-13"
+      ]
+    }
+  },
+  "common": {
+    "plan": {
+      "hits": 8,
+      "median_lead_days": 157.5,
+      "matches": {
+        "81000-202926": {
+          "alert": "2019-10-31",
+          "lead_days": 134,
+          "ad": "2020-03-13",
+          "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-04-03/ads.pdf",
+          "page": 66,
+          "project": "Washtenaw Ann Arbor Citywide (Ann Arbor) SCOOT Traffic 0.000 Expansion of the",
+          "press": [],
+          "outside_plan": false
+        },
+        "81000-203639": {
+          "alert": "2019-10-31",
+          "lead_days": 162,
+          "ad": "2020-04-10",
+          "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-05-01/ads.pdf",
+          "page": 41,
+          "project": "Washtenaw Ann Arbor Plymouth Rd US-23 to Broadway 1.889 Restore and",
+          "press": [],
+          "outside_plan": false
+        },
+        "81000-203579": {
+          "alert": "2020-02-29",
+          "lead_days": 160,
+          "ad": "2020-08-07",
+          "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-09-04/ads.pdf",
+          "page": 32,
+          "project": "Washtenaw Ann Arbor Fuller Ct Fuller Ct 0.819 Fill sidewalk gaps",
+          "press": [],
+          "outside_plan": false
+        },
+        "81000-205612": {
+          "alert": "2021-11-30",
+          "lead_days": 157,
+          "ad": "2022-05-06",
+          "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-06-03/ads.pdf",
+          "page": 38,
+          "project": "Washtenaw Ann Arbor I-94BL Citywide 0.000 Completion of",
+          "press": [],
+          "outside_plan": false
+        },
+        "81000-205591": {
+          "alert": "2022-06-30",
+          "lead_days": 169,
+          "ad": "2022-12-16",
+          "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-01-06/ads.pdf",
+          "page": 43,
+          "project": "Washtenaw Ann Arbor Scio Church Rd Seventh St to Maple 0.825 Rehabilitate roadway ACC 2022",
+          "press": [],
+          "outside_plan": false
+        },
+        "81000-210417": {
+          "alert": "2022-10-31",
+          "lead_days": 158,
+          "ad": "2023-04-07",
+          "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/ads.pdf",
+          "page": 29,
+          "project": "S State St South State",
+          "press": [],
+          "outside_plan": false
+        },
+        "81000-214899": {
+          "alert": "2024-10-31",
+          "lead_days": 106,
+          "ad": "2025-02-14",
+          "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-03-07/ads.pdf",
+          "page": 66,
+          "project": "Pauline Blvd Pauline",
+          "press": [],
+          "outside_plan": false
+        },
+        "81000-214725": {
+          "alert": "2025-02-28",
+          "lead_days": 14,
+          "ad": "2025-03-14",
+          "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-04-04/ads.pdf",
+          "page": 44,
+          "project": "Nixon Rd",
+          "press": [],
+          "outside_plan": false
+        }
+      }
+    },
+    "minutes": {
+      "hits": 2,
+      "median_lead_days": 159.0,
+      "matches": {
+        "81000-203579": {
+          "alert": "2020-02-29",
+          "lead_days": 160,
+          "ad": "2020-08-07",
+          "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-09-04/ads.pdf",
+          "page": 32,
+          "project": "Proposed Fuller Court and Nixon/Traver Sidewalk Gap Project - Special Assessment , and Appropriate $130,000.00 from the General Fund Balance",
+          "press": [],
+          "outside_plan": false
+        },
+        "81000-210417": {
+          "alert": "2022-10-31",
+          "lead_days": 158,
+          "ad": "2023-04-07",
+          "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/ads.pdf",
+          "page": 29,
+          "project": "State and Hill Streets Improvements Project",
+          "press": [],
+          "outside_plan": false
+        }
+      }
+    },
+    "official_press": {
+      "hits": 2,
+      "median_lead_days": 159.0,
+      "matches": {
+        "81000-203579": {
+          "alert": "2020-02-29",
+          "lead_days": 160,
+          "ad": "2020-08-07",
+          "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-09-04/ads.pdf",
+          "page": 32,
+          "project": "Proposed Fuller Court and Nixon/Traver Sidewalk Gap Project - Special Assessment , and Appropriate $130,000.00 from the General Fund Balance",
+          "press": [],
+          "outside_plan": false
+        },
+        "81000-210417": {
+          "alert": "2022-10-31",
+          "lead_days": 158,
+          "ad": "2023-04-07",
+          "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/ads.pdf",
+          "page": 29,
+          "project": "State and Hill Streets Improvements Project",
+          "press": [],
+          "outside_plan": false
+        }
+      }
+    },
+    "all_press": {
+      "hits": 2,
+      "median_lead_days": 159.0,
+      "matches": {
+        "81000-203579": {
+          "alert": "2020-02-29",
+          "lead_days": 160,
+          "ad": "2020-08-07",
+          "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-09-04/ads.pdf",
+          "page": 32,
+          "project": "Proposed Fuller Court and Nixon/Traver Sidewalk Gap Project - Special Assessment , and Appropriate $130,000.00 from the General Fund Balance",
+          "press": [],
+          "outside_plan": false
+        },
+        "81000-210417": {
+          "alert": "2022-10-31",
+          "lead_days": 158,
+          "ad": "2023-04-07",
+          "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/ads.pdf",
+          "page": 29,
+          "project": "State and Hill Streets Improvements Project",
+          "press": [],
+          "outside_plan": false
+        }
+      }
+    },
+    "graph": {
+      "hits": 2,
+      "median_lead_days": 159.0,
+      "matches": {
+        "81000-203579": {
+          "alert": "2020-02-29",
+          "lead_days": 160,
+          "ad": "2020-08-07",
+          "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-09-04/ads.pdf",
+          "page": 32,
+          "project": "Proposed Fuller Court and Nixon/Traver Sidewalk Gap Project - Special Assessment , and Appropriate $130,000.00 from the General Fund Balance",
+          "press": [],
+          "outside_plan": false
+        },
+        "81000-210417": {
+          "alert": "2022-10-31",
+          "lead_days": 158,
+          "ad": "2023-04-07",
+          "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/ads.pdf",
+          "page": 29,
+          "project": "State and Hill Streets Improvements Project",
+          "press": [],
+          "outside_plan": false
+        }
+      }
+    },
+    "zero": {
+      "hits": 2,
+      "median_lead_days": 159.0,
+      "matches": {
+        "81000-203579": {
+          "alert": "2020-02-29",
+          "lead_days": 160,
+          "ad": "2020-08-07",
+          "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-09-04/ads.pdf",
+          "page": 32,
+          "project": "Proposed Fuller Court and Nixon/Traver Sidewalk Gap Project - Special Assessment , and Appropriate $130,000.00 from the General Fund Balance",
+          "press": [],
+          "outside_plan": false
+        },
+        "81000-210417": {
+          "alert": "2022-10-31",
+          "lead_days": 158,
+          "ad": "2023-04-07",
+          "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/ads.pdf",
+          "page": 29,
+          "project": "State and Hill Streets Improvements Project",
+          "press": [],
+          "outside_plan": false
+        }
+      }
+    },
+    "shuffled": {
+      "hits": 2,
+      "median_lead_days": 159.0,
+      "matches": {
+        "81000-203579": {
+          "alert": "2020-02-29",
+          "lead_days": 160,
+          "ad": "2020-08-07",
+          "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-09-04/ads.pdf",
+          "page": 32,
+          "project": "Proposed Fuller Court and Nixon/Traver Sidewalk Gap Project - Special Assessment , and Appropriate $130,000.00 from the General Fund Balance",
+          "press": [],
+          "outside_plan": false
+        },
+        "81000-210417": {
+          "alert": "2022-10-31",
+          "lead_days": 158,
+          "ad": "2023-04-07",
+          "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/ads.pdf",
+          "page": 29,
+          "project": "State and Hill Streets Improvements Project",
+          "press": [],
+          "outside_plan": false
+        }
+      }
+    }
+  },
+  "pins": {
+    "INPUTS.json": "ee4494624c0016a58aa99da63f5782828d0eeb95dfa71a5f4f8b483850dbe19e",
+    "OUTCOMES.json": "bdd1d55127cae5786f3788f7ce28d9c6e6b94646cf6d94237f8ff90bb8375721",
+    "REVIEWED-LINKS.json": "1ed620ec0ccb736a8b30335fa5f05363c5ee49759fca6f303589a94cee3e964c",
+    "press-and-news.json": "d788fbcbf72d52909595084b018568c9169c77ce61cbe88c977cc7a04a25e03f",
+    "ARTICLES.json": "a61e857fdc9d0ae4d1fd063f45e0c4a570eaed7df9e9f2c14fdc31c5e88992bb",
+    "reviewed-relationships.json": "a046bf28ef80e9e5c4ca9fde86fe5b0bd4ba4b54eadaaff8c0bdc00f0bc52ab7",
+    "evidence_replay.py": "fd72ddd8bf7717f965ac7a0a05f1179f87117892a35a88931641a2d9564b6e36",
+    "graph_model.py": "3f13e286ac7a65c4372868363b66e333602313ddd0b7d06b608120be8df4b589"
+  },
+  "horizon_days": 180,
+  "monthly_slots": 5,
+  "unknown_policy": "Unmatched rows are weak zeros for ranking; no inferred non-purchases."
+}

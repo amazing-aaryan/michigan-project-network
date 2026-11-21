@@ -1,0 +1,13 @@
+{
+  "cutoff": "2024-12-31",
+  "target": 2025,
+  "files": {
+    "FORECASTS.json": "f00e34b77d1bf37f66fa16acac447e30fee859a7dbeca505eaf5d63da9351a6d",
+    "INPUT-SOURCES.json": "f3f8049d8dd3c7185391fc1f9f43c9a77651ceaa991ff96be3b17ce21c4c09de"
+  },
+  "method": {
+    "archive.py": "5fdd0d1988d1d9d61b003d2e3ecef7d5843b5e5d655b2626f6d2a9e339234d55",
+    "replay.py": "f7c91fda2ef881880cd4b94ddad84dd8ecfaa253b792635fa0b21c5846920c53",
+    "../michigan-2015-backtest/road_replay.py": "3fac5fa30f7dad2af2848a5f78ac31dc97f374492b3cd901bcef16b047cae68d"
+  }
+}

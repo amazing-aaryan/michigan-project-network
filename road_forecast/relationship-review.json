@@ -1,0 +1,161 @@
+[
+  {
+    "id": "elbel-to-housing",
+    "split": "development",
+    "document": "elbel-plan",
+    "page": 1,
+    "pair": [
+      "elbel",
+      "wolverine"
+    ],
+    "expected": {
+      "state": "supported",
+      "document": "elbel-plan",
+      "document_sha256": "fb09cd35936a431490c324fe5d3c1a598d588f2c7943a4844d215b006323d94b",
+      "page": 1,
+      "section": "Background",
+      "reviewer": "Codex source audit",
+      "reviewed_at": "2026-11-20",
+      "reason": "The preceding sentence identifies the housing project on the existing field. A separate February 16, 2023 Regents authorization independently identifies the practice field as its own construction project.",
+      "edge": {
+        "from": "elbel",
+        "to": "wolverine",
+        "kind": "enables",
+        "stage": "documented_plan",
+        "quote": "To enable this project, we will also relocate the Marching Band practice field one block north",
+        "scope": "Relocating practice off the original Elbel Field site made the site available for the residence and dining development."
+      },
+      "identity_sha256": "5b15558c2f00197cd22dac53b08100a785f14274141286eb8f15a3111e28bdf2"
+    }
+  },
+  {
+    "id": "ruthven-to-fleming",
+    "split": "holdback",
+    "document": "fleming-approval",
+    "page": 1,
+    "pair": [
+      "P00012150",
+      "P00019104"
+    ],
+    "expected": {
+      "state": "supported",
+      "document": "fleming-approval",
+      "document_sha256": "14279dd9d768ae2ec7b25d3786ad801b2dc6245b8d310755a533895002be3027",
+      "page": 1,
+      "section": "Background",
+      "reviewer": "Codex source audit",
+      "reviewed_at": "2026-11-20",
+      "reason": "The preceding sentence identifies renovated Ruthven as the relocation destination. The 2017 Regents minutes specified demolition after relocation. The February 2023 construction report listed Fleming demolition substantially completed.",
+      "edge": {
+        "from": "P00012150",
+        "to": "P00019104",
+        "kind": "enables",
+        "stage": "documented_plan",
+        "quote": "With the relocation of the central administration offices and due to the significant structural and infrastructure needs in the building, we propose to demolish",
+        "scope": "The completed relocation into renovated Ruthven enabled demolition of the vacated Fleming building. Building condition was also a stated reason."
+      },
+      "identity_sha256": "09aebb7985798afcdc51f846332957912b8f1ed03b5aeef309db5f42199a6407"
+    }
+  },
+  {
+    "id": "relief-sewer-for-housing",
+    "split": "development",
+    "document": "trunkline-agreement",
+    "page": null,
+    "pair": [
+      "sewer-part-a",
+      "housing-complex"
+    ],
+    "expected": {
+      "state": "supported",
+      "document": "trunkline-agreement",
+      "document_sha256": "8d51e81e06bcdbafe22753dd0a3c4ed8602291534a4145bd99932bc599b78878",
+      "page": null,
+      "section": "Memorandum, Part A",
+      "reviewer": "Codex source audit",
+      "reviewed_at": "2026-11-20",
+      "reason": "The preceding paragraph says additional capacity is required for peak wet-weather flows. The following paragraphs distinguish city-funded Part B rehabilitation. The resolution approves cost allocation and does not certify construction completion or an occupancy condition.",
+      "edge": {
+        "from": "sewer-part-a",
+        "to": "housing-complex",
+        "kind": "required_for",
+        "stage": "documented_plan",
+        "quote": "to accommodate projected new flows from the University’s Student Housing Complex",
+        "scope": "Part A provides the new relief capacity identified for projected housing sewage flows in wet weather. The finding is about sewer capacity."
+      },
+      "identity_sha256": "6e7dc6c19015398300b6072c7444cfdf96ae41753e8ee88e5e652f1603182a09"
+    }
+  },
+  {
+    "id": "south-main-coordination",
+    "split": "holdback",
+    "document": "south-main-contract",
+    "page": null,
+    "pair": [
+      "353-s-main",
+      "rfp-22-82"
+    ],
+    "expected": null,
+    "reason": "A sanitary service connection is one funded line item in the street contract. This passage gives no dependency for the housing development as a whole."
+  },
+  {
+    "id": "cav-learning-goal",
+    "split": "holdback",
+    "document": "i94-cav",
+    "page": null,
+    "pair": [
+      "mdot-cav-corridor",
+      "mdot-cav-pilot"
+    ],
+    "expected": null,
+    "reason": "The pilot is meant to inform a broader corridor, and the source identifies a development goal. It supplies no commitment that the full corridor depended on the pilot or proceeded because of it."
+  },
+  {
+    "id": "part-b-general-capacity",
+    "split": "development",
+    "document": "trunkline-agreement",
+    "page": null,
+    "pair": [
+      "housing-complex",
+      "sewer-part-b"
+    ],
+    "expected": null,
+    "reason": "Part B is city-funded rehabilitation. Co-mention with housing and benefits for hydraulic capacity do not establish the scoped Part A dependency."
+  },
+  {
+    "id": "one-sewer-project-two-parts",
+    "split": "development",
+    "document": "trunkline-agreement",
+    "page": null,
+    "pair": [
+      "sewer-part-a",
+      "sewer-part-b"
+    ],
+    "expected": null,
+    "reason": "Two components of the same city sewer project, with distinct purposes. Sequence and financing do not establish a relationship between distinct projects."
+  },
+  {
+    "id": "shared-i94",
+    "split": "holdback",
+    "document": "semcog-may",
+    "page": 8,
+    "pair": [
+      "mdot-208609",
+      "mdot-127665"
+    ],
+    "expected": null,
+    "reason": "Two separate I-94 table rows. The route match establishes geography only."
+  },
+  {
+    "id": "easements-within-nixon",
+    "split": "holdback",
+    "document": "nixon-easements",
+    "page": null,
+    "pair": [
+      "nixon",
+      "nixon"
+    ],
+    "expected": null,
+    "reason": "Acquiring easements is a stated step within the Nixon Corridor project. No distinct upstream construction project is identified."
+  }
+]

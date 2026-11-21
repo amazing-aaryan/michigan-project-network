@@ -1,0 +1,65 @@
+[
+  {
+    "id": "2027-north-us23-outer-island",
+    "jobs": [],
+    "url": "https://www.michigan.gov/mdot/news-outreach/pressreleases/2026/07/23/aug-6-meeting-in-alpena-township-to-discuss-us-23-pathway-extension",
+    "page": null,
+    "scope": "MDOT's July 23, 2026 release describes a 0.9-mile US-23 pathway extension from the existing terminus at Island Drive, with an 8-foot asphalt path extending to South Partridge Point Road and Outer Drive; construction anticipated summer 2027. It corroborates the general scheduled scope/timing but prints no JobNet number.",
+    "phase_timing_conflict": null,
+    "reason": "5YTP search did not produce an exact US-23 Outer Drive/Island Drive route-limits row or a native job ID. The release has project geography and timing but no project number; do not substitute a control-section or significant-project number for a JobNet ID."
+  },
+  {
+    "id": "2027-north-us31-mercer-campdaggett",
+    "jobs": [],
+    "url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Programs/Planning/Five-Year-Transportation-Program/2027-2031-5YTP.pdf?hash=F3F7967F4CF3CAC6322C0C7308589453&rev=3352c5c6ce4046f199aa4840fb3213ca",
+    "page": null,
+    "scope": "The November 5 twelve-month report lists US-31 from Mercer Boulevard to Camp Daggett Road for cold milling and overlay; no exact route-limits match was found in the 2027-2031 5YTP text search.",
+    "phase_timing_conflict": null,
+    "reason": "No exact native JobNet match established. Keep the scheduled scope and letting as a dated plan observation with no ID crosswalk."
+  },
+  {
+    "id": "2027-grand-us131-100th",
+    "jobs": ["224553"],
+    "url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Programs/Planning/Five-Year-Transportation-Program/2027-2031-5YTP.pdf?hash=F3F7967F4CF3CAC6322C0C7308589453&rev=3352c5c6ce4046f199aa4840fb3213ca",
+    "page": 47,
+    "scope": "Kent County Job 224553 is US-131 from the Grand Elk Railroad north to 100th Street, reconstruction, 1.728 miles; exact route and limits match the projected letting row.",
+    "phase_timing_conflict": null,
+    "reason": "Exact route, termini, work type, and county align. This is the 5YTP County Job Number field, not a major-project control section."
+  },
+  {
+    "id": "2027-bay-m21-swartz-bridge",
+    "jobs": ["214893"],
+    "url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Programs/Planning/Five-Year-Transportation-Program/2027-2031-5YTP.pdf?hash=F3F7967F4CF3CAC6322C0C7308589453&rev=3352c5c6ce4046f199aa4840fb3213ca",
+    "page": 37,
+    "scope": "Genesee County Job 214893 includes M-21 over Swartz Creek, structure 14826 bridge replacement, and structure 2573 bridge removal.",
+    "phase_timing_conflict": "The 5YTP codes construction in FY2028 and FY2029; the Nov. 5, 2026 draft projected lettings report lists an Aug. 6, 2027 letting. These phases can be sequential (letting before construction), so this is a timing sensitivity to monitor rather than a proven conflict. The projected letting remains a draft.",
+    "reason": "Exact route and structure location match. The source explicitly prints County Job Number 214893; retain construction-year timing separately from letting date."
+  },
+  {
+    "id": "2027-superior-us2-wakefield",
+    "jobs": ["201228"],
+    "url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Programs/Planning/Five-Year-Transportation-Program/2027-2031-5YTP.pdf?hash=F3F7967F4CF3CAC6322C0C7308589453&rev=3352c5c6ce4046f199aa4840fb3213ca",
+    "page": 66,
+    "scope": "Gogebic County Job 201228 is US-2 from Eddy Street to Pierce Street in Wakefield, reconstruction, 1.073 miles; exact route and termini match.",
+    "phase_timing_conflict": null,
+    "reason": "Exact route and limits match. The 5YTP labels the County Job Number and a planned FY2027 construction phase."
+  },
+  {
+    "id": "2027-metro-m153-rouge-bridge",
+    "jobs": ["127665"],
+    "url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Programs/Planning/Five-Year-Transportation-Program/2027-2031-5YTP.pdf?hash=F3F7967F4CF3CAC6322C0C7308589453&rev=3352c5c6ce4046f199aa4840fb3213ca",
+    "page": 50,
+    "scope": "Wayne County Job 127665 contains M-153 east over the Rouge River, deck replacement; exact route, direction, and structure location match.",
+    "phase_timing_conflict": null,
+    "reason": "Exact location/work scope match. The 5YTP County Job Number is 127665; the separate M-153 west bridge row is not included in this crosswalk."
+  },
+  {
+    "id": "2027-superior-us2-escanaba",
+    "jobs": ["219531"],
+    "url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Programs/Planning/Five-Year-Transportation-Program/2027-2031-5YTP.pdf?hash=F3F7967F4CF3CAC6322C0C7308589453&rev=3352c5c6ce4046f199aa4840fb3213ca",
+    "page": 66,
+    "scope": "Delta County Job 219531 is US-2 from 9th Avenue to Danforth Road, reconstruction, 0.925 miles; exact route and termini match the projected Escanaba row.",
+    "phase_timing_conflict": null,
+    "reason": "Exact route and limits match. This is distinct from US-2 from North 30th Street to 9th Avenue (Job 214958), a separate already-programmed adjacent scope."
+  }
+]

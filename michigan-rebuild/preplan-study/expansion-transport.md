@@ -1,0 +1,32 @@
+# Michigan road procurement expansion screen
+
+As of 2026-11-21. This is a purposive source-led screen, not a statewide solicitation census. It contains only additional leads checked for an explicit road dependency signal, the first exact-scope formal plan/action, and the construction advertisement date. No new case met all admission gates. Existing `cohort.json` and `dependency-study/cases.json` cases were not reused.
+
+## Admission rule
+
+Treat a case as a pre-plan positive only when a dated public source documents a concrete upstream project dependency before the first formal action on the same road scope, and a primary public notice establishes the exact construction advertisement date. Related construction is not enough. Do not use bid opening, letting, award, or press release dates as substitutes for advertisement. Keep asset-level chronology distinct from a later phase if a documented scope reset exists.
+
+## Screened cases
+
+| Case | Dependency evidence | Earliest exact-scope formal action | Advertisement date | Decision |
+|---|---|---|---|---|
+| St. Clair, Carney Drive / Magna | May 26, 2021 Whitmer release directly states that Carney Drive connects the site to I-94 and declining condition would affect shipping; city says rebuild/intersections gave Magna confidence to proceed. [Official release](https://www.michigan.gov/whitmer/news/press-releases/2021/05/26/gov-sets-economic-development-grants-supporting-304-new-jobs-in-st--clair-county-44-n-1-2) | Feb. 15, 2021 city resolution formally requests TEDF Category A funding for resurfacing Range Road–Fred Moore Highway. [Resolution](https://cityofstclairmi.gov/wp-content/uploads/2024/10/21-06-TEDF-A-Carney.pdf) | Unknown. ConstructConnect gives a Jan. 23, 2023 bid date, which is not an advertisement date. | Exclude: exact scope funding request preceded the public dependency source. Retain as a strong linkage/chronology control. |
+| Sturgis, Haines Blvd / Peterson Circle / Heartland RV | July 9, 2021 grant summary explicitly ties Peterson Circle to Heartland employee parking access and identifies Haines Blvd as serving commercial traffic for the development. [City packet](https://www.egovlink.com/public_documents300/sturgis/published_documents/City%20Commission/Minutes%20and%20agendas/Commission%20Packets/2021/Commission%20Packet%20-%2009-08-2021.pdf) | The located July 9 summary already combines the named road segments with the development/access rationale; no earlier road-only plan or later dependency-first sequence was established. | Unknown. Secondary listing gives Oct. 24, 2022 bid date only. | Exclude: relation and road scope already appear together in the grant record; no date gate. |
+| MDOT M-30 Tobacco River bridge | Aug. 31, 2022 official release explains temporary crossing and says MDOT would determine a permanent structure after EGLE investigation. [Release](https://www.michigan.gov/whitmer/news/press-releases/2022/08/31/whitmer-secures-millions-for-road-and-bridge-repairs-following-historic-flooding-and-dam-failure) | July 13, 2021 State Administrative Board approved MDOT program manager/design services for a replacement at M-30 over Tobacco River/Wixom Lake, including approach and removal of temporary bridge, JN 211373EPE, 100% state restricted trunkline funds. [Minutes](https://www.michigan.gov/dtmb/-/media/Project/Websites/dtmb/Law-and-Policies/SAB/2021/minutes/20210713-SAB-minutes.pdf). Nov. 17, 2020 minutes separately show temporary bridge construction, JN ER 26031-201232. [Minutes](https://www.michigan.gov/dtmb/-/media/Project/Websites/dtmb/Law-and-Policies/SAB/2020/minutes/20201117-SAB-Minutes.pdf) | **May 26, 2023** on MDOT Notice of Advertisement for construction JN 212508A / Federal Project 23A0611; scheduled letting Aug. 4, 2023. [Original MDOT ad](https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-08-04%2Fads.pdf) | Exclude from clean pre-plan cohort. Earlier formal design approval exists at the same asset/control section. Whether JN 212508A represents the same planned replacement or a new scope after the dam investigation is unresolved; no authoritative crosswalk or formal phase-reset record located. |
+
+### M-30 precise status
+
+The M-30 lead does **not** establish a new pre-plan dependency case. The formal 2021 approval predates the August 2022 signal and already authorizes replacement design, approach work, and removal of the temporary bridge. The 2020 action is explicitly a temporary structure. Later construction is a distinct JobNet (`212508A`, Federal Project `23A0611`) and the original MDOT Notice of Advertisement gives the exact advertised date, May 26, 2023. The bridge was advertised for the August 4, 2023 letting; an MDOT postponement notice subsequently said it would be re-advertised for that letting. The 2021 design contract remained in effect through Nov. 17, 2023, but I found no public crosswalk proving that the later construction used that design unchanged or documenting a formal post-EGLE phase reset.
+
+The 2022 release is a direct explanation of the environmental/engineering condition that controls the permanent crossing decision, but not a separate upstream development that causes an otherwise planned road project. The earlier 2021 design approval also means the public chronology cannot support “dependency before first plan” at the asset level. No MATS project inclusion or FHWA authorization date for 23A0611 was verified. Its federal project number and emergency-relief control section do not by themselves establish when federal funding was authorized.
+
+## Modeling disposition
+
+`eligible_new_cases` is zero. The heldout GNN was not run because no new case passed both chronology and exact-advertisement gates. Neither excluded case was added as a positive or assigned to heldout data; no graph labels or train/test membership changed. This preserves the same existing heldout evaluation and avoids counting a known pre-plan failure as a new positive.
+
+## Limits and follow-up
+
+- No comprehensive MDOT or local-agency advertisement census was performed.
+- Carney and Sturgis primary ad dates remain unverified; their secondary bid dates are not substitutes.
+- For M-30, a primary crosswalk from JN 211373EPE to JN 212508A, any formal scope-reset record after EGLE's investigation, and FHWA authorization timing for 23A0611 remain unverified.
+- Public source pages and PDFs were reviewed live; original bytes and retrieval hashes were not archived in this task.

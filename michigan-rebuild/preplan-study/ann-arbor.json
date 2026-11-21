@@ -1,0 +1,43 @@
+[
+  {
+    "id": "ann-arbor-sartorius-research-park-drive",
+    "scope": "Road resurfacing activities in support of Sartorius BioAnalytical Instruments' planned Center of Excellence facility in Ann Arbor; early news does not yet give limits or a detailed design. Later city documents identify the Research Park Drive Resurfacing Project, including work beyond the grant-eligible section.",
+    "jobs": [
+      "RFP 23-10",
+      "City project 2022-035",
+      "CIP TR-SC-22-35",
+      "MDOT TEDF Category A application 1408",
+      "Research Park Drive Resurfacing Project"
+    ],
+    "signal": {
+      "day": "2021-09-28",
+      "url": "https://annarborusa.org/news/sartorius-bioanalytical-instruments-to-construct-a-center-of-excellence-facility-in-ann-arbor/",
+      "quote": "To support the project, the city of Ann Arbor plans to submit an application to the Michigan Department of Transportation for Transportation Economic Development Fund support for road resurfacing activities."
+    },
+    "plan": {
+      "day": "2021-12-07",
+      "url": "https://a2gov.legistar.com/LegislationDetail.aspx?G=505481FE-B2ED-4B34-9A92-FDB26536D1E1&GUID=D9EC38D0-9CAC-4D8F-B8E8-A5554F29A571&ID=5345350&Options=&Search=",
+      "quote": "Fiscal Year 2023-2028 Capital Improvements Plan (CIP) ... Upon adoption by the City Planning Commission, the Capital Improvements Plan (CIP) becomes a supporting document for the City's master plan.",
+      "prior_checks": [
+        {
+          "day": "2021-01-05",
+          "url": "https://a2gov.legistar.com/LegislationDetail.aspx?GUID=69FED11C-C5C7-45C9-96AD-276AD829EB2C&ID=4740024&Options=&Search=",
+          "result": "FY 2022-2027 CIP hearing record predates the signal. Its indexed record has no Research Park Drive or Sartorius match. The attached hearing document was not retrievable through the current Legistar link, so this is a bounded search check, not proof that all text in every earlier version was absent."
+        },
+        {
+          "day": "2021-12-07",
+          "url": "https://www.a2gov.org/media/o4vouf2j/budget-book-for-web-fy23.pdf",
+          "result": "The FY 2023-2028 CIP later confirms project TR-SC-22-35, Research Park Drive Resurfacing. This budget book is a May 16, 2022 adopted budget and confirms the project identity, while the City Planning Commission record dates the plan adoption to Dec. 7, 2021."
+        }
+      ]
+    },
+    "edge": {
+      "day": "2021-09-28",
+      "url": "https://annarborusa.org/news/sartorius-bioanalytical-instruments-to-construct-a-center-of-excellence-facility-in-ann-arbor/",
+      "quote": "To support the project, the city of Ann Arbor plans to submit an application to the Michigan Department of Transportation for Transportation Economic Development Fund support for road resurfacing activities.",
+      "upstream": "Sartorius BioAnalytical Instruments Center of Excellence facility at 3874 Research Park Drive",
+      "relation": 0
+    },
+    "outcome": null
+  }
+]

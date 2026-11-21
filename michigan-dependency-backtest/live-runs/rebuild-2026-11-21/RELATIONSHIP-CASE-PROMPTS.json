@@ -1,0 +1,83 @@
+[
+  {
+    "id": "elbel-to-housing",
+    "document": "elbel-plan",
+    "pair": [
+      "elbel",
+      "wolverine"
+    ],
+    "page": 1
+  },
+  {
+    "id": "ruthven-to-fleming",
+    "document": "fleming-approval",
+    "pair": [
+      "P00012150",
+      "P00019104"
+    ],
+    "page": 1
+  },
+  {
+    "id": "relief-sewer-for-housing",
+    "document": "trunkline-agreement",
+    "pair": [
+      "sewer-part-a",
+      "housing-complex"
+    ],
+    "page": null
+  },
+  {
+    "id": "south-main-coordination",
+    "document": "south-main-contract",
+    "pair": [
+      "353-s-main",
+      "rfp-22-82"
+    ],
+    "page": null
+  },
+  {
+    "id": "cav-learning-goal",
+    "document": "i94-cav",
+    "pair": [
+      "mdot-cav-corridor",
+      "mdot-cav-pilot"
+    ],
+    "page": null
+  },
+  {
+    "id": "part-b-general-capacity",
+    "document": "trunkline-agreement",
+    "pair": [
+      "housing-complex",
+      "sewer-part-b"
+    ],
+    "page": null
+  },
+  {
+    "id": "one-sewer-project-two-parts",
+    "document": "trunkline-agreement",
+    "pair": [
+      "sewer-part-a",
+      "sewer-part-b"
+    ],
+    "page": null
+  },
+  {
+    "id": "shared-i94",
+    "document": "semcog-may",
+    "pair": [
+      "mdot-208609",
+      "mdot-127665"
+    ],
+    "page": 8
+  },
+  {
+    "id": "easements-within-nixon",
+    "document": "nixon-easements",
+    "pair": [
+      "nixon",
+      "nixon"
+    ],
+    "page": null
+  }
+]

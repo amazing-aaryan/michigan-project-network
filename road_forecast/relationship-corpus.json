@@ -1,0 +1,220 @@
+{
+  "documents": [
+    {
+      "id": "elbel-plan",
+      "publisher": "U-M Regents",
+      "date": "2022-12-08",
+      "format": "pdf",
+      "url": "https://regents.umich.edu/files/meetings/12-22/2022-12-IX-21.pdf"
+    },
+    {
+      "id": "elbel-approval",
+      "publisher": "U-M Regents",
+      "date": "2023-02-16",
+      "format": "pdf",
+      "url": "https://regents.umich.edu/files/meetings/02-23/2023-02-IX-4.pdf"
+    },
+    {
+      "id": "fleming-approval",
+      "publisher": "U-M Regents",
+      "date": "2022-02-17",
+      "format": "pdf",
+      "url": "https://regents.umich.edu/files/meetings/02-22/2022-02-IX-12.pdf"
+    },
+    {
+      "id": "fleming-completion",
+      "publisher": "U-M Regents",
+      "date": "2023-02-16",
+      "format": "pdf",
+      "url": "https://regents.umich.edu/files/meetings/02-23/2023-02-II-2.pdf",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "id": "ruthven-plan",
+      "publisher": "U-M Regents",
+      "date": null,
+      "format": "pdf",
+      "url": "https://regents.umich.edu/files/meetings/02-17/2017-02-I-1.pdf",
+      "pages": [
+        21,
+        22
+      ]
+    },
+    {
+      "id": "trunkline-agreement",
+      "publisher": "City of Ann Arbor",
+      "date": "2025-10-06",
+      "format": "html",
+      "url": "https://a2gov.legistar.com/LegislationDetail.aspx?FullText=1&GUID=34500B3D-5406-4416-B02E-6E1A1CF8865E&ID=7681551&Options=&Search="
+    },
+    {
+      "id": "south-main-contract",
+      "publisher": "City of Ann Arbor",
+      "date": "2023-01-23",
+      "format": "html",
+      "url": "https://a2gov.legistar.com/LegislationDetail.aspx?FullText=1&GUID=3A2290D9-E472-45AE-BFE4-1F8AE6A4985C&ID=5990322"
+    },
+    {
+      "id": "nixon-easements",
+      "publisher": "City of Ann Arbor",
+      "date": null,
+      "format": "html",
+      "url": "https://a2gov.legistar.com/LegislationDetail.aspx?FullText=1&GUID=EF2B81FA-1D9D-4019-824B-3AB17912B3F9&ID=6633762&Options=&Search="
+    },
+    {
+      "id": "i94-cav",
+      "publisher": "MDOT",
+      "date": null,
+      "format": "html",
+      "url": "https://www.michigan.gov/mdot/about/faqs/road-projects/i-94-connected-and-automated-vehicle-pilot"
+    },
+    {
+      "id": "semcog-may",
+      "publisher": "SEMCOG",
+      "date": "2024-05-03",
+      "format": "pdf",
+      "url": "https://www.semcog.org/wp-content/uploads/2025/08/2326TIPAmendment24-2_FilesCombined.pdf",
+      "pages": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "wats-report",
+      "publisher": "WATS",
+      "date": "2022-09-22",
+      "format": "pdf",
+      "url": "https://www.miwats.org/s/WATS-Standard-TIP-2020-2023.pdf",
+      "pages": [
+        1,
+        2
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "elbel",
+      "title": "New Michigan Marching Band Practice Field",
+      "buyer": "University of Michigan",
+      "aliases": [
+        "Marching Band practice field",
+        "new practice field for the Michigan Marching Band",
+        "original Elbel Field was moved"
+      ]
+    },
+    {
+      "id": "wolverine",
+      "title": "Wolverine Village",
+      "buyer": "University of Michigan",
+      "aliases": [
+        "New Central Campus Residential Development",
+        "2,300-bed undergraduate student residence and dining facility",
+        "Wolverine Village"
+      ]
+    },
+    {
+      "id": "P00012150",
+      "title": "Ruthven Building Renovation",
+      "buyer": "University of Michigan",
+      "aliases": [
+        "Alexander G. Ruthven Building",
+        "Alexander G. Ruthven Museums Building",
+        "Ruthven Building"
+      ]
+    },
+    {
+      "id": "P00019104",
+      "title": "Fleming Administration Building Demolition",
+      "buyer": "University of Michigan",
+      "aliases": [
+        "Fleming Administration Building",
+        "Fleming Building"
+      ]
+    },
+    {
+      "id": "sewer-part-a",
+      "title": "High-Level Trunkline Sewer Capacity Improvements, Part A",
+      "buyer": "City of Ann Arbor",
+      "aliases": [
+        "High-Level Trunkline Sewer Capacity Improvements Project",
+        "sanitary relief sewer"
+      ]
+    },
+    {
+      "id": "sewer-part-b",
+      "title": "High-Level Trunkline Sewer Capacity Improvements, Part B",
+      "buyer": "City of Ann Arbor",
+      "aliases": [
+        "Part B involves the lining and rehabilitation"
+      ]
+    },
+    {
+      "id": "housing-complex",
+      "title": "Central Campus Student Housing Complex (both phases)",
+      "buyer": "University of Michigan",
+      "aliases": [
+        "Student Housing Complex"
+      ]
+    },
+    {
+      "id": "rfp-22-82",
+      "title": "South Main Street Water Main Replacement and Resurfacing",
+      "buyer": "City of Ann Arbor",
+      "aliases": [
+        "South Main Street Water Main Replacement and Resurfacing Project",
+        "RFP 22-82"
+      ]
+    },
+    {
+      "id": "353-s-main",
+      "title": "353 South Main Street Project",
+      "buyer": "Ann Arbor Housing Commission",
+      "aliases": [
+        "353 South Main Street Project"
+      ]
+    },
+    {
+      "id": "nixon",
+      "title": "Nixon Corridor Improvement Project",
+      "buyer": "City of Ann Arbor",
+      "aliases": [
+        "Nixon Corridor Improvement Project"
+      ]
+    },
+    {
+      "id": "mdot-cav-pilot",
+      "title": "I-94 Connected and Automated Vehicle Pilot",
+      "buyer": "MDOT",
+      "aliases": [
+        "I-94 Connected and Automated Vehicle Pilot",
+        "the pilot"
+      ]
+    },
+    {
+      "id": "mdot-cav-corridor",
+      "title": "Proposed I-94 CAV corridor",
+      "buyer": "MDOT",
+      "aliases": [
+        "I-94 CAV corridor"
+      ]
+    },
+    {
+      "id": "mdot-208609",
+      "title": "I-94 Wayne Road to Middlebelt Road",
+      "buyer": "MDOT",
+      "aliases": [
+        "208609"
+      ]
+    },
+    {
+      "id": "mdot-127665",
+      "title": "I-94 bridge over the Rouge River",
+      "buyer": "MDOT",
+      "aliases": [
+        "127665"
+      ]
+    }
+  ]
+}

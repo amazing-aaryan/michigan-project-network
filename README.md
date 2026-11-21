@@ -6,13 +6,13 @@ Road projects appear in public plans long before contractors see a bid notice. T
 
 ## Try it
 
-Open [michigan-dependency-backtest/network/index.html](michigan-dependency-backtest/network/index.html) from a local clone, or serve it with Node.js 24. The viewer needs no API key or database. Original plan links require an internet connection.
+Start the Node.js 24 preview from a local clone.
 
 ```sh
 npm --prefix michigan-dependency-backtest/network start
 ```
 
-Open [http://127.0.0.1:4174](http://127.0.0.1:4174) and pick **Open I-94 example**. Job 208609 shows a right-of-way phase, a later construction listing, and a planned construction cost of $170.2 million. Follow the I-94 node to another job that references the route. A shared route shows where to look for supporting evidence. Compare the dates on linked phase nodes to see how the job was programmed. [Plan record, PDF page 8](https://www.semcog.org/wp-content/uploads/2025/08/2326TIPAmendment24-2_FilesCombined.pdf#page=8)
+Open [the reviewed graph](http://127.0.0.1:4174/) and select an arrow to see the exact passage. The [historical I-94 example](http://127.0.0.1:4174/history/?year=2025&node=job%3A208609) shows same-job phases and shared routes. The [graph and forecast check](docs/graph-and-live-forecast-check.md) documents the browser tests, lead-time findings and live source status.
 
 ## Current forecasts
 
@@ -29,7 +29,7 @@ Open the [forecast preview](https://michigan-project-network-production.up.railw
 | Capital plan and same-job phases | 13 |
 | Capital plan and prior checked bid on the same route in the same county | 12 |
 
-The same-job phase rule moved the I-94 example from rank 6 to 1 in 2025. At the preset annual review limits, it produced zero additional bids and zero additional calendar lead. The cross-project rule lost one checked bid. The 116 job-year rows come from selected SEMCOG and WATS records. Unresolved outcomes stay unknown, and checked bids and planned phase costs represent different amounts.
+The same-job phase rule moved the I-94 example from rank 6 to 1 in 2025. At the preset annual review limits, it produced zero additional bids and zero additional calendar lead. The shared-route rule lost one checked bid. The 116 job-year rows come from selected SEMCOG and WATS records. The replay evaluates extracted plan fields, recorded phases, and route matches. The reviewed graph uses the separate [document evidence pilot](docs/relationship-evidence-pilot.md). Unresolved outcomes stay unknown, and checked bids and planned phase costs represent different amounts. See the [text-first plan](plans/text-first-michigan-project-network.md).
 
 ## Check the work
 

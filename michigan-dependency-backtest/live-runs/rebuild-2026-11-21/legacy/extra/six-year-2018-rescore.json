@@ -1,0 +1,107 @@
+{
+  "basis": "independent 2018 rescore from frozen SIX-YEAR-LOCK section + retained MDOT archive via road.evaluate/queue_stats",
+  "outcome_sources_parsed": {
+    "ads": 32,
+    "resultac": 30
+  },
+  "candidates": 16,
+  "slots": 4,
+  "known_ads": 5,
+  "unresolved": 7,
+  "archived_compare": {
+    "plan": {
+      "queue_equal": true,
+      "hit_details_equal": true
+    },
+    "own_phase": {
+      "queue_equal": true,
+      "hit_details_equal": true
+    },
+    "route_local": {
+      "queue_equal": true,
+      "hit_details_equal": true
+    },
+    "phase_and_route": {
+      "queue_equal": true,
+      "hit_details_equal": true
+    }
+  },
+  "arms": {
+    "plan": {
+      "queue": [
+        "113387",
+        "117335",
+        "117992",
+        "118558"
+      ],
+      "hits": {
+        "41051-113387": {
+          "advertised": "2018-01-29",
+          "lead": 29,
+          "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-03-02/ads.pdf",
+          "page": 19,
+          "basis": "notice_header"
+        }
+      },
+      "known_ads_in_queue": 2,
+      "median_printed_lead": null
+    },
+    "own_phase": {
+      "queue": [
+        "113387",
+        "117335",
+        "117992",
+        "118558"
+      ],
+      "hits": {
+        "41051-113387": {
+          "advertised": "2018-01-29",
+          "lead": 29,
+          "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-03-02/ads.pdf",
+          "page": 19,
+          "basis": "notice_header"
+        }
+      },
+      "known_ads_in_queue": 2,
+      "median_printed_lead": null
+    },
+    "route_local": {
+      "queue": [
+        "113387",
+        "117335",
+        "117992",
+        "129949"
+      ],
+      "hits": {
+        "41051-113387": {
+          "advertised": "2018-01-29",
+          "lead": 29,
+          "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-03-02/ads.pdf",
+          "page": 19,
+          "basis": "notice_header"
+        }
+      },
+      "known_ads_in_queue": 3,
+      "median_printed_lead": null
+    },
+    "phase_and_route": {
+      "queue": [
+        "113387",
+        "117335",
+        "117992",
+        "129949"
+      ],
+      "hits": {
+        "41051-113387": {
+          "advertised": "2018-01-29",
+          "lead": 29,
+          "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-03-02/ads.pdf",
+          "page": 19,
+          "basis": "notice_header"
+        }
+      },
+      "known_ads_in_queue": 3,
+      "median_printed_lead": null
+    }
+  }
+}

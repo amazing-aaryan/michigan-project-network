@@ -1,0 +1,65 @@
+[
+  {
+    "case": "elbel-to-housing",
+    "expected": "supported",
+    "actual": "supported",
+    "exact_direction_and_type_or_correct_abstention": true,
+    "quote_in_retained_text": true
+  },
+  {
+    "case": "ruthven-to-fleming",
+    "expected": "supported",
+    "actual": "supported",
+    "exact_direction_and_type_or_correct_abstention": true,
+    "quote_in_retained_text": true
+  },
+  {
+    "case": "relief-sewer-for-housing",
+    "expected": "supported",
+    "actual": "supported",
+    "exact_direction_and_type_or_correct_abstention": true,
+    "quote_in_retained_text": true
+  },
+  {
+    "case": "south-main-coordination",
+    "expected": "abstain",
+    "actual": "abstain",
+    "exact_direction_and_type_or_correct_abstention": true,
+    "quote_in_retained_text": null
+  },
+  {
+    "case": "cav-learning-goal",
+    "expected": "abstain",
+    "actual": "abstain",
+    "exact_direction_and_type_or_correct_abstention": true,
+    "quote_in_retained_text": null
+  },
+  {
+    "case": "part-b-general-capacity",
+    "expected": "abstain",
+    "actual": "abstain",
+    "exact_direction_and_type_or_correct_abstention": true,
+    "quote_in_retained_text": null
+  },
+  {
+    "case": "one-sewer-project-two-parts",
+    "expected": "abstain",
+    "actual": "abstain",
+    "exact_direction_and_type_or_correct_abstention": true,
+    "quote_in_retained_text": null
+  },
+  {
+    "case": "shared-i94",
+    "expected": "abstain",
+    "actual": "abstain",
+    "exact_direction_and_type_or_correct_abstention": true,
+    "quote_in_retained_text": null
+  },
+  {
+    "case": "easements-within-nixon",
+    "expected": "abstain",
+    "actual": "abstain",
+    "exact_direction_and_type_or_correct_abstention": true,
+    "quote_in_retained_text": null
+  }
+]

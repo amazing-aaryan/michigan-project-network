@@ -1,0 +1,51 @@
+[
+  {
+    "id": "oakland-12-mile-beck-dixon",
+    "scope": "12 Mile Road from Beck Road to Dixon Road, Novi/Wixom; 2022 right-of-way phase, later widening",
+    "jobs": ["211347", "50631"],
+    "signal": {
+      "day": "2020-09-14",
+      "url": "https://www.rcocweb.org/DocumentCenter/View/8495/FAC-Meeting-Minutes-9-14-2020",
+      "quote": "RCOC: 12 Mile Road from Beck Road to Dixon Road. Request to add new right-of-way project in 2022. Motion ... to add 12 Mile Road ROW phase to 2022. Motion Carried.",
+      "page": 12
+    },
+    "plan": {
+      "day": "2021-09-23",
+      "url": "https://www.rcocweb.org/Archive/ViewFile/Item/107",
+      "quote": "12 Mile | Beck to Dixon | Novi | ROW | 2,400,000 [federal/state], 300,000 local, 300,000 RCOC; total 3,000,000. Board adopted 2021/22 budget September 23, 2021.",
+      "prior_checks": [
+        {
+          "day": "2020-09-24",
+          "url": "https://rcocweb.org/DocumentCenter/View/8163/2020-21-Budget---As-Adopted",
+          "result": "Reviewed the archived FY2020/21 adopted RCOC budget/Road Improvement Program project schedules. No exact 12 Mile Road, Beck-to-Dixon, or JobNet 211347/Project 50631 match found. Earlier version did contain other named safety-widening projects; searched coverage is this edition's project tables, not all RCOC records."
+        }
+      ]
+    },
+    "edge": null,
+    "outcome": null
+  },
+  {
+    "id": "wayne-redford-truck-stop-ev-hub",
+    "scope": "Truck Stop of the Future Initiative EV charging hub, northeast quadrant of US-24/I-96, Redford Township, Wayne County",
+    "jobs": ["220157"],
+    "signal": {
+      "day": "2023-06-28",
+      "url": "https://www.transportation.gov/sites/dot.gov/files/2023-06/RAISE%202023%20Fact%20Sheets_0.pdf",
+      "quote": "TRUCK STOP OF THE FUTURE INITIATIVE ... WAYNE COUNTY, MI ... RAISE GRANT FUNDING: $8,500,000. Project Description: The project will construct electric vehicle charging infrastructure in Redford, Michigan for vehicle classes 1 to 8."
+    },
+    "plan": {
+      "day": "2025-02-28",
+      "url": "https://www.semcog.org/wp-content/uploads/2025/08/Amendment25-1Combined.pdf",
+      "quote": "Job# 220157; Wayne; MDOT; US-24 N; NE Quadrant of US-24/I-96, Redford Twp; Mobility Hub: Truck Stop of the Future - EV Charging; phases added for FY2025 construction and preliminary engineering.",
+      "prior_checks": [
+        {
+          "day": "2024-12-06",
+          "url": "https://www.semcog.org/wp-content/uploads/2025/08/Amendment24-5PACKAGE.pdf",
+          "result": "Searched the prior FY2023-2026 full TIP amendment 24-5 package, including its complete amendment change table (27 revised phases); neither JobNet 220157 nor Truck Stop of the Future appears. This establishes no match in that amendment's covered phase changes, not absence from every earlier base TIP list or administrative modification."
+        }
+      ]
+    },
+    "edge": null,
+    "outcome": null
+  }
+]

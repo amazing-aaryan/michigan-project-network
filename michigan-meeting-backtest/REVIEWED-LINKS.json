@@ -1,0 +1,603 @@
+[
+  {
+    "project": "cip:TR-OT-16-01",
+    "names": [
+      "Seventh Street Transportation (Miller to Stadium)"
+    ],
+    "ad": "81000-200513",
+    "ad_day": null,
+    "ad_scope": "2.71 mi of hot mix asphalt cold milling and resurfacing, concrete curb, gutter and sidewalk, drainage and pavement markings for bike lanes and high visibility crosswalks on Seventh Street from West Stadium Boulevard to Miller Avenue in the city of Ann Arbor, Washtenaw County. This is a Local Agency Project.",
+    "ad_page": 10,
+    "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-06-01/ads.pdf",
+    "similarity": 4.05,
+    "first_candidate": "2016-07-31",
+    "source": {
+      "id": "cip:TR-OT-16-01",
+      "date": "2015-07-01",
+      "names": [
+        "Seventh Street Transportation (Miller to Stadium)"
+      ],
+      "phase": "CON",
+      "fiscal_amounts": {
+        "2016": 0.0,
+        "2017": 0.0,
+        "2018": 200000.0,
+        "2019": 0.0,
+        "2020": 0.0,
+        "2021": 0.0
+      },
+      "status": "programmed",
+      "url": "https://a2gov.legistar1.com/a2gov/attachments/947ea52f-6f2e-4fb0-9eb0-40ee0616678b.pdf",
+      "page": 11,
+      "sha256": "2c813560b0a6e49025b111ee46f2d8bda9287acd9c5685b91ccbb5bd6d15bb31"
+    },
+    "basis": "Same Seventh Street and Miller/Stadium limits. Advertisement day unavailable.",
+    "corroboration_url": null
+  },
+  {
+    "project": "cip:TR-SC-14-09",
+    "names": [
+      "Scio Church (Main to Seventh) Road Improvements"
+    ],
+    "ad": "81000-201735",
+    "ad_day": null,
+    "ad_scope": "0.60 mi of hot mix asphalt replacement, concrete curb and gutter, storm sewer, signs and pavement markings on Scio Church Road from South Seventh Street to South Main Street in the city of Ann Arbor, Washtenaw County. This is a Local Agency Project.",
+    "ad_page": 89,
+    "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-06-01/ads.pdf",
+    "similarity": 4.55,
+    "first_candidate": "2016-07-31",
+    "source": {
+      "id": "cip:TR-SC-14-09",
+      "date": "2015-07-01",
+      "names": [
+        "Scio Church (Main to Seventh) Road Improvements"
+      ],
+      "phase": "CON",
+      "fiscal_amounts": {
+        "2016": 0.0,
+        "2017": 0.0,
+        "2018": 2000000.0,
+        "2019": 0.0,
+        "2020": 0.0,
+        "2021": 0.0
+      },
+      "status": "programmed",
+      "url": "https://a2gov.legistar1.com/a2gov/attachments/947ea52f-6f2e-4fb0-9eb0-40ee0616678b.pdf",
+      "page": 13,
+      "sha256": "2c813560b0a6e49025b111ee46f2d8bda9287acd9c5685b91ccbb5bd6d15bb31"
+    },
+    "basis": "Same Scio Church scope between Main and Seventh. Advertisement day unavailable.",
+    "corroboration_url": null
+  },
+  {
+    "project": "notes:297aef4094288f80",
+    "names": [
+      "Proposed Scio Church Road Sidewalk and Curb and Gutter Special Assessment Project"
+    ],
+    "ad": "81000-201735",
+    "ad_day": null,
+    "ad_scope": "0.60 mi of hot mix asphalt replacement, concrete curb and gutter, storm sewer, signs and pavement markings on Scio Church Road from South Seventh Street to South Main Street in the city of Ann Arbor, Washtenaw County. This is a Local Agency Project.",
+    "ad_page": 89,
+    "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2018-06-01/ads.pdf",
+    "similarity": 3.2,
+    "first_candidate": "2017-11-30",
+    "source": {
+      "date": "2017-11-22",
+      "page": 7,
+      "quote": "Resolution No. 1 - Prepare Plans and Specifications for Proposed Scio Church Road Sidewalk and Curb and Gutter Special Assessment Project",
+      "url": "https://a2gov.legistar.com/View.ashx?M=M&ID=520818&GUID=B35F00D4-26A0-40E7-9C88-7321365E45B9&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+      "sha256": "d5daa5f8b1fff1b47eb4960dc323a8ef642351db1ab77165514fb06dbaf77edb"
+    },
+    "basis": "2019 follow-up resolution identifies the November 2017 action and Main-to-Seventh limits. Advertisement day unavailable.",
+    "corroboration_url": "https://a2gov.legistar.com/LegislationDetail.aspx?GUID=D4AAFC19-305D-4AD5-A00B-18B4514997AF&ID=3844749"
+  },
+  {
+    "project": "notes:1f6e14c126816017",
+    "names": [
+      "Proposed Fuller Court and Nixon/Traver Sidewalk Gap Project - Special Assessment , and Appropriate $130,000.00 from the General Fund Balance"
+    ],
+    "ad": "81000-203579",
+    "ad_day": "2020-08-07",
+    "ad_scope": "0.16 mi of construction of concrete sidewalk and ramps on Fuller Court at Fuller Road in the city of Ann Arbor, Washtenaw County. This is a Local Agency project.",
+    "ad_page": 32,
+    "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-09-04/ads.pdf",
+    "similarity": 4.2,
+    "first_candidate": "2019-10-31",
+    "source": {
+      "date": "2019-10-25",
+      "page": 9,
+      "quote": "Resolution No. 1 - Prepare Plans and Specifications for the Proposed Fuller Court and Nixon/Traver Sidewalk Gap Project - Special Assessment (Districts #57 & 56), and Appropriate $130,000.00 from the General Fund Balance for the Design of the Project (8 Votes Required)",
+      "url": "https://a2gov.legistar1.com/a2gov/meetings/2019/10/9401_M_City_Council_19-10-07_Meeting_Minutes.pdf",
+      "sha256": "16e677ccebb54b91c409943272cab3350ee1314fbe2d9de77779f2d144e8017a"
+    },
+    "basis": "The quoted assessment includes the named Fuller Court sidewalk gap. Match the Fuller component only.",
+    "corroboration_url": null
+  },
+  {
+    "project": "notes:8090a66f741076fe",
+    "names": [
+      "Resolution No. 2 - Proposed Fuller Court and Nixon/Traver Sidewalk Gap Project - Special Assessment Districts #57 & 56"
+    ],
+    "ad": "81000-203579",
+    "ad_day": "2020-08-07",
+    "ad_scope": "0.16 mi of construction of concrete sidewalk and ramps on Fuller Court at Fuller Road in the city of Ann Arbor, Washtenaw County. This is a Local Agency project.",
+    "ad_page": 32,
+    "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-09-04/ads.pdf",
+    "similarity": 4.2,
+    "first_candidate": "2020-05-31",
+    "source": {
+      "date": "2020-05-06",
+      "page": 9,
+      "quote": "Resolution No. 2 - Proposed Fuller Court and Nixon/Traver Sidewalk Gap Project - Special Assessment Districts #57 & 56",
+      "url": "https://a2gov.legistar1.com/a2gov/meetings/2020/3/10266_M_City_Council_20-03-16_Meeting_Minutes.pdf",
+      "sha256": "0508539fe6a32716078ea70812a326731b95fab857e949c11ef96e844cfde50a"
+    },
+    "basis": "The assessment includes the named Fuller Court sidewalk gap. Match the Fuller component only.",
+    "corroboration_url": null
+  },
+  {
+    "project": "notes:fe577bd8c41921e2",
+    "names": [
+      "Fuller Court Sidewalk Gap Project"
+    ],
+    "ad": "81000-203579",
+    "ad_day": "2020-08-07",
+    "ad_scope": "0.16 mi of construction of concrete sidewalk and ramps on Fuller Court at Fuller Road in the city of Ann Arbor, Washtenaw County. This is a Local Agency project.",
+    "ad_page": 32,
+    "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2020-09-04/ads.pdf",
+    "similarity": 4.2,
+    "first_candidate": "2020-10-31",
+    "source": {
+      "date": "2020-10-12",
+      "page": 8,
+      "quote": "Resolution to Approve a Contract with the Michigan Department of Transportation for the Fuller Court Sidewalk Gap Project ($147,019.00)",
+      "url": "https://a2gov.legistar1.com/a2gov/meetings/2020/9/10278_M_City_Council_20-09-21_Meeting_Minutes.pdf",
+      "sha256": "922efd212dd396b279a664dae04281accc3f7594dfb40130ab49baef596cfc5c"
+    },
+    "basis": "Same Fuller Court sidewalk gap. Publication followed the notice.",
+    "corroboration_url": null
+  },
+  {
+    "project": "notes:22642364f0252ffd",
+    "names": [
+      "Scio Church Road Resurfacing Project, S. Maple Road to S. Seventh Street"
+    ],
+    "ad": "81000-205591",
+    "ad_day": "2022-12-16",
+    "ad_scope": "0.85 mi of hot mix asphalt resurfacing, fill concrete sidewalk gaps on north side, enhance pedestrian crossings and pavement markings on Scio Church Road from Seventh Street to Maple Road in the city of Ann Arbor, Washtenaw County. This is a Local Agency project.",
+    "ad_page": 43,
+    "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-01-06/ads.pdf",
+    "similarity": 8.55,
+    "first_candidate": "2022-09-30",
+    "source": {
+      "date": "2022-09-08",
+      "page": 6,
+      "quote": "Resolution to Approve a Construction Contract with the Michigan Department of Transportation for the Scio Church Road Resurfacing Project, S. Maple Road to S. Seventh Street ($2,045,700.00) and to Appropriate $115,000.00 from the Water Supply Fund; $240,000.00 from the Stormwater Fund; $50,000.00 from the Sidewalk Construction Millage Fund; and $45,000.00 in Contributions (8 Votes Required)",
+      "url": "https://a2gov.legistar.com/View.ashx?M=M&ID=914278&GUID=3FEB680C-08E8-4E76-A1F6-5F13A3828049&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+      "sha256": "46065febaf3c37ff1239d728708c18993e34d7085842ed695701bb74de597545"
+    },
+    "basis": "Same resurfacing scope and exact Maple-to-Seventh limits.",
+    "corroboration_url": null
+  },
+  {
+    "project": "cip:TR-SC-18-06",
+    "names": [
+      "Scio Church (Maple to 7th) Road Resurfacing"
+    ],
+    "ad": "81000-205591",
+    "ad_day": "2022-12-16",
+    "ad_scope": "0.85 mi of hot mix asphalt resurfacing, fill concrete sidewalk gaps on north side, enhance pedestrian crossings and pavement markings on Scio Church Road from Seventh Street to Maple Road in the city of Ann Arbor, Washtenaw County. This is a Local Agency project.",
+    "ad_page": 43,
+    "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-01-06/ads.pdf",
+    "similarity": 4.55,
+    "first_candidate": "2019-07-31",
+    "source": {
+      "id": "cip:TR-SC-18-06",
+      "date": "2017-09-01",
+      "names": [
+        "Scio Church (Maple to 7th) Road Resurfacing"
+      ],
+      "phase": "CON",
+      "fiscal_amounts": {
+        "2018": 0.0,
+        "2019": 0.0,
+        "2020": 0.0,
+        "2021": 1870000.0,
+        "2022": 0.0,
+        "2023": 0.0
+      },
+      "status": "programmed",
+      "url": "https://a2gov.legistar1.com/a2gov/attachments/6bcc5a9c-494a-4ee2-bf66-0a3f8acb20f9.pdf",
+      "page": 15,
+      "sha256": "8a1afa82328594aa315cf7aa6f19620490035902ac7f3b5a068333cccadd471d"
+    },
+    "basis": "Same resurfacing scope and exact Maple-to-Seventh limits.",
+    "corroboration_url": null
+  },
+  {
+    "project": "cip:TR-AT-18-12",
+    "names": [
+      "Newport (Sunset to Downup Circle) Sidewalks"
+    ],
+    "ad": "81000-205612",
+    "ad_day": "2022-05-06",
+    "ad_scope": "0.18 mi of concrete curb, gutter, sidewalk and pedestrian crosswalks on Newport Road, from Sunset Road to Downup Circle in the city of Ann Arbor, Washtenaw County. This is a Local Agency project.",
+    "ad_page": 38,
+    "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-06-03/ads.pdf",
+    "similarity": 2.9,
+    "first_candidate": "2022-07-31",
+    "source": {
+      "id": "cip:TR-AT-18-12",
+      "date": "2020-11-01",
+      "names": [
+        "Newport (Sunset to Downup Circle) Sidewalks"
+      ],
+      "phase": "CON",
+      "fiscal_amounts": {
+        "2021": 0.0,
+        "2022": 0.0,
+        "2023": 0.0,
+        "2024": 428000.0,
+        "2025": 0.0,
+        "2026": 0.0
+      },
+      "status": "programmed",
+      "url": "https://a2gov.legistar1.com/a2gov/attachments/b030ae5e-8fe2-435f-a098-d32e4fc2211e.pdf",
+      "page": 15,
+      "sha256": "139f6bd457ff8222fdbfe32942fefb3f1e523ca00d26e397d85246f7a497395d"
+    },
+    "basis": "Same Newport sidewalk and exact Sunset-to-Downup limits.",
+    "corroboration_url": null
+  },
+  {
+    "project": "cip:TR-SC-18-08",
+    "names": [
+      "State St (S University to Packard) Resurfacing"
+    ],
+    "ad": "81000-210417",
+    "ad_day": "2023-04-07",
+    "ad_scope": "1.67 mi of hot mix asphalt resurfacing, sidewalk ramp upgrades, add bike lanes, water main, crosswalk markings, in-street pedestrian signing, lighting, signing and pavement markings on South State Street from South University to Granger Road, Hill Street from Fifth Avenue to Forest Avenue and South Fifth Avenue to Washtenaw Avenue in the city of Ann Arbor, Washtenaw County. This is a Local Agency project.",
+    "ad_page": 29,
+    "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/ads.pdf",
+    "similarity": 3.867,
+    "first_candidate": "2020-07-31",
+    "source": {
+      "id": "cip:TR-SC-18-08",
+      "date": "2017-09-01",
+      "names": [
+        "State St (S University to Packard) Resurfacing"
+      ],
+      "phase": "CON",
+      "fiscal_amounts": {
+        "2018": 0.0,
+        "2019": 0.0,
+        "2020": 0.0,
+        "2021": 0.0,
+        "2022": 540000.0,
+        "2023": 0.0
+      },
+      "status": "programmed",
+      "url": "https://a2gov.legistar1.com/a2gov/attachments/6bcc5a9c-494a-4ee2-bf66-0a3f8acb20f9.pdf",
+      "page": 16,
+      "sha256": "8a1afa82328594aa315cf7aa6f19620490035902ac7f3b5a068333cccadd471d"
+    },
+    "basis": "Design memorandum explicitly identifies this South State capital-plan segment within the combined package.",
+    "corroboration_url": "https://a2gov.legistar.com/LegislationDetail.aspx?GUID=67393CBD-2549-44D0-8642-5572D9E8B369&ID=5256872"
+  },
+  {
+    "project": "cip:TR-SC-20-03",
+    "names": [
+      "State St (Hoover to Granger) Resurfacing"
+    ],
+    "ad": "81000-210417",
+    "ad_day": "2023-04-07",
+    "ad_scope": "1.67 mi of hot mix asphalt resurfacing, sidewalk ramp upgrades, add bike lanes, water main, crosswalk markings, in-street pedestrian signing, lighting, signing and pavement markings on South State Street from South University to Granger Road, Hill Street from Fifth Avenue to Forest Avenue and South Fifth Avenue to Washtenaw Avenue in the city of Ann Arbor, Washtenaw County. This is a Local Agency project.",
+    "ad_page": 29,
+    "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/ads.pdf",
+    "similarity": 3.867,
+    "first_candidate": "2022-07-31",
+    "source": {
+      "id": "cip:TR-SC-20-03",
+      "date": "2020-11-01",
+      "names": [
+        "State St (Hoover to Granger) Resurfacing"
+      ],
+      "phase": "CON",
+      "fiscal_amounts": {
+        "2021": 0.0,
+        "2022": 0.0,
+        "2023": 0.0,
+        "2024": 250000.0,
+        "2025": 520000.0,
+        "2026": 0.0
+      },
+      "status": "programmed",
+      "url": "https://a2gov.legistar1.com/a2gov/attachments/b030ae5e-8fe2-435f-a098-d32e4fc2211e.pdf",
+      "page": 23,
+      "sha256": "139f6bd457ff8222fdbfe32942fefb3f1e523ca00d26e397d85246f7a497395d"
+    },
+    "basis": "Design memorandum explicitly identifies this Hoover-to-Granger capital-plan segment within the combined package.",
+    "corroboration_url": "https://a2gov.legistar.com/LegislationDetail.aspx?GUID=67393CBD-2549-44D0-8642-5572D9E8B369&ID=5256872"
+  },
+  {
+    "project": "notes:7618505e1bdc21d3",
+    "names": [
+      "State and Hill Street Project Update"
+    ],
+    "ad": "81000-210417",
+    "ad_day": "2023-04-07",
+    "ad_scope": "1.67 mi of hot mix asphalt resurfacing, sidewalk ramp upgrades, add bike lanes, water main, crosswalk markings, in-street pedestrian signing, lighting, signing and pavement markings on South State Street from South University to Granger Road, Hill Street from Fifth Avenue to Forest Avenue and South Fifth Avenue to Washtenaw Avenue in the city of Ann Arbor, Washtenaw County. This is a Local Agency project.",
+    "ad_page": 29,
+    "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/ads.pdf",
+    "similarity": 3.7,
+    "first_candidate": "2022-08-31",
+    "source": {
+      "date": "2022-08-02",
+      "page": 2,
+      "quote": "State and Hill Street Project Update",
+      "url": "https://a2gov.legistar1.com/a2gov/meetings/2022/6/11872_M_Transportation_Commission_22-06-15_Meeting_Minutes.pdf",
+      "sha256": "07eaa928757b25f426cd48e91ba3e9c9310270c896c3c9e16e85025454f84db7"
+    },
+    "basis": "Commission update names the combined State and Hill package.",
+    "corroboration_url": null
+  },
+  {
+    "project": "notes:955d83682e60a3f9",
+    "names": [
+      "State and Hill Streets Improvements Project"
+    ],
+    "ad": "81000-210417",
+    "ad_day": "2023-04-07",
+    "ad_scope": "1.67 mi of hot mix asphalt resurfacing, sidewalk ramp upgrades, add bike lanes, water main, crosswalk markings, in-street pedestrian signing, lighting, signing and pavement markings on South State Street from South University to Granger Road, Hill Street from Fifth Avenue to Forest Avenue and South Fifth Avenue to Washtenaw Avenue in the city of Ann Arbor, Washtenaw County. This is a Local Agency project.",
+    "ad_page": 29,
+    "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/ads.pdf",
+    "similarity": 3.7,
+    "first_candidate": "2021-12-31",
+    "source": {
+      "date": "2021-12-22",
+      "page": 9,
+      "quote": "Resolution to Approve a Professional Services Agreement with Wade Trim Associates, Inc. for Engineering Design Services for the State and Hill Streets Improvements Project ($449,034.00) (RFP 21-27)",
+      "url": "https://a2gov.legistar.com/View.ashx?M=M&ID=829784&GUID=2058E4ED-C615-4260-873A-16F3583869F7&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+      "sha256": "50e2df07e2e15cee04071fa49d495ece3bd3ff2ff8f0917aa9bea9ecea8cabe4"
+    },
+    "basis": "Design authorization identifies the combined State and Hill construction package.",
+    "corroboration_url": "https://a2gov.legistar.com/LegislationDetail.aspx?GUID=67393CBD-2549-44D0-8642-5572D9E8B369&ID=5256872"
+  },
+  {
+    "project": "cip:TR-SC-20-14",
+    "names": [
+      "Nixon (Huron Pkwy to S of Bluett) Phase 1 Road Improvements"
+    ],
+    "ad": "81000-214725",
+    "ad_day": "2025-03-14",
+    "ad_scope": "1.08 mi of roundabout installation including hot mix asphalt reconstruction, watermain, storm sewer, lighting, signing and pavement markings along Nixon Road between Huron Parkway and Green Road in the city of Ann Arbor, Washtenaw County. This is a Local Agency project.",
+    "ad_page": 44,
+    "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-04-04/ads.pdf",
+    "similarity": 3.867,
+    "first_candidate": "2023-12-31",
+    "source": {
+      "id": "cip:TR-SC-20-14",
+      "date": "2023-12-05",
+      "names": [
+        "Nixon (Huron Pkwy to S of Bluett) Phase 1 Road Improvements"
+      ],
+      "phase": "CON",
+      "fiscal_amounts": {
+        "2024": 0,
+        "2025": 667000,
+        "2026": 1333000,
+        "2027": 0,
+        "2028": 0,
+        "2029": 0
+      },
+      "status": "programmed",
+      "url": "https://a2gov.legistar1.com/a2gov/attachments/69016678-48e6-4e29-bed6-736782b77bd1.pdf",
+      "page": 6,
+      "sha256": "abe062ee854b9bceb3b7def8091697bc775778c218bc13ab23a4a63e2b923929"
+    },
+    "basis": "The Phase 1 section from Huron Parkway to Bluett lies in the same official corridor project. Phase 2 is separate.",
+    "corroboration_url": "https://a2gov.legistar.com/View.ashx?GUID=A19CC4D2-DE09-4552-8FEA-CCFDBF179693&ID=13940232&M=F"
+  },
+  {
+    "project": "cip:TR-SC-20-14",
+    "names": [
+      "Nixon (Huron Pkwy to S of Bluett) Phase 1 Road Improvemen"
+    ],
+    "ad": "81000-214725",
+    "ad_day": "2025-03-14",
+    "ad_scope": "1.08 mi of roundabout installation including hot mix asphalt reconstruction, watermain, storm sewer, lighting, signing and pavement markings along Nixon Road between Huron Parkway and Green Road in the city of Ann Arbor, Washtenaw County. This is a Local Agency project.",
+    "ad_page": 44,
+    "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-04-04/ads.pdf",
+    "similarity": 3.2,
+    "first_candidate": "2023-07-31",
+    "source": {
+      "id": "cip:TR-SC-20-14",
+      "date": "2020-11-01",
+      "names": [
+        "Nixon (Huron Pkwy to S of Bluett) Phase 1 Road Improvemen"
+      ],
+      "phase": "CON",
+      "fiscal_amounts": {
+        "2021": 0.0,
+        "2022": 0.0,
+        "2023": 0.0,
+        "2024": 0.0,
+        "2025": 2020000.0,
+        "2026": 0.0
+      },
+      "status": "programmed",
+      "url": "https://a2gov.legistar1.com/a2gov/attachments/b030ae5e-8fe2-435f-a098-d32e4fc2211e.pdf",
+      "page": 22,
+      "sha256": "139f6bd457ff8222fdbfe32942fefb3f1e523ca00d26e397d85246f7a497395d"
+    },
+    "basis": "The Phase 1 section from Huron Parkway to Bluett lies in the same official corridor project. Phase 2 is separate.",
+    "corroboration_url": "https://a2gov.legistar.com/View.ashx?GUID=A19CC4D2-DE09-4552-8FEA-CCFDBF179693&ID=13940232&M=F"
+  },
+  {
+    "project": "notes:afce29a62ed76ab7",
+    "names": [
+      "Nixon Road Reconstruction Project and Appropriate $9,439,553.00 in Contributing Funds"
+    ],
+    "ad": "81000-214725",
+    "ad_day": "2025-03-14",
+    "ad_scope": "1.08 mi of roundabout installation including hot mix asphalt reconstruction, watermain, storm sewer, lighting, signing and pavement markings along Nixon Road between Huron Parkway and Green Road in the city of Ann Arbor, Washtenaw County. This is a Local Agency project.",
+    "ad_page": 44,
+    "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-04-04/ads.pdf",
+    "similarity": 3.183,
+    "first_candidate": "2025-04-30",
+    "source": {
+      "date": "2025-04-23",
+      "page": 9,
+      "quote": "Resolution to Approve a Contract with the Michigan Department of Transportation for the Nixon Road Reconstruction Project and Appropriate $9,439,553.00 in Contributing Funds (8 Votes Required)",
+      "url": "https://a2gov.legistar1.com/a2gov/meetings/2025/4/13398_M_City_Council_25-04-07_Meeting_Minutes.pdf",
+      "sha256": "b27a721acd94a9bcc2ad21d2eb94708a9b878c4f3412cd83423fdf96a17397e2"
+    },
+    "basis": "The later city agreement names JN 214725. It is used only to verify identity.",
+    "corroboration_url": "https://a2gov.legistar.com/LegislationDetail.aspx?GUID=1D82079F-1212-4748-B552-C37E96DC4627&ID=7272975"
+  },
+  {
+    "project": "notes:2fe9816e87eed240",
+    "names": [
+      "Design of Nixon Road Corridor Improvements Project"
+    ],
+    "ad": "81000-214725",
+    "ad_day": "2025-03-14",
+    "ad_scope": "1.08 mi of roundabout installation including hot mix asphalt reconstruction, watermain, storm sewer, lighting, signing and pavement markings along Nixon Road between Huron Parkway and Green Road in the city of Ann Arbor, Washtenaw County. This is a Local Agency project.",
+    "ad_page": 44,
+    "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-04-04/ads.pdf",
+    "similarity": 2.6,
+    "first_candidate": "2018-03-31",
+    "source": {
+      "date": "2018-03-07",
+      "page": 7,
+      "quote": "Resolution to Appropriate Funding from the Stormwater System ($232,115.00) and Water Supply System ($79,900.00) Funds for the Design of Nixon Road Corridor Improvements Project (8 Votes Required)",
+      "url": "https://a2gov.legistar.com/View.ashx?M=M&ID=580562&GUID=E20D8906-AB34-4385-BF8B-9FF400EF5724&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+      "sha256": "b9499aff622865c7d589fcdd496d67c81d868012f51f6e6a7cfe638d442afa5c"
+    },
+    "basis": "The easement report traces the earlier engineering and subsequent reduction of Nixon corridor limits.",
+    "corroboration_url": "https://a2gov.legistar.com/LegislationDetail.aspx?GUID=2EE62182-5780-48D8-822C-1E0F1639B740&ID=3319850"
+  },
+  {
+    "project": "notes:7f5fbe40b9f2d2bd",
+    "names": [
+      "Nixon Corridor Improvement Project"
+    ],
+    "ad": "81000-214725",
+    "ad_day": "2025-03-14",
+    "ad_scope": "1.08 mi of roundabout installation including hot mix asphalt reconstruction, watermain, storm sewer, lighting, signing and pavement markings along Nixon Road between Huron Parkway and Green Road in the city of Ann Arbor, Washtenaw County. This is a Local Agency project.",
+    "ad_page": 44,
+    "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-04-04/ads.pdf",
+    "similarity": 2.6,
+    "first_candidate": "2024-05-31",
+    "source": {
+      "date": "2024-05-09",
+      "page": 12,
+      "quote": "Resolution to Authorize Acquisition of Easements for the Nixon Corridor Improvement Project (8 Votes Required)",
+      "url": "https://a2gov.legistar1.com/a2gov/meetings/2024/4/12820_M_City_Council_24-04-15_Meeting_Minutes.pdf",
+      "sha256": "ef8663626fc3d360a4a9bf4a77fd961261f69fba7dcf5025362fd8b1009e9d3f"
+    },
+    "basis": "The easement staff report fixes the limits and names the MDOT submission prerequisite.",
+    "corroboration_url": "https://a2gov.legistar.com/LegislationDetail.aspx?GUID=EF2B81FA-1D9D-4019-824B-3AB17912B3F9&ID=6633762"
+  },
+  {
+    "project": "notes:a9717137f92e9fd8",
+    "names": [
+      "Seventh Street Capital Preventative Maintenance Project"
+    ],
+    "ad": "81000-215058",
+    "ad_day": "2025-06-13",
+    "ad_scope": "0.87 mi of hot mix asphalt cold milling and resurfacing, concrete curb, gutter and sidewalk ramps and pavement markings on Seventh Street from Miller Avenue to Madison Street in the city of Ann Arbor, Washtenaw County. This is a Local Agency project.",
+    "ad_page": 38,
+    "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-07-11/ads.pdf",
+    "similarity": 2.6,
+    "first_candidate": "2025-08-31",
+    "source": {
+      "date": "2025-08-20",
+      "page": 9,
+      "quote": "Resolution to Approve a Contract with the Michigan Department of Transportation for the Seventh Street Capital Preventative Maintenance Project",
+      "url": "https://a2gov.legistar1.com/a2gov/meetings/2025/7/13410_M_City_Council_25-07-21_Meeting_Minutes.pdf",
+      "sha256": "8ecce0ddf7a9c7a1c1860ab40af52f18e02cedde012c335f1643bc4a07ec6c33"
+    },
+    "basis": "The later city agreement names JN 215058. It is used only to verify identity.",
+    "corroboration_url": "https://a2gov.legistar.com/LegislationDetail.aspx?GUID=E42BBF0B-E0D9-44AD-9F30-392798686552&ID=7456379"
+  },
+  {
+    "project": "notes:ceef6ae72879619b",
+    "names": [
+      "Nixon Road - Dhu Varren Road - Green Road Intersection Reconstruction - Systems Planning"
+    ],
+    "ad": "81400-133184",
+    "ad_day": "2017-03-30",
+    "ad_scope": "0.78 mi of intersection improvement including modern roundabout and realignment, hot mix asphalt pavement, storm sewer, sidewalk and street lighting on Nixon Road at Dhu Varren Road and Green Road in the city of Ann Arbor, Washtenaw County.",
+    "ad_page": 6,
+    "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2017-05-05/ads.pdf",
+    "similarity": 8.567,
+    "first_candidate": "2017-01-31",
+    "source": {
+      "date": "2017-01-25",
+      "page": 10,
+      "quote": "Communication from the DEQ regarding Corrected Documents for Public Hearing and Public Notice for Nixon Road - Dhu Varren Road - Green Road Intersection Reconstruction - Systems Planning",
+      "url": "https://a2gov.legistar.com/View.ashx?M=M&ID=520119&GUID=6F68D4B3-4833-4217-B22E-1935987128CC&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+      "sha256": "aa3589eafaa2459bfbe00b4da400b22e8fb41308d9c3b074bdff115c430153fa"
+    },
+    "basis": "Exact Nixon, Dhu Varren, Green intersection reconstruction.",
+    "corroboration_url": null
+  },
+  {
+    "project": "notes:65b40f32794fec49",
+    "names": [
+      "Design of the Nixon/Green/Dhu Varren Intersection Improvement and the Nixon Road Corridor Traffic Study"
+    ],
+    "ad": "81400-133184",
+    "ad_day": "2017-03-30",
+    "ad_scope": "0.78 mi of intersection improvement including modern roundabout and realignment, hot mix asphalt pavement, storm sewer, sidewalk and street lighting on Nixon Road at Dhu Varren Road and Green Road in the city of Ann Arbor, Washtenaw County.",
+    "ad_page": 6,
+    "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2017-05-05/ads.pdf",
+    "similarity": 4.4,
+    "first_candidate": "2016-03-31",
+    "source": {
+      "date": "2016-03-22",
+      "page": 15,
+      "quote": "Resolution to Authorize Professional Services Agreements with Orchard, 7 Hiltz & McCliment, Inc. (OHM) for the Design of the Nixon/Green/Dhu Varren Intersection Improvement and the Nixon Road Corridor Traffic Study (RFP No. 955) ($538,076.00)",
+      "url": "https://a2gov.legistar.com/View.ashx?M=M&ID=448975&GUID=A9EC1146-E2AD-42CC-824B-9CFFDF02F366&G=505481FE-B2ED-4B34-9A92-FDB26536D1E1",
+      "sha256": "7b6098cceb7990106946c2d505c669442a15df09a469b5209afd8c5d8d885835"
+    },
+    "basis": "Design item names the Nixon/Green/Dhu Varren intersection, one component of the design agreement.",
+    "corroboration_url": null
+  },
+  {
+    "project": "cip:TR-SC-09-03",
+    "names": [
+      "Stadium Blvd. (Hutchins to Kipke) Road Reconstruction"
+    ],
+    "ad": "81475-127198",
+    "ad_day": "2016-01-05",
+    "ad_scope": "0.67 mi of road reconstruction including hot mix asphalt removal and resurfacing, concrete pavement, curb, gutter, sidewalk and ramps, aggregate base and subbase, storm sewer, watermain, retaining wall, sidewalk, street lighting, traffic signal work, and pavement markings on East Stadium Boulevard from Hutchins Avenue to Kipke Drive in the city of Ann Arbor, Washtenaw County.",
+    "ad_page": 18,
+    "ad_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2016-02-05/ads.pdf",
+    "similarity": 6.55,
+    "first_candidate": "2015-07-31",
+    "source": {
+      "id": "cip:TR-SC-09-03",
+      "date": "2015-07-01",
+      "names": [
+        "Stadium Blvd. (Hutchins to Kipke) Road Reconstruction"
+      ],
+      "phase": "CON",
+      "fiscal_amounts": {
+        "2016": 2342000.0,
+        "2017": 2450000.0,
+        "2018": 0.0,
+        "2019": 0.0,
+        "2020": 0.0,
+        "2021": 0.0
+      },
+      "status": "programmed",
+      "url": "https://a2gov.legistar1.com/a2gov/attachments/947ea52f-6f2e-4fb0-9eb0-40ee0616678b.pdf",
+      "page": 13,
+      "sha256": "2c813560b0a6e49025b111ee46f2d8bda9287acd9c5685b91ccbb5bd6d15bb31"
+    },
+    "basis": "Same Hutchins-to-Kipke East Stadium reconstruction. Only that version has an exact scope match.",
+    "corroboration_url": null
+  }
+]

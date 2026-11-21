@@ -1,1 +1,5 @@
 * text=auto eol=lf
+
+# Preserve the exact bytes pinned by the retained replay receipts.
+/michigan-dependency-backtest/live-runs/rebuild-2026-11-21/ADS-CUTOFF.json -text !eol
+/michigan-rebuild/preplan-study/cohort.json -text !eol

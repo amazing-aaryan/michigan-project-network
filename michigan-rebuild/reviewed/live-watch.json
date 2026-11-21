@@ -1,0 +1,146 @@
+{
+  "as_of": "2026-11-21",
+  "schedule_source": {
+    "publisher": "Michigan Department of Transportation",
+    "title": "Twelve Month Projected Lettings Report (Trunkline Only)",
+    "report_date": "2026-11-05",
+    "coverage": "2026-12-01 through 2027-11-30",
+    "url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Business/Contractors/Bid-Letting/Twelve-Month-Projected-Lettings.pdf?hash=B71A2A920C950C1158D8C4779EC544FF&rev=0f60dd6b809a4eacb0e0643aaccb4ac5",
+    "access_note": "MDOT's web-indexed PDF rendition was readable; direct raw PDF fetch returned HTTP 403 in this run. The report states that draft information may change with program development. Rows include letting date, region, route, location, and work type, but no native JobNet ID."
+  },
+  "ads_snapshot": {
+    "source": "pursuit-prototypes/michigan-project-network/michigan-dependency-backtest/live-runs/statewide-audit/road-extracted.json",
+    "advertisement_records": 872,
+    "records_with_2026_ad_date": 569,
+    "latest_ad_date": "2026-11-13",
+    "cutoff": "2026-11-21",
+    "coverage_note": "Captured extraction only; do not infer statewide absence from an unmatched scope. Advertisement publication dates are separate from lettings. The source has 28 notice-letting records and is not asserted to be a complete archive."
+  },
+  "remaining_2026": [
+    {
+      "id": "2026-detroit-i94-2nd-conner-and-bridges",
+      "project": "I-94 resurfacing from 2nd Avenue to Conner Street and bridge work on 14th Street and Brooklyn Street",
+      "letting": "2026-12-04",
+      "source_url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Business/Contractors/Bid-Letting/Twelve-Month-Projected-Lettings.pdf?hash=B71A2A920C950C1158D8C4779EC544FF&rev=0f60dd6b809a4eacb0e0643aaccb4ac5",
+      "source_page": 1,
+      "ad_status": "already_advertised",
+      "advertisement_date": "2026-10-30",
+      "ad_source_url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2026-12-04/ads.pdf",
+      "ad_source_page": 2,
+      "jobs": ["223349", "224586", "226319"],
+      "scope": "Captured ad description matches report location/scope: I-94 from 2nd Avenue to Conner Street; bridge rehabilitation at 14th Street over I-94; Brooklyn Street pedestrian bridge demolition. Three native job IDs are printed in the captured ad extraction.",
+      "reason": "Direct exact-scope match in the 2026-12-04 MDOT advertisement, page-level cross-reference still recommended."
+    }
+  ],
+  "schedule_candidates": [
+    {
+      "id": "2027-north-us23-outer-island",
+      "project": "US-23 non-motorized path from Outer Drive north to Island Drive",
+      "letting": "2027-01-08",
+      "source_url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Business/Contractors/Bid-Letting/Twelve-Month-Projected-Lettings.pdf?hash=B71A2A920C950C1158D8C4779EC544FF&rev=0f60dd6b809a4eacb0e0643aaccb4ac5",
+      "source_page": 1,
+      "ad_status": "not_matched_in_captured_ads",
+      "scope": "North Region; Alpena Township; US-23, Outer Drive north to Island Drive; 242-New Non-Motorized Path.",
+      "jobs": [],
+      "conditional_ad_window_from_21_35_day_lag": {
+        "start": "2026-12-04",
+        "end": "2026-12-18",
+        "basis": "Calculated backward from projected 2027-01-08 letting using historical 21-35 day ad-to-letting lag; conditional range, not an observed or predicted issue date."
+      }
+    },
+    {
+      "id": "2027-north-us31-mercer-campdaggett",
+      "project": "US-31 resurfacing from Mercer Boulevard to Camp Daggett Road",
+      "letting": "2027-01-08",
+      "source_url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Business/Contractors/Bid-Letting/Twelve-Month-Projected-Lettings.pdf?hash=B71A2A920C950C1158D8C4779EC544FF&rev=0f60dd6b809a4eacb0e0643aaccb4ac5",
+      "source_page": 1,
+      "ad_status": "not_matched_in_captured_ads",
+      "scope": "North Region; US-31 from Mercer Boulevard to Camp Daggett Road; 408-Cold Milling & Overlay (<1.5).",
+      "jobs": [],
+      "conditional_ad_window_from_21_35_day_lag": {
+        "start": "2026-12-04",
+        "end": "2026-12-18",
+        "basis": "Calculated backward from projected 2027-01-08 letting using historical 21-35 day ad-to-letting lag; conditional range, not an observed or predicted issue date."
+      }
+    },
+    {
+      "id": "2027-grand-us131-100th",
+      "project": "US-131 N reconstruction from Grand Elk Railroad north to 100th Street",
+      "letting": "2027-07-09",
+      "source_url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Business/Contractors/Bid-Letting/Twelve-Month-Projected-Lettings.pdf?hash=B71A2A920C950C1158D8C4779EC544FF&rev=0f60dd6b809a4eacb0e0643aaccb4ac5",
+      "source_page": 4,
+      "ad_status": "not_matched_in_captured_ads",
+      "scope": "Grand Region; US-131 N, Grand Elk Railroad north to 100th Street; 160-Reconstruction.",
+      "jobs": []
+    },
+    {
+      "id": "2027-bay-m21-swartz-bridge",
+      "project": "M-21 bridge replacement over Swartz Creek",
+      "letting": "2027-08-06",
+      "source_url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Business/Contractors/Bid-Letting/Twelve-Month-Projected-Lettings.pdf?hash=B71A2A920C950C1158D8C4779EC544FF&rev=0f60dd6b809a4eacb0e0643aaccb4ac5",
+      "source_page": 4,
+      "ad_status": "not_matched_in_captured_ads",
+      "scope": "Bay Region; M-21 over Swartz Creek; 221-Bridge Replacement. The adjacent M-21 Swartz Creek-to-I-475 reconstruction row is a separate scope.",
+      "jobs": []
+    },
+    {
+      "id": "2027-superior-us2-wakefield",
+      "project": "US-2 asphalt reconstruction in Wakefield",
+      "letting": "2027-08-06",
+      "source_url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Business/Contractors/Bid-Letting/Twelve-Month-Projected-Lettings.pdf?hash=B71A2A920C950C1158D8C4779EC544FF&rev=0f60dd6b809a4eacb0e0643aaccb4ac5",
+      "source_page": 4,
+      "ad_status": "not_matched_in_captured_ads",
+      "scope": "Superior Region; US-2 from Eddy Street to Pierce Street in Wakefield; 164-Asphalt Reconstruction.",
+      "jobs": []
+    },
+    {
+      "id": "2027-metro-m153-rouge-bridge",
+      "project": "M-153 deck replacement over Rouge River",
+      "letting": "2027-09-03",
+      "source_url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Business/Contractors/Bid-Letting/Twelve-Month-Projected-Lettings.pdf?hash=B71A2A920C950C1158D8C4779EC544FF&rev=0f60dd6b809a4eacb0e0643aaccb4ac5",
+      "source_page": 4,
+      "ad_status": "not_matched_in_captured_ads",
+      "scope": "Metro Region; M-153 E over the Rouge River; 130-Deck Replacement.",
+      "jobs": []
+    },
+    {
+      "id": "2027-superior-us2-escanaba",
+      "project": "US-2 asphalt reconstruction in Escanaba",
+      "letting": "2027-10-01",
+      "source_url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Business/Contractors/Bid-Letting/Twelve-Month-Projected-Lettings.pdf?hash=B71A2A920C950C1158D8C4779EC544FF&rev=0f60dd6b809a4eacb0e0643aaccb4ac5",
+      "source_page": 5,
+      "ad_status": "not_matched_in_captured_ads",
+      "scope": "Superior Region; US-2 from 9th Avenue northerly to Danforth Road in Escanaba; 164-Asphalt Reconstruction. Scope is distinct from an already advertised 2026 US-2/US-41/M-35 package in Escanaba.",
+      "jobs": []
+    }
+  ],
+  "emerging": [
+    {
+      "id": "annarbor-washtenaw-ave-design",
+      "project": "Washtenaw Avenue redesign, Stadium to South University",
+      "geography": "Ann Arbor, Washtenaw County",
+      "stage": "Public design input; decision expected later in 2026 and construction described as beginning in 2027.",
+      "source_url": "https://www.wemu.org/wemu-news/2026-04-17/mdot-seeks-public-input-on-washtenaw-ave-improvements",
+      "published": "2026-04-17",
+      "source_quote": "A final decision will be made later this year with construction beginning in 2027.",
+      "schedule_relation": "Do not equate with the MDOT schedule's separate M-17 Washtenaw Ave Rosedale Road-to-Oakwood Street pedestrian-improvements row (page 5); exact scope is not the same."
+    },
+    {
+      "id": "annarbor-pontiac-trail-dhu-varren",
+      "project": "Pontiac Trail and Dhu Varren Road intersection reconfiguration",
+      "geography": "Ann Arbor, Washtenaw County",
+      "stage": "City plan announced; WEMU reports roundabout, water-main and accessibility work. No 2027 construction date stated in the article. A second Longshore Drive/Moore Street roundabout is contingent on additional funding.",
+      "source_url": "https://www.wemu.org/wemu-news/2026-06-11/roundabout-and-infrastructure-improvements-planned-for-pontiac-trail-in-ann-arbor",
+      "published": "2026-06-11",
+      "source_quote": "The Pontiac Trail project includes a roundabout, upgrades to the water main system, and accessibility improvements at the Dhu Varren intersection.",
+      "schedule_relation": "Keep as a separate local-agency watch; do not merge with an MDOT trunkline letting candidate. The farther-south concept is separately funding-conditional."
+    }
+  ],
+  "limitations": [
+    "This is a five-row, geographically varied watch sample, not a statewide complete pipeline.",
+    "The projected report supplies dates and scope but no JobNet IDs; jobs are intentionally empty until an independently reviewed exact-scope crosswalk is available.",
+    "not_matched_in_captured_ads means no matching ad was identified in this bounded extraction during this review, not proof that no ad exists elsewhere.",
+    "Letting dates are not predicted or observed advertisement dates. Any conditional ad-timing estimate must use a separately measured historical ad-to-letting lag and remain conditional."
+  ]
+}
+

@@ -1,0 +1,13 @@
+{
+  "cutoff": "2019-12-31",
+  "target": 2020,
+  "files": {
+    "FORECASTS.json": "88224034b0a336cb77a2660638e618f479cd1f13da4cff223cc9ff996ecdca58",
+    "INPUT-SOURCES.json": "9fc0a056282481ae40dc8d3ccd5e73744371dec308c73f9f421ad9a42ba5d0d0"
+  },
+  "method": {
+    "archive.py": "5fdd0d1988d1d9d61b003d2e3ecef7d5843b5e5d655b2626f6d2a9e339234d55",
+    "replay.py": "f7c91fda2ef881880cd4b94ddad84dd8ecfaa253b792635fa0b21c5846920c53",
+    "../michigan-2015-backtest/road_replay.py": "3fac5fa30f7dad2af2848a5f78ac31dc97f374492b3cd901bcef16b047cae68d"
+  }
+}

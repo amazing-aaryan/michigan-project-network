@@ -1,0 +1,61 @@
+# Other Michigan pre-plan dependency candidates
+
+## Result
+
+Five west/central/Upper Peninsula Michigan cases are retained in `other-mi.json`, including cases that fail timing checks and cases whose plan/ad chronology remains unknown. No candidate in this bounded pass yet proves held-out GNN edge value. Do not train or score all five as eligible positives:
+
+| Candidate | Earliest reviewed signal | Plan check | First public solicitation | Readout |
+| --- | --- | --- | --- | --- |
+| Superior Extrusion → K.I. Sawyer 11th Street access / Gerry Corkin Drive | Feb. 16, 2021 Marquette County board packet says expansion required relocating airport 11th Street access | No dated adopted road plan located; later Road Commission records say road relocation/access was required and name new route | Not located; road opened Nov. 22, 2021 | New UP lead, but only opening is known; no solicitation outcome |
+| Bridgman Industrial Fabrication → Willard/Mathieu | Oct. 20, 2025 City Corridor Improvement Authority packet reports TEDF application for roads “in furtherance of expansion project” | No dated adopted CIP/TIP match resolved; regional TIP draft has a Mathieu Street item, but exact scope/date lineage not established | Not located | Strongest follow-up lead; unresolved, not a result |
+| LG Energy Solution Holland → later 40th/Waverly grant scope | Apr. 17, 2024 executed second development agreement; HBPW’s Apr. 8 Board minutes say a road grant application was submitted and LG bears all improvement costs | No formal adopted CIP/TIP or construction approval for the named 40th Street scope located before May 15. Dec. 31 ledger is an expenditure report, not a plan. | Mar. 5, 2026 City bid posting | Binding broad road-infrastructure obligation predates press scope, but exact street link is retrospective and ad is 687 days later; not a 180-day hit |
+| Corning → Saginaw Orr Road/M-46 | May 15, 2024 Governor’s TEDF release | Saginaw MPO draft minutes of Mar. 21, 2024 already list Orr Road and pending signal in proposed TIP amendments | Unknown; Saginaw CRC Aug. 13, 2024 minutes recommend conditional award but original ad not found | Plan precedes signal; exclude from pre-plan test |
+| Michigan Potash → Osceola access roads | Dec. 17, 2025 MDOT grant release | Earlier exact adopted road-plan entry not located | Unknown | Signal, road scope and named edge arrive in one grant release; cannot claim prior edge prediction |
+
+## Source frame and archive coverage
+
+This is a bounded lead search, not a complete census. The main frame is public MDOT Transportation Economic Development Fund Category A (Targeted Industry) material: the May 15, 2024 state release for Holland and Corning; MDOT’s FY 2025 annual report for grant status; and December 17, 2025 MDOT Category A award release for Osceola and Bridgman. Marquette County Board packets and Road Commission minutes supplied the alternate Superior Extrusion case. I checked accessible city/county/MPO meeting, budget/TIP, and bid pages for the named road scopes. The state release says Category A is intended to fund public road improvements responding to expanding companies, making it a useful high-recall frame for explicit demand/enabler edges, but it necessarily conditions on a road grant and misses unawarded, unannounced, and other agency/program projects.
+
+Retrieved sources are current public HTML/PDF URLs, not a frozen point-in-time byte archive. The project repository’s MDOT letting corpus and dependency replay archive do not currently resolve JobNet IDs or original local bid notices for these four scopes. `jobs` is therefore empty where no exact JobNet ID was verified; this means identity mapping is incomplete, not that the project has no JobNet record. Preserve aliases in this note and do not let these ambiguous rows enter training until deduplicated against the frozen plan/outcome tables.
+
+The 2024 Corning trail illustrates the archive problem: Saginaw Area Transportation Agency’s March 21 draft technical minutes report approval of proposed FY 2023–2026 TIP amendments/modifications with the Orr Road paving estimate and pending M-46 signal already present. The governor’s May 15 announcement is a direct upstream-development relation, but too late to be “pre-plan.” Saginaw CRC’s August 13, 2024 minutes were identified in the existing evidence book as recommending an award subject to MDOT bid-tab approval; no dated original advertisement or proposal ID is retained there. Keep outcome unresolved.
+
+### Holland chronology: agreement is signal; Dec. ledger is not a plan
+
+HBPW Board minutes for Apr. 8, 2024 contain item 24.182, “Second Amendment to the Development Agreement with LG Energy Solution.” The Board approved it pending final legal form. The amendment says an MDOT grant application had been submitted for road improvements “surrounding LG’s campus,” and LG would cover the required 20% match plus all costs not covered by the grant. It says the City Council would consider the amendment Apr. 10. City Council did approve the related 425 agreement with Fillmore Township Apr. 10, and the amendment was dated Apr. 17, 2024 (corroborated in May 6 HBPW minutes).
+
+This is a materially earlier, formal development-agreement/road-cost signal than the May 15 press release. It does **not** name 40th Street, Waverly Road, or a construction authorization. The May 15 release is the first located source naming those streets and their construction work. The Dec. 31 street-capital report is a balance/expenditure ledger with engineering costs booked under a project name; it is not an adopted CIP/TIP and cannot serve as “plan date.” No formal adopted plan or council authorization specifically approving the named 40th Street construction scope before May 15 was found. Therefore Holland supports a prior LG→campus-road dependency signal, but use of that signal for the later 40th/Waverly project requires an explicit retrospective scope-link crosswalk; do not claim the April agreement proved that exact road scope was already in a formal plan. The first located City bid was posted Mar. 5, 2026 (687 days after executed agreement), far outside 180 days. No MDOT JobNet ID was verified.
+
+### Alternate lead: Superior Extrusion at Sawyer
+
+The official Marquette County Board packet for Feb. 16, 2021 has a resolution supporting Superior Extrusion’s expansion; it states the expansion would require relocating K.I. Sawyer Airport’s 11th Street access to an alternate entrance. A contemporary local report (Feb. 17) says the company was expanding and the county planned to adjust the access road that year. The May 26, 2021 Governor release later names the road work—relocating 11th Street, building a roundabout and new road, and improving Kelly Johnson Memorial Drive and 10th Street—and links it directly to the company expansion. The new route opened Nov. 22, 2021 as Gerry Corkin Drive. A May 2023 County Road Commission resolution references the TEDF grant and earlier road-building requirement. This appears to be an early, north-Michigan precedent, but no dated adopted road plan or original solicitation was found; opening is not solicitation. Keep plan and outcome null pending original Road Commission records, JobNet identity, and first ad.
+
+For Bridgman, the official Oct. 20, 2025 packet is the better early signal than the later MDOT grant announcement: its Q3 activity report names both roads and says the application was submitted “in furtherance of expansion project of Industrial Fabrication.” MDOT’s Dec. 17 release supplies exact segments and confirms the business dependency. A Southwest Michigan Planning Commission draft TIP search surfaced “Mathieu St, Lake St to Willard Ave” among illustrative projects, but the located copy did not establish adoption date or identity with the TEDF grant scope. City council’s Feb. 9, 2026 packet authorizes engineering design and anticipates fall 2026 construction; this is not an original works advertisement. Keep both plan and outcome null until the dated adopted plan and first ad are found.
+
+For Osceola County, the Dec. 17 MDOT release states that 135th Avenue and Schofield Road were gravel and insufficient for the anticipated Michigan Potash plant traffic, with the road agency manager describing the work as enabling development. This is an unusually explicit edge, but first captured with the grant/scope announcement. Without an earlier dated road candidate and later first solicitation, it cannot support pre-plan forecasting or 180-day scoring. Preserve as a lead rather than infer chronology.
+
+## Next archive checks
+
+1. Resolve Bridgman’s adopted 2025/26 city CIP and exact FY 2026–2029 TIP amendment chronology; compare identical segment names and funding IDs, not generic Mathieu Street matches.
+2. Retrieve Bridgman’s first city or MDOT construction advertisement and any JobNet crosswalk; keep its 180-day window anchored to the earliest signal actually available to the model.
+3. Ask Saginaw CRC/MPO archive for the original Orr Road notice and project IDs only if public online originals cannot be found; until then, outcome remains unknown.
+4. Check Osceola CRC board packets and adopted TIP/CIP snapshots before labeling a plan date; search original letting notices through June 15, 2026 for the 180-day post-announcement horizon.
+5. Freeze source bytes, dates, IDs, and prior-plan searches before any held-out split. The discovered set is purposive and grant-conditioned; its case count cannot estimate statewide edge lift.
+
+## Core primary sources
+
+- [May 15, 2024 Governor release: Holland and Corning TEDF projects](https://www.michigan.gov/whitmer/news/press-releases/2024/05/15/gov-whitmer-announces-funding-for-infrastructure-projects-in-allegan-and-saginaw-counties)
+- [HBPW Apr. 8, 2024 minutes: LG agreement includes campus road-improvement grant and cost commitments](https://hollandbpw.com/en/docs/publications-and-financials/board-meeting-minutes/505-2024-04-08-minutes/file)
+- [Holland Council approval of related 425 agreement, Apr. 10, 2024 (contemporaneous reporting)](https://whtc.com/2024/04/11/holland-city-council-approves-annexation-more-stemming-from-lg-energys-planned-plant-expansion/)
+- [Holland City Council April 10 meeting page](https://www.cityofholland.com/Calendar.aspx?EID=1402&calType=0&day=30&month=4&year=2024)
+- [HBPW May 6, 2024 minutes: second amendment dated Apr. 17](https://hollandbpw.com/en/about-us/publications/publications-and-financials/board-meeting-minutes/499-2024-05-06-minutes/file)
+- [Feb. 16, 2021 Marquette County Board packet: Superior Extrusion expansion requires 11th Street relocation](https://cms4files.revize.com/marquettemi/county_government/board_of_commissioners/docs/Packets/2021/PacketFebruary162021.pdf)
+- [Marquette County Road Commission May 15, 2023 minutes: Avenue G/Eleventh Street / DeBolt Drive](https://cms4files.revize.com/marquettemi/2023-05-15-2023%20Regular%20Meeting%20-%20FINAL.pdf)
+- [Gerry Corkin Drive opening, Nov. 22, 2021](https://www.uppermichiganssource.com/2021/11/23/gerry-corkin-drive-now-open-ki-sawyer/)
+- [Saginaw Area Transportation Agency June 20, 2024 technical meeting packet, including March 21 draft minutes](https://satampo.org/wp-content/uploads/2024/06/June-20-2024-Techincal-Meeting-Materials.pdf)
+- [Holland street-capital budget report, balance date Dec. 31, 2024](https://cityofholland.civicweb.net/document/407048/2024-12-31%20Street%20Capital%20Budget%20Report.pdf?handle=C778CBEB428F478797221D1C72C9F737)
+- [Holland 40th Street bid notice, published Mar. 5, 2026](https://www.cityofholland.com/bids.aspx?bidid=203)
+- [Bridgman Corridor Improvement Authority packet, Oct. 20, 2025](https://bridgman.org/DocumentCenter/View/2786/10202025-CIA-Packet)
+- [MDOT TEDF grant release: Osceola County and Bridgman, Dec. 17, 2025](https://www.michigan.gov/mdot/news-outreach/pressreleases/2025/12/17/mdot-awards-grants-to-projects-that-will-support-jobs-and-investment-in-osceola-county-and-bridgman)
+- [Bridgman City Council packet, Feb. 9, 2026](https://bridgman.org/DocumentCenter/View/2831/02092026-Council-Packet-Amended-2-6-26)
+- [MDOT FY 2025 TEDF Annual Report](https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Programs/Grant-Programs/TEDF/Annual-Report.pdf)

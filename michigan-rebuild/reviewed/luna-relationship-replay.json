@@ -1,0 +1,110 @@
+[
+  {
+    "id": "elbel-to-housing",
+    "decision": "supported",
+    "from": "elbel",
+    "to": "wolverine",
+    "kind": "enables",
+    "stage": "Proposed development; design phase recommended for approval in December 2022.",
+    "quote": "To enable this project, we will\nalso relocate the Marching Band practice field one block north",
+    "page": 1,
+    "document": "elbel-plan",
+    "reason": "The source explicitly says relocating the practice field enables the proposed Central Campus residence project, which are distinct project scopes."
+  },
+  {
+    "id": "ruthven-to-fleming",
+    "decision": "supported",
+    "from": "P00012150",
+    "to": "P00019104",
+    "kind": "enables",
+    "stage": "Ruthven renovation complete and offices relocated; Fleming demolition proposed and scheduled for summer 2022.",
+    "quote": "With the relocation of the\ncentral administration offices and due to the significant structural and infrastructure needs in the\nbuilding, we propose to demolish",
+    "page": 1,
+    "document": "fleming-approval",
+    "reason": "The same paragraph says the offices moved to the newly renovated Ruthven Building and that, with their relocation, Fleming demolition is proposed; separate building projects are named."
+  },
+  {
+    "id": "relief-sewer-for-housing",
+    "decision": "supported",
+    "from": "sewer-part-a",
+    "to": "housing-complex",
+    "kind": "required_for",
+    "stage": "Part A was planned for construction November 2025 to August 2026 in the October 2025 agreement; housing Phase I was planned for completion summer 2026.",
+    "quote": "capacity improvements to the City’s sanitary sewer system are required in order to accommodate peak sanitary flows from the Student Housing Complex",
+    "page": null,
+    "document": "trunkline-agreement",
+    "reason": "The agreement states sewer capacity improvements are required for the housing complex’s peak flows and identifies Part A as the relief sewer; this supports a sewer prerequisite to housing operation."
+  },
+  {
+    "id": "south-main-coordination",
+    "decision": "abstain",
+    "from": null,
+    "to": null,
+    "kind": null,
+    "stage": null,
+    "quote": null,
+    "page": null,
+    "document": "south-main-contract",
+    "reason": "The 353 South Main sanitary-service connection appears as a funded work element within the South Main contract. The record does not establish a distinct-project prerequisite relation beyond that contract item."
+  },
+  {
+    "id": "cav-learning-goal",
+    "decision": "abstain",
+    "from": null,
+    "to": null,
+    "kind": null,
+    "stage": null,
+    "quote": null,
+    "page": null,
+    "document": "i94-cav",
+    "reason": "The pilot is described as testing intended to inform a proposed larger corridor. Intended research and shared I-94 context do not establish a distinct-project prerequisite or realized enabling relation."
+  },
+  {
+    "id": "part-b-general-capacity",
+    "decision": "abstain",
+    "from": null,
+    "to": null,
+    "kind": null,
+    "stage": null,
+    "quote": null,
+    "page": null,
+    "document": "trunkline-agreement",
+    "reason": "Part B improves general system capacity and resilience beyond housing demand. Source does not show it is required for the housing complex."
+  },
+  {
+    "id": "one-sewer-project-two-parts",
+    "decision": "abstain",
+    "from": null,
+    "to": null,
+    "kind": null,
+    "stage": null,
+    "quote": null,
+    "page": null,
+    "document": "trunkline-agreement",
+    "reason": "The source identifies Parts A and B as components of one High-Level Trunkline Sewer Capacity Improvements Project, not distinct projects."
+  },
+  {
+    "id": "shared-i94",
+    "decision": "abstain",
+    "from": null,
+    "to": null,
+    "kind": null,
+    "stage": null,
+    "quote": null,
+    "page": 8,
+    "document": "semcog-may",
+    "reason": "The retained page lists separate MDOT work items on I-94, including Wayne Road–Middlebelt Road and the Rouge River bridge. Shared route and common plan document do not establish dependency."
+  },
+  {
+    "id": "easements-within-nixon",
+    "decision": "abstain",
+    "from": null,
+    "to": null,
+    "kind": null,
+    "stage": null,
+    "quote": null,
+    "page": null,
+    "document": "nixon-easements",
+    "reason": "The record concerns easement acquisition within the Nixon Corridor Improvement Project itself. This is a same-project phase or prerequisite, not a distinct-project relation."
+  }
+]

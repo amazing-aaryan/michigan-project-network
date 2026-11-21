@@ -1,0 +1,124 @@
+"""Chromium smoke checks for the graph, historical links and forecast fallback."""
+
+import json
+import os
+import subprocess
+from hashlib import sha256
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from urllib.error import HTTPError
+from urllib.request import urlopen
+
+from playwright.sync_api import expect, sync_playwright
+
+NETWORK = Path(__file__).resolve().parent
+
+
+def json_bytes(value):
+    return (json.dumps(value, ensure_ascii=False, separators=(",", ":")) + "\n").encode()
+
+
+def http_status(url):
+    try:
+        with urlopen(url, timeout=5) as response:
+            return response.status
+    except HTTPError as error:
+        return error.code
+
+
+def examples():
+    return json.loads((NETWORK / "reviewed-relationships.json").read_bytes())
+
+
+def test_graph(page, base):
+    errors = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    page.goto(base + "/")
+    expect(page.get_by_role("heading", name="Reviewed project relationships")).to_be_visible()
+    data = examples()
+    edges = data["relationships"]
+    projects = {project["id"]: project for project in data["projects"]}
+    arrows = page.locator(".arrow")
+    expect(arrows).to_have_count(len(edges))
+    for number, edge in enumerate(edges):
+        arrows.nth(number).press("Enter")
+        expect(page.locator("#evidence-heading")).to_be_focused()
+        expect(page.locator("#evidence h3")).to_have_text(
+            projects[edge["from"]]["title"] + " → " + projects[edge["to"]]["title"])
+        expect(page.locator("#evidence blockquote")).to_have_text(edge["quote"])
+        source = edge["source"]
+        url = source["url"] + (f"#page={source['page']}" if source["page"] else "")
+        expect(page.get_by_role("link", name="Open original record")).to_have_attribute("href", url)
+    page.reload()
+    expect(page.locator("#evidence blockquote")).to_have_text(edges[-1]["quote"])
+    page.locator("#project").select_option(edges[0]["from"])
+    expect(arrows).to_have_count(1)
+    page.go_back()
+    expect(arrows).to_have_count(len(edges))
+    page.locator("#lead-details summary").click()
+    expect(page.locator("#lead-list li")).to_have_count(13)
+    expect(page.locator("#lead")).to_contain_text("209 days")
+    expect(page.locator("#live")).to_contain_text("No verified shortlist")
+    assert page.evaluate("document.documentElement.scrollWidth === innerWidth")
+    assert not errors, errors
+
+
+def test_forecast(page, base, status):
+    attempt = {"state": "partial", "finished_at": "2026-11-20T22:47:39-05:00",
+               "gaps": [{"source": "MDOT", "reason": "Prior-notice audit pending"}]}
+    partial = {"latest_attempt": attempt, "issue": None, "pointer": None}
+    status.write_bytes(json_bytes(partial))
+    page.goto(base + "/forecast/")
+    expect(page.locator("#status")).to_contain_text("No verified forecast yet.")
+    expect(page.locator("#gaps")).to_contain_text("Prior-notice audit pending")
+    assert http_status(base + "/forecast/issue.json") == 404
+
+    issue = {"id": "synthetic-test-issue", "cutoff": "2026-11-01T09:00:00-05:00",
+             "cutoff_day": "2026-11-01", "window_start": "2026-11-02", "window_end": "2027-11-01",
+             "coverage": {"region": "Test fixture"}, "counts": {"quarantined": 4}, "changes": [],
+             "shortlist": [{"job": "111111", "county": "Test county", "scope": "Fixture project",
+                            "year": 2027, "score": 0, "supporting_evidence": []}]}
+    valid = {**partial, "issue": issue,
+             "pointer": {"id": issue["id"], "sha256": sha256(json_bytes(issue)).hexdigest()}}
+    status.write_bytes(json_bytes(valid))
+    page.reload()
+    expect(page.locator("#status")).to_contain_text("Stale forecast. Showing the last verified issue.")
+    expect(page.locator("#rows")).to_contain_text("Fixture project")
+    assert http_status(base + "/forecast/issue.json") == 200
+
+    valid["pointer"]["sha256"] = "0" * 64
+    status.write_bytes(json_bytes(valid))
+    page.reload()
+    expect(page.locator("#status")).to_have_text("Forecast status is unavailable.")
+    assert http_status(base + "/forecast/issue.json") == 503
+
+
+def main():
+    with TemporaryDirectory() as tmp:
+        status = Path(tmp) / "forecast-status.json"
+        env = {**os.environ, "PORT": "0", "BIND_HOST": "127.0.0.1", "FORECAST_STATUS_FILE": str(status)}
+        with subprocess.Popen(["node", str(NETWORK / "preview.mjs")], env=env, cwd=NETWORK,
+                              stdout=subprocess.PIPE, text=True) as server:
+            try:
+                line = server.stdout.readline().strip()
+                assert "listening on" in line, line
+                base = "http://" + line.rsplit(" ", 1)[-1]
+                assert http_status(base + "/healthz") == 200
+                with sync_playwright() as playwright:
+                    browser = playwright.chromium.launch()
+                    desktop = browser.new_page(viewport={"width": 1280, "height": 900})
+                    test_graph(desktop, base)
+                    mobile = browser.new_page(viewport={"width": 320, "height": 760}, has_touch=True, is_mobile=True)
+                    test_graph(mobile, base)
+                    desktop.goto(base + "/?year=2025&node=job%3A208609")
+                    expect(desktop.locator("#detail")).to_contain_text("208609")
+                    assert "/history/?year=2025&node=job%3A208609" in desktop.url
+                    test_forecast(desktop, base, status)
+                    browser.close()
+                print("Chromium desktop and 320px mobile, all source links, historical deep link, forecast fallback passed")
+            finally:
+                server.terminate()
+
+
+if __name__ == "__main__":
+    main()

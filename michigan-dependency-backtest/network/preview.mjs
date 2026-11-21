@@ -3,7 +3,16 @@ import { createServer } from "node:http";
 import { createHash } from "node:crypto";
 
 const assets = new Map([
-  ["/", ["index.html", "text/html"]],
+  ["/", ["graph.html", "text/html"]],
+  ["/history/", ["index.html", "text/html"]],
+  ["/history/style.css", ["style.css", "text/css"]],
+  ["/history/snapshots.js", ["snapshots.js", "text/javascript"]],
+  ["/history/view.js", ["view.js", "text/javascript"]],
+  ["/graph.css", ["graph.css", "text/css"]],
+  ["/graph.js", ["graph.js", "text/javascript"]],
+  ["/graph-data.mjs", ["graph-data.mjs", "text/javascript"]],
+  ["/reviewed-relationships.json", ["reviewed-relationships.json", "application/json"]],
+  ["/historical-lead.json", ["historical-lead.json", "application/json"]],
   ["/forecast/", ["forecast.html", "text/html"]],
   ["/public-projects/", ["public-projects.html", "text/html"]],
   ["/forecast.css", ["forecast.css", "text/css"]],
@@ -45,7 +54,16 @@ const server = createServer(async (request, response) => {
     response.writeHead(405, { Allow: "GET, HEAD" }).end();
     return;
   }
-  const path = request.url.split("?", 1)[0];
+  const requestPath = new URL(request.url, "http://localhost");
+  const path = requestPath.pathname;
+  if (path === "/" && (requestPath.searchParams.has("year") || requestPath.searchParams.has("node"))) {
+    response.writeHead(308, { Location: "/history/" + requestPath.search }).end();
+    return;
+  }
+  if (path === "/history") {
+    response.writeHead(308, { Location: "/history/" + requestPath.search }).end();
+    return;
+  }
   if (path === "/forecast") {
     response.writeHead(308, { Location: "/forecast/" }).end();
     return;

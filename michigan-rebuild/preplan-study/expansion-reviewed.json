@@ -1,0 +1,44 @@
+[
+  {
+    "id": "northville-downs-seven-mile-roundabout",
+    "scope": "Roundabout at Seven Mile Road and Sheldon Road / South Center Street, Northville, to mitigate projected traffic from The Downs redevelopment",
+    "jobs": ["219392", "220127"],
+    "signal": {
+      "day": "2022-11-21",
+      "url": "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_11895878/File/Services/Building%26Planning/Planning/Proposed%20Redevelopment%20Projects/The%20Downs%20%282021%29/CC%20meeting/Packet%20November%2021%2C%202022%20compressed%20%281%29.pdf",
+      "quote": "Options for traffic mitigation at 7-Mile & S. Center St., including roundabout.",
+      "basis": "September 15 response to questions on The Downs PUD, dated conservatively to the cover of the November 21 City Council public packet that contains it."
+    },
+    "plan": {
+      "day": "2023-07-17",
+      "url": "https://northvillemi.hosted.civiclive.com/government/mayor_and_council/city_council_recap",
+      "quote": "Council approved a contract for professional services with OHM Advisors to provide preliminary engineering and design work for a roundabout.",
+      "prior_checks": [
+        {
+          "day": "2022-11-21",
+          "url": "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_11895878/File/Services/Building%26Planning/Planning/Proposed%20Redevelopment%20Projects/The%20Downs%20%282021%29/CC%20meeting/Packet%20November%2021%2C%202022%20compressed%20%281%29.pdf",
+          "result": "The traffic study identifies a roundabout and a bridge-widening plus signal alternative. The development conditions propose a developer contribution but do not constitute funded authorization of the City's roundabout project."
+        },
+        {
+          "day": "2023-11-21",
+          "url": "https://ci.northville.mi.us/UserFiles/Servers/Server_11895878/File/Government/AgendasandMinutes/PlanningCommission/11-21%20PC%20APPROVED%20MINUTES_.pdf",
+          "result": "The Planning Commission confirms the July 2023 City Council roundabout approval and reports $2.1 million secured. The replay uses the earlier July design authorization as the end of the pre-plan window."
+        }
+      ]
+    },
+    "edge": {
+      "day": "2022-11-21",
+      "url": "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_11895878/File/Services/Building%26Planning/Planning/Proposed%20Redevelopment%20Projects/The%20Downs%20%282021%29/CC%20meeting/Packet%20November%2021%2C%202022%20compressed%20%281%29.pdf",
+      "quote": "Developer is responsible for making a contribution as determined by City Council for the roundabout",
+      "upstream": "Northville Downs mixed-use redevelopment",
+      "relation": 0
+    },
+    "outcome": {
+      "day": "2025-06-20",
+      "id": "82000-219392",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-07-11%2Fads.pdf",
+      "page": 52,
+      "basis": "Printed Date Advertised for both JobNet numbers in one contract."
+    }
+  }
+]

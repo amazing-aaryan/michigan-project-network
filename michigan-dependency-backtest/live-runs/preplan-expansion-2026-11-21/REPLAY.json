@@ -1,0 +1,3926 @@
+{
+  "background_projects": 563,
+  "bid_opening_metrics": {
+    "180": {
+      "flat_only": [],
+      "graph_only": [],
+      "hits": {
+        "flat": [
+          "grayling"
+        ],
+        "graph": [
+          "grayling"
+        ]
+      },
+      "median_lead_gain_days": -31,
+      "paired_lead_gain_days": {
+        "grayling": -31
+      },
+      "positive_edge_cases_with_preplan_window": [
+        "auburn-hills-palace-lapeer-m24",
+        "grayling"
+      ],
+      "rank_losses": 0,
+      "rank_ties": 1,
+      "rank_wins": 1,
+      "ranks_at_first_eligible_origin": {
+        "auburn-hills-palace-lapeer-m24": {
+          "flat": 43,
+          "graph": 43
+        },
+        "grayling": {
+          "flat": 35,
+          "graph": 27
+        }
+      },
+      "verified_bid_cases_with_preplan_window": [
+        "auburn-hills-palace-lapeer-m24",
+        "grayling"
+      ]
+    },
+    "365": {
+      "flat_only": [],
+      "graph_only": [],
+      "hits": {
+        "flat": [
+          "auburn-hills-palace-lapeer-m24",
+          "grayling"
+        ],
+        "graph": [
+          "auburn-hills-palace-lapeer-m24",
+          "grayling"
+        ]
+      },
+      "median_lead_gain_days": -15.5,
+      "paired_lead_gain_days": {
+        "auburn-hills-palace-lapeer-m24": 0,
+        "grayling": -31
+      },
+      "positive_edge_cases_with_preplan_window": [
+        "auburn-hills-palace-lapeer-m24",
+        "grayling"
+      ],
+      "rank_losses": 1,
+      "rank_ties": 0,
+      "rank_wins": 1,
+      "ranks_at_first_eligible_origin": {
+        "auburn-hills-palace-lapeer-m24": {
+          "flat": 1,
+          "graph": 5
+        },
+        "grayling": {
+          "flat": 40,
+          "graph": 30
+        }
+      },
+      "verified_bid_cases_with_preplan_window": [
+        "auburn-hills-palace-lapeer-m24",
+        "grayling"
+      ]
+    }
+  },
+  "bid_opening_results": {
+    "ann-arbor-sartorius-research-park-drive": {
+      "first_alerts": {
+        "180": {
+          "flat": null,
+          "graph": null
+        },
+        "365": {
+          "flat": null,
+          "graph": null
+        }
+      },
+      "scored_preplan_months": [
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 88,
+          "graph": 88,
+          "origin": "2021-11-30"
+        }
+      ],
+      "source_days_before_plan": 22
+    },
+    "auburn-hills-palace-lapeer-m24": {
+      "first_alerts": {
+        "180": {
+          "flat": null,
+          "graph": null
+        },
+        "365": {
+          "flat": "2023-08-31",
+          "graph": "2023-08-31"
+        }
+      },
+      "scored_preplan_months": [
+        {
+          "active_edge": true,
+          "counts_for_horizon": {
+            "180": false,
+            "365": true
+          },
+          "flat": 1,
+          "graph": 5,
+          "origin": "2023-08-31"
+        },
+        {
+          "active_edge": true,
+          "counts_for_horizon": {
+            "180": false,
+            "365": true
+          },
+          "flat": 1,
+          "graph": 5,
+          "origin": "2023-09-30"
+        },
+        {
+          "active_edge": true,
+          "counts_for_horizon": {
+            "180": false,
+            "365": true
+          },
+          "flat": 2,
+          "graph": 5,
+          "origin": "2023-10-31"
+        },
+        {
+          "active_edge": true,
+          "counts_for_horizon": {
+            "180": false,
+            "365": true
+          },
+          "flat": 2,
+          "graph": 5,
+          "origin": "2023-11-30"
+        },
+        {
+          "active_edge": true,
+          "counts_for_horizon": {
+            "180": false,
+            "365": true
+          },
+          "flat": 1,
+          "graph": 2,
+          "origin": "2023-12-31"
+        },
+        {
+          "active_edge": true,
+          "counts_for_horizon": {
+            "180": false,
+            "365": true
+          },
+          "flat": 43,
+          "graph": 43,
+          "origin": "2024-01-31"
+        },
+        {
+          "active_edge": true,
+          "counts_for_horizon": {
+            "180": true,
+            "365": true
+          },
+          "flat": 43,
+          "graph": 43,
+          "origin": "2024-02-29"
+        }
+      ],
+      "source_days_before_plan": 301
+    },
+    "bridgman-industrial-fabrication-willard-mathieu": {
+      "first_alerts": {
+        "180": {
+          "flat": null,
+          "graph": null
+        },
+        "365": {
+          "flat": null,
+          "graph": null
+        }
+      },
+      "scored_preplan_months": [],
+      "source_days_before_plan": null
+    },
+    "detroit-east-i94-drainage-tunnel": {
+      "first_alerts": {
+        "180": {
+          "flat": null,
+          "graph": null
+        },
+        "365": {
+          "flat": null,
+          "graph": null
+        }
+      },
+      "scored_preplan_months": [
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 6,
+          "graph": 13,
+          "origin": "2024-12-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 7,
+          "graph": 23,
+          "origin": "2025-01-31"
+        }
+      ],
+      "source_days_before_plan": 79
+    },
+    "grayling": {
+      "first_alerts": {
+        "180": {
+          "flat": "2024-11-30",
+          "graph": "2024-12-31"
+        },
+        "365": {
+          "flat": "2024-11-30",
+          "graph": "2024-12-31"
+        }
+      },
+      "scored_preplan_months": [
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": true
+          },
+          "flat": 40,
+          "graph": 30,
+          "origin": "2024-07-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": true
+          },
+          "flat": 37,
+          "graph": 29,
+          "origin": "2024-08-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": true,
+            "365": true
+          },
+          "flat": 35,
+          "graph": 27,
+          "origin": "2024-09-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": true,
+            "365": true
+          },
+          "flat": 9,
+          "graph": 17,
+          "origin": "2024-10-31"
+        },
+        {
+          "active_edge": true,
+          "counts_for_horizon": {
+            "180": true,
+            "365": true
+          },
+          "flat": 4,
+          "graph": 12,
+          "origin": "2024-11-30"
+        },
+        {
+          "active_edge": true,
+          "counts_for_horizon": {
+            "180": true,
+            "365": true
+          },
+          "flat": 4,
+          "graph": 4,
+          "origin": "2024-12-31"
+        }
+      ],
+      "source_days_before_plan": 196
+    },
+    "holland-lg-40th-waverly": {
+      "first_alerts": {
+        "180": {
+          "flat": null,
+          "graph": null
+        },
+        "365": {
+          "flat": null,
+          "graph": null
+        }
+      },
+      "scored_preplan_months": [],
+      "source_days_before_plan": null
+    },
+    "northville-downs-seven-mile-roundabout": {
+      "first_alerts": {
+        "180": {
+          "flat": null,
+          "graph": null
+        },
+        "365": {
+          "flat": null,
+          "graph": null
+        }
+      },
+      "scored_preplan_months": [
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 37,
+          "graph": 37,
+          "origin": "2022-11-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 58,
+          "graph": 58,
+          "origin": "2022-12-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 109,
+          "graph": 109,
+          "origin": "2023-01-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 107,
+          "graph": 107,
+          "origin": "2023-02-28"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 102,
+          "graph": 102,
+          "origin": "2023-03-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 101,
+          "graph": 101,
+          "origin": "2023-04-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 98,
+          "graph": 98,
+          "origin": "2023-05-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 94,
+          "graph": 94,
+          "origin": "2023-06-30"
+        }
+      ],
+      "source_days_before_plan": 238
+    },
+    "oakland-12-mile-beck-dixon": {
+      "first_alerts": {
+        "180": {
+          "flat": null,
+          "graph": null
+        },
+        "365": {
+          "flat": null,
+          "graph": null
+        }
+      },
+      "scored_preplan_months": [
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 118,
+          "graph": 118,
+          "origin": "2020-09-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 111,
+          "graph": 111,
+          "origin": "2020-10-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 114,
+          "graph": 114,
+          "origin": "2020-11-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 108,
+          "graph": 108,
+          "origin": "2020-12-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 144,
+          "graph": 144,
+          "origin": "2021-01-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 128,
+          "graph": 128,
+          "origin": "2021-02-28"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 116,
+          "graph": 116,
+          "origin": "2021-03-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 111,
+          "graph": 111,
+          "origin": "2021-04-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 107,
+          "graph": 107,
+          "origin": "2021-05-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 98,
+          "graph": 98,
+          "origin": "2021-06-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 95,
+          "graph": 95,
+          "origin": "2021-07-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 94,
+          "graph": 94,
+          "origin": "2021-08-31"
+        }
+      ],
+      "source_days_before_plan": 374
+    },
+    "sawyer-superior-extrusion-11th-street-relocation": {
+      "first_alerts": {
+        "180": {
+          "flat": null,
+          "graph": null
+        },
+        "365": {
+          "flat": null,
+          "graph": null
+        }
+      },
+      "scored_preplan_months": [],
+      "source_days_before_plan": null
+    },
+    "st-clair-marine-city-marsh-roundabout": {
+      "first_alerts": {
+        "180": {
+          "flat": null,
+          "graph": null
+        },
+        "365": {
+          "flat": null,
+          "graph": null
+        }
+      },
+      "scored_preplan_months": [
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 38,
+          "graph": 38,
+          "origin": "2022-11-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 59,
+          "graph": 59,
+          "origin": "2022-12-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 112,
+          "graph": 112,
+          "origin": "2023-01-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 110,
+          "graph": 110,
+          "origin": "2023-02-28"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 104,
+          "graph": 104,
+          "origin": "2023-03-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 102,
+          "graph": 102,
+          "origin": "2023-04-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 99,
+          "graph": 99,
+          "origin": "2023-05-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 95,
+          "graph": 95,
+          "origin": "2023-06-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 12,
+          "graph": 97,
+          "origin": "2023-07-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 14,
+          "graph": 94,
+          "origin": "2023-08-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 13,
+          "graph": 94,
+          "origin": "2023-09-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 8,
+          "graph": 89,
+          "origin": "2023-10-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 7,
+          "graph": 88,
+          "origin": "2023-11-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 3,
+          "graph": 99,
+          "origin": "2023-12-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 42,
+          "graph": 41,
+          "origin": "2024-01-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 42,
+          "graph": 41,
+          "origin": "2024-02-29"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 40,
+          "graph": 39,
+          "origin": "2024-03-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 40,
+          "graph": 35,
+          "origin": "2024-04-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 39,
+          "graph": 34,
+          "origin": "2024-05-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 39,
+          "graph": 34,
+          "origin": "2024-06-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 38,
+          "graph": 28,
+          "origin": "2024-07-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 35,
+          "graph": 26,
+          "origin": "2024-08-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 33,
+          "graph": 25,
+          "origin": "2024-09-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 4,
+          "graph": 13,
+          "origin": "2024-10-31"
+        }
+      ],
+      "source_days_before_plan": 840
+    },
+    "wayne-redford-truck-stop-ev-hub": {
+      "first_alerts": {
+        "180": {
+          "flat": null,
+          "graph": null
+        },
+        "365": {
+          "flat": null,
+          "graph": null
+        }
+      },
+      "scored_preplan_months": [
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 72,
+          "graph": 72,
+          "origin": "2023-06-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 14,
+          "graph": 94,
+          "origin": "2023-07-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 16,
+          "graph": 91,
+          "origin": "2023-08-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 14,
+          "graph": 91,
+          "origin": "2023-09-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 13,
+          "graph": 79,
+          "origin": "2023-10-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 11,
+          "graph": 77,
+          "origin": "2023-11-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 7,
+          "graph": 82,
+          "origin": "2023-12-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 41,
+          "graph": 36,
+          "origin": "2024-01-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 41,
+          "graph": 36,
+          "origin": "2024-02-29"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 39,
+          "graph": 34,
+          "origin": "2024-03-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 39,
+          "graph": 34,
+          "origin": "2024-04-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 38,
+          "graph": 33,
+          "origin": "2024-05-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 38,
+          "graph": 33,
+          "origin": "2024-06-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 39,
+          "graph": 29,
+          "origin": "2024-07-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 36,
+          "graph": 28,
+          "origin": "2024-08-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 34,
+          "graph": 26,
+          "origin": "2024-09-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 5,
+          "graph": 15,
+          "origin": "2024-10-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 5,
+          "graph": 15,
+          "origin": "2024-11-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 5,
+          "graph": 12,
+          "origin": "2024-12-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 5,
+          "graph": 22,
+          "origin": "2025-01-31"
+        }
+      ],
+      "source_days_before_plan": 611
+    }
+  },
+  "cases": {
+    "ann-arbor-sartorius-research-park-drive": {
+      "edge": {
+        "basis": "September 28 public news links resurfacing to the facility. The November 15 resolution supplies the exact street name; the graph receives the combined evidence on November 15.",
+        "day": "2021-11-15",
+        "quote": "To support the project, the city of Ann Arbor plans to submit an application",
+        "relation": 0,
+        "upstream": "Sartorius BioAnalytical Instruments Center of Excellence facility at 3874 Research Park Drive",
+        "url": "https://annarborusa.org/news/sartorius-bioanalytical-instruments-to-construct-a-center-of-excellence-facility-in-ann-arbor/"
+      },
+      "id": "ann-arbor-sartorius-research-park-drive",
+      "jobs": [
+        "RFP 23-10",
+        "City project 2022-035",
+        "CIP TR-SC-22-35",
+        "MDOT TEDF Category A application 1408",
+        "Research Park Drive Resurfacing Project"
+      ],
+      "opening": {
+        "basis": "City reports five construction proposals received on this date. Original publication date unknown.",
+        "day": "2023-03-21",
+        "id": "Ann Arbor RFP 23-10",
+        "url": "https://a2gov.legistar.com/LegislationDetail.aspx?GUID=4D4CB075-A07A-49E1-B63B-33A86C19C71B&ID=6175864&Options=&Search="
+      },
+      "outcome": null,
+      "plan": {
+        "day": "2021-12-07",
+        "prior_checks": [
+          {
+            "day": "2021-01-05",
+            "result": "FY 2022-2027 CIP hearing record predates the signal. Its indexed record has no Research Park Drive or Sartorius match. The attached hearing document was not retrievable through the current Legistar link, so this is a bounded search check, not proof that all text in every earlier version was absent.",
+            "url": "https://a2gov.legistar.com/LegislationDetail.aspx?GUID=69FED11C-C5C7-45C9-96AD-276AD829EB2C&ID=4740024&Options=&Search="
+          },
+          {
+            "day": "2021-12-07",
+            "result": "The FY 2023-2028 CIP later confirms project TR-SC-22-35, Research Park Drive Resurfacing. This budget book is a May 16, 2022 adopted budget and confirms the project identity, while the City Planning Commission record dates the plan adoption to Dec. 7, 2021.",
+            "url": "https://www.a2gov.org/media/o4vouf2j/budget-book-for-web-fy23.pdf"
+          }
+        ],
+        "quote": "Fiscal Year 2023-2028 Capital Improvements Plan (CIP) ... Upon adoption by the City Planning Commission, the Capital Improvements Plan (CIP) becomes a supporting document for the City's master plan.",
+        "url": "https://a2gov.legistar.com/LegislationDetail.aspx?G=505481FE-B2ED-4B34-9A92-FDB26536D1E1&GUID=D9EC38D0-9CAC-4D8F-B8E8-A5554F29A571&ID=5345350&Options=&Search="
+      },
+      "scope": "Resurface Research Park Drive to support the planned Sartorius facility",
+      "signal": {
+        "day": "2021-11-15",
+        "quote": "Resolution of Support for a Transportation Economic Development Funds Category A Grant for Research Park Drive",
+        "url": "https://webapi.legistar.com/v1/a2gov/matters/28776"
+      }
+    },
+    "auburn-hills-palace-lapeer-m24": {
+      "early_cutoff": {
+        "day": "2024-03-01",
+        "quote": "MDOT\u2019s infrastructure grant for the new Auburn Hills supplier logistics center",
+        "url": "https://oaklandcounty115.com/2024/03/01/grant-to-help-roads-near-former-palace-of-auburn-hills-site-development-in-progress/"
+      },
+      "edge": {
+        "day": "2023-08-21",
+        "page": 8,
+        "quote": "Lapeer Road crossovers will need to be reconstructed to accommodate heavy truck traffic at the new facility",
+        "relation": 0,
+        "upstream": "Former Palace site supplier logistics facility serving GM Orion Assembly",
+        "url": "https://www.auburnhills.org/wp-content/uploads/2025/02/cou-regmin-08212023.pdf"
+      },
+      "id": "auburn-hills-palace-lapeer-m24",
+      "jobs": [
+        "220938",
+        "24-5229",
+        "0120-24-0280"
+      ],
+      "opening": {
+        "basis": "City's item 9C and tender tabulation record six sealed bids received. JobNet 220938, OHM 0120-24-0280. Original advertisement date unknown.",
+        "day": "2024-08-08",
+        "id": "24-5229",
+        "url": "https://cms3.revize.com/revize/auburnhillsmi/City%20Council%20Agendas%20%26%20Minutes/Agenda%20Packets/2024/cou-packet-08262024.pdf"
+      },
+      "outcome": null,
+      "plan": {
+        "day": "2024-06-17",
+        "page": 8,
+        "prior_checks": [
+          {
+            "day": "2023-01-01",
+            "result": "No M-24 Lapeer Road crossover construction entry identified in adopted 2023 local budget; the separate 2023 Harmon Road contract terminates at M-24.",
+            "url": "https://www.auburnhills.org/wp-content/uploads/2025/02/2023-Adopted-Budget-Book.pdf"
+          },
+          {
+            "day": "2024-01-01",
+            "result": "No exact project in the adopted 2024 budget Major Roads schedule.",
+            "url": "https://cms3.revize.com/revize/auburnhillsmi/departments/finance_department/docs/2024%20Adopted%20Budget%20Book.pdf"
+          }
+        ],
+        "quote": "Contract No. 24-5229, Control Section EDA 63112, Job Number 220938CON With Location M-24 ... Is hereby accepted.",
+        "url": "https://www.auburnhills.org/wp-content/uploads/2025/02/cou-regmin-06172024.pdf"
+      },
+      "scope": "Reconstruct M-24 Lapeer Road crossovers serving the former Palace property in Auburn Hills",
+      "signal": {
+        "day": "2023-08-21",
+        "page": 2,
+        "quote": "Transportation Economic Development Fund (TEDF) Category A Funding for Lapeer Road Improvements",
+        "url": "https://www.auburnhills.org/wp-content/uploads/2025/02/cou-regmin-08212023.pdf"
+      }
+    },
+    "bridgman-industrial-fabrication-willard-mathieu": {
+      "edge": {
+        "day": "2025-10-20",
+        "quote": "in furtherance of expansion project of Industrial Fabrication",
+        "relation": 0,
+        "upstream": "Industrial Fabrication expansion in Bridgman",
+        "url": "https://bridgman.org/DocumentCenter/View/2786/10202025-CIA-Packet"
+      },
+      "id": "bridgman-industrial-fabrication-willard-mathieu",
+      "jobs": [],
+      "outcome": null,
+      "plan": null,
+      "scope": "Reconstruct Willard and Mathieu streets for Industrial Fabrication expansion",
+      "signal": {
+        "day": "2025-10-20",
+        "quote": "Submitted grant application to Michigan Department of Transportation TEDF program for road reconstruction of Willard and Mathieu streets in furtherance of expansion project of Industrial Fabrication",
+        "url": "https://bridgman.org/DocumentCenter/View/2786/10202025-CIA-Packet"
+      }
+    },
+    "detroit-east-i94-drainage-tunnel": {
+      "edge": null,
+      "id": "detroit-east-i94-drainage-tunnel",
+      "jobs": [
+        "222848"
+      ],
+      "outcome": null,
+      "plan": {
+        "day": "2025-02-28",
+        "prior_checks": [
+          {
+            "day": "2024-12-06",
+            "result": "The December amendment did not add the exact tunnel construction JobNet. MDOT's Dec. 9 public newsletter assigned the proposed tunnel to Package 1 but does not establish an earlier separate approved construction row.",
+            "url": "https://www.semcog.org/wp-content/uploads/2025/08/Amendment24-5PACKAGE.pdf"
+          }
+        ],
+        "quote": "222848: Drainage tunnel construction - I-94 Modernization; CON; Add.",
+        "url": "https://www.semcog.org/wp-content/uploads/2025/08/Amendment25-1Combined.pdf"
+      },
+      "scope": "Proposed east-side I-94 drainage tunnel in Detroit",
+      "signal": {
+        "day": "2024-12-11",
+        "quote": "proposing a drainage tunnel on Detroit's east side right under I-94",
+        "url": "https://www.wxyz.com/news/mdot-looking-to-reduce-flooding-on-i-94-with-new-technology"
+      }
+    },
+    "grayling": {
+      "early_cutoff": {
+        "basis": "January 23 public meeting report reproduced in the February packet. Ends replay conservatively before the formal January 28 MSF approval.",
+        "day": "2025-01-23",
+        "quote": "The Industrial Drive project has been awarded a $2.8 million dollar grant",
+        "url": "https://www.crawfordco.org/wp-content/uploads/2025/02/BOC-meeting-packet-02132025.pdf"
+      },
+      "edge": {
+        "basis": "October 24 meeting minutes reproduced in the November 21 public packet. Use the packet date so the text is not assumed available on the meeting date.",
+        "day": "2024-11-21",
+        "quote": "The Road Commission submitted a grant from MEDC for economic development of Industrial Drive for the SAAB plant.",
+        "relation": 0,
+        "upstream": "Saab Grayling facility",
+        "url": "https://www.crawfordco.org/wp-content/uploads/2024/11/BOC-meeting-packet-11212024.pdf"
+      },
+      "id": "grayling",
+      "jobs": [
+        "7713-24-0050"
+      ],
+      "opening": {
+        "basis": "County bid tabulation dated March 27 confirms actual bids; Feb. 13 Board packet specifies opening on March 27.",
+        "day": "2025-03-27",
+        "id": "crawford:industrial-drive-2025",
+        "url": "https://crawford-crc.com/wp-content/uploads/2025/02/Industrial-Drive_Bid-Tabulation.pdf"
+      },
+      "outcome": {
+        "basis": "The original ad is labeled 'Industrial Drive advertisement to Bid 2-4-2025' on the official county bid index. The DOC endpoint did not yield its bytes or an exact first online posting timestamp.",
+        "day": "2025-02-04",
+        "id": "crawford:industrial-drive-2025",
+        "url": "https://crawford-crc.com/2025/02/12/seasonal-bid/"
+      },
+      "plan": {
+        "day": "2025-01-28",
+        "prior_checks": [
+          {
+            "day": "2024-09-24",
+            "result": "Prior MSF approval funds the private facility. The packet does not name Industrial Drive or approve the road-construction grant.",
+            "url": "https://www.michiganbusiness.org/4a7c94/globalassets/documents/msf-board/msf-board-packets/september-2024-msf-board-packet_web-upload.pdf"
+          },
+          {
+            "day": "2021-10-01",
+            "result": "Earlier Industrial Drive contract 20000-203647 is for a 4.75-mile shared-use path, a separate scope.",
+            "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2021-10-01%2Fresultar.pdf"
+          },
+          {
+            "day": "2024-03-12",
+            "result": "Indexed 2023\u201324 adopted county road commission budget had no Industrial Drive match. The older DNR right of way is a separate land action. Several 2024 Road Commission minutes downloads returned HTTP 406, so earlier formal commitment remains bounded by the checked sources.",
+            "url": "https://crawford-crc.com/wp-content/uploads/2024/03/doc13634220240312121529.pdf"
+          }
+        ],
+        "quote": "will continue to advance in part through MSF approval of a $2.8 million Build Ready Site Program grant",
+        "url": "https://www.michiganbusiness.org/press-releases/2025/01/700-new-jobs-in-health-care-mobility/"
+      },
+      "scope": "Proposed Industrial Drive extension to 4 Mile Road in Grayling",
+      "signal": {
+        "day": "2024-07-16",
+        "page": 2,
+        "quote": "the possibility to expand Industrial Drive to 4 Mile Rd.",
+        "url": "https://www.cityofgrayling.org/downloads/071624_planning_minutes.pdf"
+      }
+    },
+    "holland-lg-40th-waverly": {
+      "edge": {
+        "day": "2024-04-08",
+        "page": 7,
+        "quote": "A grant application to the Michigan Department of Transportation (MDOT) has been submitted to assist in road improvements surrounding LG's campus. LG will pay all costs associated with the improvements including the required 20% local match and all costs not covered by a State grant.",
+        "relation": 0,
+        "upstream": "LG Energy Solution Michigan proposed Phase III facility expansion in Holland",
+        "url": "https://hollandbpw.com/en/docs/publications-and-financials/board-meeting-minutes/505-2024-04-08-minutes/file"
+      },
+      "id": "holland-lg-40th-waverly",
+      "jobs": [],
+      "outcome": {
+        "basis": "City advertisement published 696 days after the Apr. 8 HBPW Board approval; the related agreement is documented as dated Apr. 17. Feb. 2026 HBPW minutes later link 40th Street work to the agreement. Outside 180-day horizon.",
+        "day": "2026-03-05",
+        "id": "Holland City bid 203; no MDOT JobNet ID located",
+        "url": "https://www.cityofholland.com/bids.aspx?bidid=203"
+      },
+      "plan": null,
+      "scope": "Road improvements around LG's campus in Holland",
+      "signal": {
+        "day": "2024-04-08",
+        "page": 7,
+        "quote": "A grant application to the Michigan Department of Transportation (MDOT) has been submitted to assist in road improvements surrounding LG's campus. LG will pay all costs associated with the improvements including the required 20% local match and all costs not covered by a State grant.",
+        "url": "https://hollandbpw.com/en/docs/publications-and-financials/board-meeting-minutes/505-2024-04-08-minutes/file"
+      }
+    },
+    "northville-downs-seven-mile-roundabout": {
+      "edge": {
+        "day": "2022-11-21",
+        "quote": "Developer is responsible for making a contribution as determined by City Council for the roundabout",
+        "relation": 0,
+        "upstream": "Northville Downs mixed-use redevelopment",
+        "url": "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_11895878/File/Services/Building%26Planning/Planning/Proposed%20Redevelopment%20Projects/The%20Downs%20%282021%29/CC%20meeting/Packet%20November%2021%2C%202022%20compressed%20%281%29.pdf"
+      },
+      "id": "northville-downs-seven-mile-roundabout",
+      "jobs": [
+        "219392",
+        "220127"
+      ],
+      "outcome": {
+        "basis": "Printed Date Advertised for both JobNet numbers in one contract.",
+        "day": "2025-06-20",
+        "id": "82000-219392",
+        "page": 52,
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-07-11%2Fads.pdf"
+      },
+      "plan": {
+        "day": "2023-07-17",
+        "prior_checks": [
+          {
+            "day": "2022-11-21",
+            "result": "The traffic study identifies a roundabout and a bridge-widening plus signal alternative. The development conditions propose a developer contribution but do not constitute funded authorization of the City's roundabout project.",
+            "url": "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_11895878/File/Services/Building%26Planning/Planning/Proposed%20Redevelopment%20Projects/The%20Downs%20%282021%29/CC%20meeting/Packet%20November%2021%2C%202022%20compressed%20%281%29.pdf"
+          },
+          {
+            "day": "2023-11-21",
+            "result": "The Planning Commission confirms the July 2023 City Council roundabout approval and reports $2.1 million secured. The replay uses the earlier July design authorization as the end of the pre-plan window.",
+            "url": "https://ci.northville.mi.us/UserFiles/Servers/Server_11895878/File/Government/AgendasandMinutes/PlanningCommission/11-21%20PC%20APPROVED%20MINUTES_.pdf"
+          }
+        ],
+        "quote": "Council approved a contract for professional services with OHM Advisors to provide preliminary engineering and design work for a roundabout.",
+        "url": "https://northvillemi.hosted.civiclive.com/government/mayor_and_council/city_council_recap"
+      },
+      "scope": "Roundabout at Seven Mile Road and Sheldon Road / South Center Street, Northville, to mitigate projected traffic from The Downs redevelopment",
+      "signal": {
+        "basis": "September 15 response to questions on The Downs PUD, dated conservatively to the cover of the November 21 City Council public packet that contains it.",
+        "day": "2022-11-21",
+        "quote": "Options for traffic mitigation at 7-Mile & S. Center St., including roundabout.",
+        "url": "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_11895878/File/Services/Building%26Planning/Planning/Proposed%20Redevelopment%20Projects/The%20Downs%20%282021%29/CC%20meeting/Packet%20November%2021%2C%202022%20compressed%20%281%29.pdf"
+      }
+    },
+    "oakland-12-mile-beck-dixon": {
+      "edge": null,
+      "id": "oakland-12-mile-beck-dixon",
+      "jobs": [
+        "211347",
+        "50631"
+      ],
+      "outcome": null,
+      "plan": {
+        "day": "2021-09-23",
+        "prior_checks": [
+          {
+            "day": "2020-09-24",
+            "result": "Reviewed the archived FY2020/21 adopted RCOC budget/Road Improvement Program project schedules. No exact 12 Mile Road, Beck-to-Dixon, or JobNet 211347/Project 50631 match found. Earlier version did contain other named safety-widening projects; searched coverage is this edition's project tables, not all RCOC records.",
+            "url": "https://rcocweb.org/DocumentCenter/View/8163/2020-21-Budget---As-Adopted"
+          }
+        ],
+        "quote": "12 Mile | Beck to Dixon | Novi | ROW | 2,400,000 [federal/state], 300,000 local, 300,000 RCOC; total 3,000,000. Board adopted 2021/22 budget September 23, 2021.",
+        "url": "https://www.rcocweb.org/Archive/ViewFile/Item/107"
+      },
+      "scope": "Proposed 12 Mile Road right-of-way phase from Beck Road to Dixon Road, Novi/Wixom",
+      "signal": {
+        "day": "2020-09-14",
+        "page": 3,
+        "quote": "12 Mile Road from Beck Road to Dixon Road. Request to add new right-of-way project in 2022.",
+        "url": "https://www.rcocweb.org/DocumentCenter/View/8495/FAC-Meeting-Minutes-9-14-2020"
+      }
+    },
+    "sawyer-superior-extrusion-11th-street-relocation": {
+      "edge": {
+        "day": "2021-02-16",
+        "quote": "the proposed expansion ... will create the need to relocate K.I. Sawyer Airports 11th Street access to an alternate entrance",
+        "relation": 0,
+        "upstream": "Superior Extrusion expansion at K.I. Sawyer Airport, Forsyth Township",
+        "url": "https://cms4files.revize.com/marquettemi/county_government/board_of_commissioners/docs/Packets/2021/PacketFebruary162021.pdf"
+      },
+      "id": "sawyer-superior-extrusion-11th-street-relocation",
+      "jobs": [],
+      "outcome": null,
+      "plan": null,
+      "scope": "Relocate K.I. Sawyer Airport 11th Street access for Superior Extrusion expansion",
+      "signal": {
+        "day": "2021-02-16",
+        "quote": "the proposed expansion ... will create the need to relocate K.I. Sawyer Airports 11th Street access to an alternate entrance",
+        "url": "https://cms4files.revize.com/marquettemi/county_government/board_of_commissioners/docs/Packets/2021/PacketFebruary162021.pdf"
+      }
+    },
+    "st-clair-marine-city-marsh-roundabout": {
+      "edge": null,
+      "id": "st-clair-marine-city-marsh-roundabout",
+      "jobs": [
+        "222066"
+      ],
+      "outcome": null,
+      "plan": {
+        "day": "2025-02-28",
+        "prior_checks": [
+          {
+            "day": "2024-12-06",
+            "result": "No exact 222066 construction addition in prior amendment. County corridor study first records a recommendation; the February 2025 action expressly adds the funded construction phase.",
+            "url": "https://www.semcog.org/wp-content/uploads/2025/08/Amendment24-5PACKAGE.pdf"
+          }
+        ],
+        "quote": "222066: Marine City Highway at Marsh Road; Construct roundabout; CON; Add.",
+        "url": "https://www.semcog.org/wp-content/uploads/2025/08/Amendment25-1Combined.pdf"
+      },
+      "scope": "Proposed Marine City Highway roundabout at Marsh Road in St. Clair County",
+      "signal": {
+        "day": "2022-11-11",
+        "quote": "they recommended a roundabout at Marsh Road",
+        "url": "https://www.yahoo.com/news/st-clair-county-unveils-early-182211616.html"
+      }
+    },
+    "wayne-redford-truck-stop-ev-hub": {
+      "edge": null,
+      "id": "wayne-redford-truck-stop-ev-hub",
+      "jobs": [
+        "220157"
+      ],
+      "outcome": null,
+      "plan": {
+        "day": "2025-02-28",
+        "prior_checks": [
+          {
+            "day": "2024-12-06",
+            "result": "Searched the prior FY2023-2026 full TIP amendment 24-5 package, including its complete amendment change table (27 revised phases); neither JobNet 220157 nor Truck Stop of the Future appears. This establishes no match in that amendment's covered phase changes, not absence from every earlier base TIP list or administrative modification.",
+            "url": "https://www.semcog.org/wp-content/uploads/2025/08/Amendment24-5PACKAGE.pdf"
+          }
+        ],
+        "quote": "Job# 220157; Wayne; MDOT; US-24 N; NE Quadrant of US-24/I-96, Redford Twp; Mobility Hub: Truck Stop of the Future - EV Charging; phases added for FY2025 construction and preliminary engineering.",
+        "url": "https://www.semcog.org/wp-content/uploads/2025/08/Amendment25-1Combined.pdf"
+      },
+      "scope": "Truck Stop of the Future Initiative EV charging hub, northeast quadrant of US-24/I-96, Redford Township, Wayne County",
+      "signal": {
+        "day": "2023-06-28",
+        "quote": "TRUCK STOP OF THE FUTURE INITIATIVE ... WAYNE COUNTY, MI ... RAISE GRANT FUNDING: $8,500,000. Project Description: The project will construct electric vehicle charging infrastructure in Redford, Michigan for vehicle classes 1 to 8.",
+        "url": "https://www.transportation.gov/sites/dot.gov/files/2023-06/RAISE%202023%20Fact%20Sheets_0.pdf"
+      }
+    }
+  },
+  "epochs": 25,
+  "folds": {
+    "2020-06-30": {
+      "fit": true,
+      "origins": [
+        "2020-09-30"
+      ],
+      "trained_relations": [],
+      "training_positive_contracts": 71,
+      "training_positive_edge_projects": []
+    },
+    "2020-09-30": {
+      "fit": true,
+      "origins": [
+        "2020-10-31",
+        "2020-11-30",
+        "2020-12-31"
+      ],
+      "trained_relations": [],
+      "training_positive_contracts": 90,
+      "training_positive_edge_projects": []
+    },
+    "2020-12-31": {
+      "fit": true,
+      "origins": [
+        "2021-01-31",
+        "2021-02-28",
+        "2021-03-31"
+      ],
+      "trained_relations": [],
+      "training_positive_contracts": 111,
+      "training_positive_edge_projects": []
+    },
+    "2021-03-31": {
+      "fit": true,
+      "origins": [
+        "2021-04-30",
+        "2021-05-31",
+        "2021-06-30"
+      ],
+      "trained_relations": [],
+      "training_positive_contracts": 148,
+      "training_positive_edge_projects": []
+    },
+    "2021-06-30": {
+      "fit": true,
+      "origins": [
+        "2021-07-31",
+        "2021-08-31"
+      ],
+      "trained_relations": [],
+      "training_positive_contracts": 165,
+      "training_positive_edge_projects": []
+    },
+    "2021-09-30": {
+      "fit": true,
+      "origins": [
+        "2021-11-30"
+      ],
+      "trained_relations": [],
+      "training_positive_contracts": 169,
+      "training_positive_edge_projects": []
+    },
+    "2022-09-30": {
+      "fit": true,
+      "origins": [
+        "2022-11-30",
+        "2022-12-31"
+      ],
+      "trained_relations": [],
+      "training_positive_contracts": 214,
+      "training_positive_edge_projects": []
+    },
+    "2022-12-31": {
+      "fit": true,
+      "origins": [
+        "2023-01-31",
+        "2023-02-28",
+        "2023-03-31"
+      ],
+      "trained_relations": [],
+      "training_positive_contracts": 217,
+      "training_positive_edge_projects": []
+    },
+    "2023-03-31": {
+      "fit": true,
+      "origins": [
+        "2023-04-30",
+        "2023-05-31",
+        "2023-06-30"
+      ],
+      "trained_relations": [],
+      "training_positive_contracts": 228,
+      "training_positive_edge_projects": []
+    },
+    "2023-06-30": {
+      "fit": true,
+      "origins": [
+        "2023-07-31",
+        "2023-08-31",
+        "2023-09-30"
+      ],
+      "trained_relations": [
+        0
+      ],
+      "training_positive_contracts": 244,
+      "training_positive_edge_projects": [
+        "haggerty"
+      ]
+    },
+    "2023-09-30": {
+      "fit": true,
+      "origins": [
+        "2023-10-31",
+        "2023-11-30",
+        "2023-12-31"
+      ],
+      "trained_relations": [
+        0
+      ],
+      "training_positive_contracts": 255,
+      "training_positive_edge_projects": [
+        "haggerty"
+      ]
+    },
+    "2023-12-31": {
+      "fit": true,
+      "origins": [
+        "2024-01-31",
+        "2024-02-29",
+        "2024-03-31"
+      ],
+      "trained_relations": [
+        0
+      ],
+      "training_positive_contracts": 264,
+      "training_positive_edge_projects": [
+        "haggerty",
+        "orion"
+      ]
+    },
+    "2024-03-31": {
+      "fit": true,
+      "origins": [
+        "2024-04-30",
+        "2024-05-31",
+        "2024-06-30"
+      ],
+      "trained_relations": [
+        0
+      ],
+      "training_positive_contracts": 266,
+      "training_positive_edge_projects": [
+        "haggerty",
+        "orion",
+        "sault"
+      ]
+    },
+    "2024-06-30": {
+      "fit": true,
+      "origins": [
+        "2024-07-31",
+        "2024-08-31",
+        "2024-09-30"
+      ],
+      "trained_relations": [
+        0
+      ],
+      "training_positive_contracts": 268,
+      "training_positive_edge_projects": [
+        "haggerty",
+        "orion",
+        "sault"
+      ]
+    },
+    "2024-09-30": {
+      "fit": true,
+      "origins": [
+        "2024-10-31",
+        "2024-11-30",
+        "2024-12-31"
+      ],
+      "trained_relations": [
+        0
+      ],
+      "training_positive_contracts": 272,
+      "training_positive_edge_projects": [
+        "haggerty",
+        "orion",
+        "sault"
+      ]
+    },
+    "2024-12-31": {
+      "fit": true,
+      "origins": [
+        "2025-01-31"
+      ],
+      "trained_relations": [
+        0
+      ],
+      "training_positive_contracts": 276,
+      "training_positive_edge_projects": [
+        "haggerty",
+        "orion",
+        "sault"
+      ]
+    }
+  },
+  "horizon_days": [
+    180,
+    365
+  ],
+  "kind": "retrospective_reviewed_project_holdout",
+  "metrics": {
+    "180": {
+      "flat_only": [],
+      "graph_only": [],
+      "hits": {
+        "flat": [
+          "grayling"
+        ],
+        "graph": [
+          "grayling"
+        ]
+      },
+      "median_lead_gain_days": -31,
+      "paired_lead_gain_days": {
+        "grayling": -31
+      },
+      "positive_edge_cases_with_preplan_window": [
+        "grayling"
+      ],
+      "rank_losses": 0,
+      "rank_ties": 0,
+      "rank_wins": 1,
+      "ranks_at_first_eligible_origin": {
+        "grayling": {
+          "flat": 37,
+          "graph": 29
+        }
+      },
+      "verified_bid_cases_with_preplan_window": [
+        "grayling"
+      ]
+    },
+    "365": {
+      "flat_only": [],
+      "graph_only": [],
+      "hits": {
+        "flat": [
+          "grayling"
+        ],
+        "graph": [
+          "grayling"
+        ]
+      },
+      "median_lead_gain_days": -31,
+      "paired_lead_gain_days": {
+        "grayling": -31
+      },
+      "positive_edge_cases_with_preplan_window": [
+        "grayling"
+      ],
+      "rank_losses": 0,
+      "rank_ties": 0,
+      "rank_wins": 1,
+      "ranks_at_first_eligible_origin": {
+        "grayling": {
+          "flat": 40,
+          "graph": 30
+        }
+      },
+      "verified_bid_cases_with_preplan_window": [
+        "grayling"
+      ]
+    }
+  },
+  "outcome_through": "2026-06-30",
+  "pins": {
+    "ADS-CUTOFF.json": "54b1eb06914112cc06d4b79b3bbe0a8623bfbb061ed03f6d7bb5329f68393f09",
+    "SIX-YEAR-LOCK.json": "69cf0c736b0ec15d001e4b2c88f7805d786ceb3d773a4e70ab804ade7e7adfbb",
+    "archive.py": "5fdd0d1988d1d9d61b003d2e3ecef7d5843b5e5d655b2626f6d2a9e339234d55",
+    "cases.json": "eb42cbb13aa066a073a6ff951e7d4a3af238a087fb7106182f2944aa4ce01754",
+    "cohort.json": "09e7986f2b9ec40c1ee6a4b6378128bf6515f6be8019de4ed899829ab32424c0",
+    "dependency_replay.py": "033c093375e49e21f65a5cc09f185f5056b64f930a00bb05a0106b910d2a725c",
+    "expansion-reviewed.json": "a1eab37bd860d6b774547949194f35b38e4389112c7df1c2ad12fdd518d77ac4",
+    "graph_model.py": "3f13e286ac7a65c4372868363b66e333602313ddd0b7d06b608120be8df4b589",
+    "mdot-index.capture": "c8073ac84961b59f664984c4fe4edcc2372203ab96041af3bf83ace501499f50",
+    "preplan_replay.py": "833acbd85f0319202f214b197033e57d97012026d894d6d1ae5b5d077674983c"
+  },
+  "purged_training_keys": [
+    "220127",
+    "grayling"
+  ],
+  "rankings": {
+    "2020-09-30": {
+      "active_heldout_edges": [],
+      "queues": {
+        "flat": [
+          "113553",
+          "113126",
+          "133062",
+          "202519",
+          "202415"
+        ],
+        "graph": [
+          "113553",
+          "113126",
+          "133062",
+          "202519",
+          "202415"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "oakland-12-mile-beck-dixon": 118
+        },
+        "graph": {
+          "oakland-12-mile-beck-dixon": 118
+        }
+      }
+    },
+    "2020-10-31": {
+      "active_heldout_edges": [],
+      "queues": {
+        "flat": [
+          "133062",
+          "202415",
+          "200216",
+          "200217",
+          "126916"
+        ],
+        "graph": [
+          "133062",
+          "202415",
+          "200216",
+          "200217",
+          "126916"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "oakland-12-mile-beck-dixon": 111
+        },
+        "graph": {
+          "oakland-12-mile-beck-dixon": 111
+        }
+      }
+    },
+    "2020-11-30": {
+      "active_heldout_edges": [],
+      "queues": {
+        "flat": [
+          "133062",
+          "202415",
+          "200216",
+          "200217",
+          "126916"
+        ],
+        "graph": [
+          "133062",
+          "202415",
+          "200216",
+          "200217",
+          "126916"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "oakland-12-mile-beck-dixon": 114
+        },
+        "graph": {
+          "oakland-12-mile-beck-dixon": 114
+        }
+      }
+    },
+    "2020-12-31": {
+      "active_heldout_edges": [],
+      "queues": {
+        "flat": [
+          "133062",
+          "202415",
+          "200216",
+          "200217",
+          "126916"
+        ],
+        "graph": [
+          "133062",
+          "202415",
+          "200216",
+          "200217",
+          "126916"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "oakland-12-mile-beck-dixon": 108
+        },
+        "graph": {
+          "oakland-12-mile-beck-dixon": 108
+        }
+      }
+    },
+    "2021-01-31": {
+      "active_heldout_edges": [],
+      "queues": {
+        "flat": [
+          "133062",
+          "202415",
+          "200216",
+          "200217",
+          "126916"
+        ],
+        "graph": [
+          "133062",
+          "202415",
+          "200216",
+          "200217",
+          "126916"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "oakland-12-mile-beck-dixon": 144
+        },
+        "graph": {
+          "oakland-12-mile-beck-dixon": 144
+        }
+      }
+    },
+    "2021-02-28": {
+      "active_heldout_edges": [],
+      "queues": {
+        "flat": [
+          "133062",
+          "202415",
+          "200216",
+          "200217",
+          "126916"
+        ],
+        "graph": [
+          "133062",
+          "202415",
+          "200216",
+          "200217",
+          "126916"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "oakland-12-mile-beck-dixon": 128
+        },
+        "graph": {
+          "oakland-12-mile-beck-dixon": 128
+        }
+      }
+    },
+    "2021-03-31": {
+      "active_heldout_edges": [],
+      "queues": {
+        "flat": [
+          "200216",
+          "200217",
+          "126916",
+          "207707",
+          "207705"
+        ],
+        "graph": [
+          "200216",
+          "200217",
+          "126916",
+          "207707",
+          "207705"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "oakland-12-mile-beck-dixon": 116
+        },
+        "graph": {
+          "oakland-12-mile-beck-dixon": 116
+        }
+      }
+    },
+    "2021-04-30": {
+      "active_heldout_edges": [],
+      "queues": {
+        "flat": [
+          "200216",
+          "200217",
+          "126916",
+          "207707",
+          "207705"
+        ],
+        "graph": [
+          "200216",
+          "200217",
+          "126916",
+          "207707",
+          "207705"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "oakland-12-mile-beck-dixon": 111
+        },
+        "graph": {
+          "oakland-12-mile-beck-dixon": 111
+        }
+      }
+    },
+    "2021-05-31": {
+      "active_heldout_edges": [],
+      "queues": {
+        "flat": [
+          "200216",
+          "200217",
+          "126916",
+          "207707",
+          "207705"
+        ],
+        "graph": [
+          "200216",
+          "200217",
+          "126916",
+          "207707",
+          "207705"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "oakland-12-mile-beck-dixon": 107
+        },
+        "graph": {
+          "oakland-12-mile-beck-dixon": 107
+        }
+      }
+    },
+    "2021-06-30": {
+      "active_heldout_edges": [],
+      "queues": {
+        "flat": [
+          "200216",
+          "200217",
+          "126916",
+          "207707",
+          "207705"
+        ],
+        "graph": [
+          "200216",
+          "200217",
+          "126916",
+          "207707",
+          "207705"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "oakland-12-mile-beck-dixon": 98
+        },
+        "graph": {
+          "oakland-12-mile-beck-dixon": 98
+        }
+      }
+    },
+    "2021-07-31": {
+      "active_heldout_edges": [],
+      "queues": {
+        "flat": [
+          "200216",
+          "200217",
+          "126916",
+          "207707",
+          "132974"
+        ],
+        "graph": [
+          "200216",
+          "200217",
+          "126916",
+          "207707",
+          "132974"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "oakland-12-mile-beck-dixon": 95
+        },
+        "graph": {
+          "oakland-12-mile-beck-dixon": 95
+        }
+      }
+    },
+    "2021-08-31": {
+      "active_heldout_edges": [],
+      "queues": {
+        "flat": [
+          "200216",
+          "200217",
+          "126916",
+          "207707",
+          "132974"
+        ],
+        "graph": [
+          "200216",
+          "200217",
+          "126916",
+          "207707",
+          "132974"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "oakland-12-mile-beck-dixon": 94
+        },
+        "graph": {
+          "oakland-12-mile-beck-dixon": 94
+        }
+      }
+    },
+    "2021-11-30": {
+      "active_heldout_edges": [],
+      "queues": {
+        "flat": [
+          "200216",
+          "200217",
+          "126916",
+          "207707",
+          "132974"
+        ],
+        "graph": [
+          "200216",
+          "200217",
+          "126916",
+          "207707",
+          "132974"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "ann-arbor-sartorius-research-park-drive": 88
+        },
+        "graph": {
+          "ann-arbor-sartorius-research-park-drive": 88
+        }
+      }
+    },
+    "2022-11-30": {
+      "active_heldout_edges": [],
+      "queues": {
+        "flat": [
+          "204968",
+          "115865",
+          "202036",
+          "130035",
+          "123138"
+        ],
+        "graph": [
+          "204968",
+          "115865",
+          "202036",
+          "130035",
+          "123138"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "northville-downs-seven-mile-roundabout": 37,
+          "st-clair-marine-city-marsh-roundabout": 38
+        },
+        "graph": {
+          "northville-downs-seven-mile-roundabout": 37,
+          "st-clair-marine-city-marsh-roundabout": 38
+        }
+      }
+    },
+    "2022-12-31": {
+      "active_heldout_edges": [],
+      "queues": {
+        "flat": [
+          "204968",
+          "115865",
+          "202036",
+          "217037",
+          "217033"
+        ],
+        "graph": [
+          "204968",
+          "115865",
+          "202036",
+          "217037",
+          "217033"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "northville-downs-seven-mile-roundabout": 58,
+          "st-clair-marine-city-marsh-roundabout": 59
+        },
+        "graph": {
+          "northville-downs-seven-mile-roundabout": 58,
+          "st-clair-marine-city-marsh-roundabout": 59
+        }
+      }
+    },
+    "2023-01-31": {
+      "active_heldout_edges": [],
+      "queues": {
+        "flat": [
+          "204968",
+          "115865",
+          "202036",
+          "217037",
+          "217033"
+        ],
+        "graph": [
+          "204968",
+          "115865",
+          "202036",
+          "217037",
+          "217033"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "northville-downs-seven-mile-roundabout": 109,
+          "st-clair-marine-city-marsh-roundabout": 112
+        },
+        "graph": {
+          "northville-downs-seven-mile-roundabout": 109,
+          "st-clair-marine-city-marsh-roundabout": 112
+        }
+      }
+    },
+    "2023-02-28": {
+      "active_heldout_edges": [],
+      "queues": {
+        "flat": [
+          "204968",
+          "115865",
+          "202036",
+          "217037",
+          "217033"
+        ],
+        "graph": [
+          "204968",
+          "115865",
+          "202036",
+          "217037",
+          "217033"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "northville-downs-seven-mile-roundabout": 107,
+          "st-clair-marine-city-marsh-roundabout": 110
+        },
+        "graph": {
+          "northville-downs-seven-mile-roundabout": 107,
+          "st-clair-marine-city-marsh-roundabout": 110
+        }
+      }
+    },
+    "2023-03-31": {
+      "active_heldout_edges": [],
+      "queues": {
+        "flat": [
+          "204968",
+          "115865",
+          "202036",
+          "217037",
+          "217033"
+        ],
+        "graph": [
+          "204968",
+          "115865",
+          "202036",
+          "217037",
+          "217033"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "northville-downs-seven-mile-roundabout": 102,
+          "st-clair-marine-city-marsh-roundabout": 104
+        },
+        "graph": {
+          "northville-downs-seven-mile-roundabout": 102,
+          "st-clair-marine-city-marsh-roundabout": 104
+        }
+      }
+    },
+    "2023-04-30": {
+      "active_heldout_edges": [],
+      "queues": {
+        "flat": [
+          "204968",
+          "115865",
+          "202036",
+          "217037",
+          "130035"
+        ],
+        "graph": [
+          "204968",
+          "115865",
+          "202036",
+          "217037",
+          "130035"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "northville-downs-seven-mile-roundabout": 101,
+          "st-clair-marine-city-marsh-roundabout": 102
+        },
+        "graph": {
+          "northville-downs-seven-mile-roundabout": 101,
+          "st-clair-marine-city-marsh-roundabout": 102
+        }
+      }
+    },
+    "2023-05-31": {
+      "active_heldout_edges": [],
+      "queues": {
+        "flat": [
+          "204968",
+          "115865",
+          "202036",
+          "217037",
+          "130035"
+        ],
+        "graph": [
+          "204968",
+          "115865",
+          "202036",
+          "217037",
+          "130035"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "northville-downs-seven-mile-roundabout": 98,
+          "st-clair-marine-city-marsh-roundabout": 99
+        },
+        "graph": {
+          "northville-downs-seven-mile-roundabout": 98,
+          "st-clair-marine-city-marsh-roundabout": 99
+        }
+      }
+    },
+    "2023-06-30": {
+      "active_heldout_edges": [],
+      "queues": {
+        "flat": [
+          "204968",
+          "115865",
+          "202036",
+          "217037",
+          "130035"
+        ],
+        "graph": [
+          "204968",
+          "115865",
+          "202036",
+          "217037",
+          "130035"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "northville-downs-seven-mile-roundabout": 94,
+          "st-clair-marine-city-marsh-roundabout": 95,
+          "wayne-redford-truck-stop-ev-hub": 72
+        },
+        "graph": {
+          "northville-downs-seven-mile-roundabout": 94,
+          "st-clair-marine-city-marsh-roundabout": 95,
+          "wayne-redford-truck-stop-ev-hub": 72
+        }
+      }
+    },
+    "2023-07-31": {
+      "active_heldout_edges": [
+        "ann-arbor-sartorius-research-park-drive",
+        "northville-downs-seven-mile-roundabout"
+      ],
+      "queues": {
+        "flat": [
+          "ann-arbor-sartorius-research-park-drive",
+          "orion",
+          "northville-downs-seven-mile-roundabout",
+          "130035",
+          "123138"
+        ],
+        "graph": [
+          "orion",
+          "northville-downs-seven-mile-roundabout",
+          "ann-arbor-sartorius-research-park-drive",
+          "130035",
+          "123138"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "st-clair-marine-city-marsh-roundabout": 12,
+          "wayne-redford-truck-stop-ev-hub": 14
+        },
+        "graph": {
+          "st-clair-marine-city-marsh-roundabout": 97,
+          "wayne-redford-truck-stop-ev-hub": 94
+        }
+      }
+    },
+    "2023-08-31": {
+      "active_heldout_edges": [
+        "ann-arbor-sartorius-research-park-drive",
+        "auburn-hills-palace-lapeer-m24",
+        "northville-downs-seven-mile-roundabout"
+      ],
+      "queues": {
+        "flat": [
+          "auburn-hills-palace-lapeer-m24",
+          "ann-arbor-sartorius-research-park-drive",
+          "orion",
+          "northville-downs-seven-mile-roundabout",
+          "sault"
+        ],
+        "graph": [
+          "orion",
+          "northville-downs-seven-mile-roundabout",
+          "ann-arbor-sartorius-research-park-drive",
+          "sault",
+          "auburn-hills-palace-lapeer-m24"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "auburn-hills-palace-lapeer-m24": 1,
+          "st-clair-marine-city-marsh-roundabout": 14,
+          "wayne-redford-truck-stop-ev-hub": 16
+        },
+        "graph": {
+          "auburn-hills-palace-lapeer-m24": 5,
+          "st-clair-marine-city-marsh-roundabout": 94,
+          "wayne-redford-truck-stop-ev-hub": 91
+        }
+      }
+    },
+    "2023-09-30": {
+      "active_heldout_edges": [
+        "ann-arbor-sartorius-research-park-drive",
+        "auburn-hills-palace-lapeer-m24",
+        "northville-downs-seven-mile-roundabout"
+      ],
+      "queues": {
+        "flat": [
+          "auburn-hills-palace-lapeer-m24",
+          "ann-arbor-sartorius-research-park-drive",
+          "orion",
+          "northville-downs-seven-mile-roundabout",
+          "sault"
+        ],
+        "graph": [
+          "orion",
+          "northville-downs-seven-mile-roundabout",
+          "ann-arbor-sartorius-research-park-drive",
+          "sault",
+          "auburn-hills-palace-lapeer-m24"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "auburn-hills-palace-lapeer-m24": 1,
+          "st-clair-marine-city-marsh-roundabout": 13,
+          "wayne-redford-truck-stop-ev-hub": 14
+        },
+        "graph": {
+          "auburn-hills-palace-lapeer-m24": 5,
+          "st-clair-marine-city-marsh-roundabout": 94,
+          "wayne-redford-truck-stop-ev-hub": 91
+        }
+      }
+    },
+    "2023-10-31": {
+      "active_heldout_edges": [
+        "ann-arbor-sartorius-research-park-drive",
+        "auburn-hills-palace-lapeer-m24",
+        "northville-downs-seven-mile-roundabout"
+      ],
+      "queues": {
+        "flat": [
+          "ann-arbor-sartorius-research-park-drive",
+          "auburn-hills-palace-lapeer-m24",
+          "orion",
+          "northville-downs-seven-mile-roundabout",
+          "sault"
+        ],
+        "graph": [
+          "ann-arbor-sartorius-research-park-drive",
+          "orion",
+          "northville-downs-seven-mile-roundabout",
+          "sault",
+          "auburn-hills-palace-lapeer-m24"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "auburn-hills-palace-lapeer-m24": 2,
+          "st-clair-marine-city-marsh-roundabout": 8,
+          "wayne-redford-truck-stop-ev-hub": 13
+        },
+        "graph": {
+          "auburn-hills-palace-lapeer-m24": 5,
+          "st-clair-marine-city-marsh-roundabout": 89,
+          "wayne-redford-truck-stop-ev-hub": 79
+        }
+      }
+    },
+    "2023-11-30": {
+      "active_heldout_edges": [
+        "ann-arbor-sartorius-research-park-drive",
+        "auburn-hills-palace-lapeer-m24",
+        "northville-downs-seven-mile-roundabout"
+      ],
+      "queues": {
+        "flat": [
+          "ann-arbor-sartorius-research-park-drive",
+          "auburn-hills-palace-lapeer-m24",
+          "orion",
+          "northville-downs-seven-mile-roundabout",
+          "sault"
+        ],
+        "graph": [
+          "ann-arbor-sartorius-research-park-drive",
+          "orion",
+          "northville-downs-seven-mile-roundabout",
+          "sault",
+          "auburn-hills-palace-lapeer-m24"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "auburn-hills-palace-lapeer-m24": 2,
+          "st-clair-marine-city-marsh-roundabout": 7,
+          "wayne-redford-truck-stop-ev-hub": 11
+        },
+        "graph": {
+          "auburn-hills-palace-lapeer-m24": 5,
+          "st-clair-marine-city-marsh-roundabout": 88,
+          "wayne-redford-truck-stop-ev-hub": 77
+        }
+      }
+    },
+    "2023-12-31": {
+      "active_heldout_edges": [
+        "auburn-hills-palace-lapeer-m24",
+        "northville-downs-seven-mile-roundabout"
+      ],
+      "queues": {
+        "flat": [
+          "auburn-hills-palace-lapeer-m24",
+          "northville-downs-seven-mile-roundabout",
+          "st-clair-marine-city-marsh-roundabout",
+          "123138",
+          "206512"
+        ],
+        "graph": [
+          "northville-downs-seven-mile-roundabout",
+          "auburn-hills-palace-lapeer-m24",
+          "123138",
+          "206512",
+          "206556"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "auburn-hills-palace-lapeer-m24": 1,
+          "st-clair-marine-city-marsh-roundabout": 3,
+          "wayne-redford-truck-stop-ev-hub": 7
+        },
+        "graph": {
+          "auburn-hills-palace-lapeer-m24": 2,
+          "st-clair-marine-city-marsh-roundabout": 99,
+          "wayne-redford-truck-stop-ev-hub": 82
+        }
+      }
+    },
+    "2024-01-31": {
+      "active_heldout_edges": [
+        "auburn-hills-palace-lapeer-m24",
+        "northville-downs-seven-mile-roundabout"
+      ],
+      "queues": {
+        "flat": [
+          "217033",
+          "213262",
+          "217599",
+          "215809",
+          "217702"
+        ],
+        "graph": [
+          "217033",
+          "213262",
+          "217599",
+          "215809",
+          "217702"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "auburn-hills-palace-lapeer-m24": 43,
+          "st-clair-marine-city-marsh-roundabout": 42,
+          "wayne-redford-truck-stop-ev-hub": 41
+        },
+        "graph": {
+          "auburn-hills-palace-lapeer-m24": 43,
+          "st-clair-marine-city-marsh-roundabout": 41,
+          "wayne-redford-truck-stop-ev-hub": 36
+        }
+      }
+    },
+    "2024-02-29": {
+      "active_heldout_edges": [
+        "auburn-hills-palace-lapeer-m24",
+        "northville-downs-seven-mile-roundabout"
+      ],
+      "queues": {
+        "flat": [
+          "217033",
+          "213262",
+          "217599",
+          "215809",
+          "217702"
+        ],
+        "graph": [
+          "217033",
+          "213262",
+          "217599",
+          "215809",
+          "217702"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "auburn-hills-palace-lapeer-m24": 43,
+          "st-clair-marine-city-marsh-roundabout": 42,
+          "wayne-redford-truck-stop-ev-hub": 41
+        },
+        "graph": {
+          "auburn-hills-palace-lapeer-m24": 43,
+          "st-clair-marine-city-marsh-roundabout": 41,
+          "wayne-redford-truck-stop-ev-hub": 36
+        }
+      }
+    },
+    "2024-03-31": {
+      "active_heldout_edges": [
+        "auburn-hills-palace-lapeer-m24",
+        "northville-downs-seven-mile-roundabout"
+      ],
+      "queues": {
+        "flat": [
+          "217033",
+          "213262",
+          "217599",
+          "215809",
+          "217702"
+        ],
+        "graph": [
+          "217033",
+          "213262",
+          "217599",
+          "215809",
+          "217702"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "st-clair-marine-city-marsh-roundabout": 40,
+          "wayne-redford-truck-stop-ev-hub": 39
+        },
+        "graph": {
+          "st-clair-marine-city-marsh-roundabout": 39,
+          "wayne-redford-truck-stop-ev-hub": 34
+        }
+      }
+    },
+    "2024-04-30": {
+      "active_heldout_edges": [
+        "auburn-hills-palace-lapeer-m24",
+        "holland-lg-40th-waverly",
+        "northville-downs-seven-mile-roundabout"
+      ],
+      "queues": {
+        "flat": [
+          "217033",
+          "213262",
+          "217599",
+          "215809",
+          "217702"
+        ],
+        "graph": [
+          "217033",
+          "213262",
+          "217599",
+          "215809",
+          "217702"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "st-clair-marine-city-marsh-roundabout": 40,
+          "wayne-redford-truck-stop-ev-hub": 39
+        },
+        "graph": {
+          "st-clair-marine-city-marsh-roundabout": 35,
+          "wayne-redford-truck-stop-ev-hub": 34
+        }
+      }
+    },
+    "2024-05-31": {
+      "active_heldout_edges": [
+        "auburn-hills-palace-lapeer-m24",
+        "holland-lg-40th-waverly",
+        "northville-downs-seven-mile-roundabout"
+      ],
+      "queues": {
+        "flat": [
+          "217033",
+          "213262",
+          "217599",
+          "215809",
+          "217702"
+        ],
+        "graph": [
+          "217033",
+          "213262",
+          "217599",
+          "215809",
+          "217702"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "st-clair-marine-city-marsh-roundabout": 39,
+          "wayne-redford-truck-stop-ev-hub": 38
+        },
+        "graph": {
+          "st-clair-marine-city-marsh-roundabout": 34,
+          "wayne-redford-truck-stop-ev-hub": 33
+        }
+      }
+    },
+    "2024-06-30": {
+      "active_heldout_edges": [
+        "auburn-hills-palace-lapeer-m24",
+        "holland-lg-40th-waverly",
+        "northville-downs-seven-mile-roundabout"
+      ],
+      "queues": {
+        "flat": [
+          "217033",
+          "213262",
+          "217599",
+          "215809",
+          "217702"
+        ],
+        "graph": [
+          "217033",
+          "213262",
+          "217599",
+          "215809",
+          "217702"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "st-clair-marine-city-marsh-roundabout": 39,
+          "wayne-redford-truck-stop-ev-hub": 38
+        },
+        "graph": {
+          "st-clair-marine-city-marsh-roundabout": 34,
+          "wayne-redford-truck-stop-ev-hub": 33
+        }
+      }
+    },
+    "2024-07-31": {
+      "active_heldout_edges": [
+        "auburn-hills-palace-lapeer-m24",
+        "holland-lg-40th-waverly",
+        "northville-downs-seven-mile-roundabout"
+      ],
+      "queues": {
+        "flat": [
+          "217033",
+          "213262",
+          "217599",
+          "209084",
+          "217039"
+        ],
+        "graph": [
+          "217033",
+          "213262",
+          "217599",
+          "209084",
+          "217039"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "grayling": 40,
+          "st-clair-marine-city-marsh-roundabout": 38,
+          "wayne-redford-truck-stop-ev-hub": 39
+        },
+        "graph": {
+          "grayling": 30,
+          "st-clair-marine-city-marsh-roundabout": 28,
+          "wayne-redford-truck-stop-ev-hub": 29
+        }
+      }
+    },
+    "2024-08-31": {
+      "active_heldout_edges": [
+        "auburn-hills-palace-lapeer-m24",
+        "holland-lg-40th-waverly",
+        "northville-downs-seven-mile-roundabout"
+      ],
+      "queues": {
+        "flat": [
+          "217033",
+          "213262",
+          "217599",
+          "209084",
+          "217039"
+        ],
+        "graph": [
+          "217033",
+          "213262",
+          "217599",
+          "209084",
+          "217039"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "grayling": 37,
+          "st-clair-marine-city-marsh-roundabout": 35,
+          "wayne-redford-truck-stop-ev-hub": 36
+        },
+        "graph": {
+          "grayling": 29,
+          "st-clair-marine-city-marsh-roundabout": 26,
+          "wayne-redford-truck-stop-ev-hub": 28
+        }
+      }
+    },
+    "2024-09-30": {
+      "active_heldout_edges": [
+        "auburn-hills-palace-lapeer-m24",
+        "holland-lg-40th-waverly",
+        "northville-downs-seven-mile-roundabout"
+      ],
+      "queues": {
+        "flat": [
+          "217033",
+          "213262",
+          "217599",
+          "217039",
+          "129149"
+        ],
+        "graph": [
+          "217033",
+          "213262",
+          "217599",
+          "northville-downs-seven-mile-roundabout",
+          "217039"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "grayling": 35,
+          "st-clair-marine-city-marsh-roundabout": 33,
+          "wayne-redford-truck-stop-ev-hub": 34
+        },
+        "graph": {
+          "grayling": 27,
+          "st-clair-marine-city-marsh-roundabout": 25,
+          "wayne-redford-truck-stop-ev-hub": 26
+        }
+      }
+    },
+    "2024-10-31": {
+      "active_heldout_edges": [
+        "auburn-hills-palace-lapeer-m24",
+        "holland-lg-40th-waverly",
+        "northville-downs-seven-mile-roundabout"
+      ],
+      "queues": {
+        "flat": [
+          "northville-downs-seven-mile-roundabout",
+          "auburn-hills-palace-lapeer-m24",
+          "holland-lg-40th-waverly",
+          "st-clair-marine-city-marsh-roundabout",
+          "wayne-redford-truck-stop-ev-hub"
+        ],
+        "graph": [
+          "northville-downs-seven-mile-roundabout",
+          "auburn-hills-palace-lapeer-m24",
+          "holland-lg-40th-waverly",
+          "217599",
+          "213262"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "grayling": 9,
+          "st-clair-marine-city-marsh-roundabout": 4,
+          "wayne-redford-truck-stop-ev-hub": 5
+        },
+        "graph": {
+          "grayling": 17,
+          "st-clair-marine-city-marsh-roundabout": 13,
+          "wayne-redford-truck-stop-ev-hub": 15
+        }
+      }
+    },
+    "2024-11-30": {
+      "active_heldout_edges": [
+        "auburn-hills-palace-lapeer-m24",
+        "grayling",
+        "holland-lg-40th-waverly",
+        "northville-downs-seven-mile-roundabout"
+      ],
+      "queues": {
+        "flat": [
+          "northville-downs-seven-mile-roundabout",
+          "auburn-hills-palace-lapeer-m24",
+          "holland-lg-40th-waverly",
+          "grayling",
+          "wayne-redford-truck-stop-ev-hub"
+        ],
+        "graph": [
+          "northville-downs-seven-mile-roundabout",
+          "auburn-hills-palace-lapeer-m24",
+          "holland-lg-40th-waverly",
+          "217599",
+          "213262"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "grayling": 4,
+          "wayne-redford-truck-stop-ev-hub": 5
+        },
+        "graph": {
+          "grayling": 12,
+          "wayne-redford-truck-stop-ev-hub": 15
+        }
+      }
+    },
+    "2024-12-31": {
+      "active_heldout_edges": [
+        "auburn-hills-palace-lapeer-m24",
+        "grayling",
+        "holland-lg-40th-waverly",
+        "northville-downs-seven-mile-roundabout"
+      ],
+      "queues": {
+        "flat": [
+          "northville-downs-seven-mile-roundabout",
+          "auburn-hills-palace-lapeer-m24",
+          "holland-lg-40th-waverly",
+          "grayling",
+          "wayne-redford-truck-stop-ev-hub"
+        ],
+        "graph": [
+          "northville-downs-seven-mile-roundabout",
+          "auburn-hills-palace-lapeer-m24",
+          "holland-lg-40th-waverly",
+          "grayling",
+          "129149"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "detroit-east-i94-drainage-tunnel": 6,
+          "grayling": 4,
+          "wayne-redford-truck-stop-ev-hub": 5
+        },
+        "graph": {
+          "detroit-east-i94-drainage-tunnel": 13,
+          "grayling": 4,
+          "wayne-redford-truck-stop-ev-hub": 12
+        }
+      }
+    },
+    "2025-01-31": {
+      "active_heldout_edges": [
+        "auburn-hills-palace-lapeer-m24",
+        "grayling",
+        "holland-lg-40th-waverly",
+        "northville-downs-seven-mile-roundabout"
+      ],
+      "queues": {
+        "flat": [
+          "northville-downs-seven-mile-roundabout",
+          "auburn-hills-palace-lapeer-m24",
+          "holland-lg-40th-waverly",
+          "grayling",
+          "wayne-redford-truck-stop-ev-hub"
+        ],
+        "graph": [
+          "northville-downs-seven-mile-roundabout",
+          "auburn-hills-palace-lapeer-m24",
+          "holland-lg-40th-waverly",
+          "129149",
+          "grayling"
+        ]
+      },
+      "ranks": {
+        "flat": {
+          "detroit-east-i94-drainage-tunnel": 7,
+          "wayne-redford-truck-stop-ev-hub": 5
+        },
+        "graph": {
+          "detroit-east-i94-drainage-tunnel": 23,
+          "wayne-redford-truck-stop-ev-hub": 22
+        }
+      }
+    }
+  },
+  "results": {
+    "ann-arbor-sartorius-research-park-drive": {
+      "first_alerts": {
+        "180": {
+          "flat": null,
+          "graph": null
+        },
+        "365": {
+          "flat": null,
+          "graph": null
+        }
+      },
+      "scored_preplan_months": [
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 88,
+          "graph": 88,
+          "origin": "2021-11-30"
+        }
+      ],
+      "source_days_before_plan": 22
+    },
+    "auburn-hills-palace-lapeer-m24": {
+      "first_alerts": {
+        "180": {
+          "flat": null,
+          "graph": null
+        },
+        "365": {
+          "flat": null,
+          "graph": null
+        }
+      },
+      "scored_preplan_months": [
+        {
+          "active_edge": true,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 1,
+          "graph": 5,
+          "origin": "2023-08-31"
+        },
+        {
+          "active_edge": true,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 1,
+          "graph": 5,
+          "origin": "2023-09-30"
+        },
+        {
+          "active_edge": true,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 2,
+          "graph": 5,
+          "origin": "2023-10-31"
+        },
+        {
+          "active_edge": true,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 2,
+          "graph": 5,
+          "origin": "2023-11-30"
+        },
+        {
+          "active_edge": true,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 1,
+          "graph": 2,
+          "origin": "2023-12-31"
+        },
+        {
+          "active_edge": true,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 43,
+          "graph": 43,
+          "origin": "2024-01-31"
+        },
+        {
+          "active_edge": true,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 43,
+          "graph": 43,
+          "origin": "2024-02-29"
+        }
+      ],
+      "source_days_before_plan": 301
+    },
+    "bridgman-industrial-fabrication-willard-mathieu": {
+      "first_alerts": {
+        "180": {
+          "flat": null,
+          "graph": null
+        },
+        "365": {
+          "flat": null,
+          "graph": null
+        }
+      },
+      "scored_preplan_months": [],
+      "source_days_before_plan": null
+    },
+    "detroit-east-i94-drainage-tunnel": {
+      "first_alerts": {
+        "180": {
+          "flat": null,
+          "graph": null
+        },
+        "365": {
+          "flat": null,
+          "graph": null
+        }
+      },
+      "scored_preplan_months": [
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 6,
+          "graph": 13,
+          "origin": "2024-12-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 7,
+          "graph": 23,
+          "origin": "2025-01-31"
+        }
+      ],
+      "source_days_before_plan": 79
+    },
+    "grayling": {
+      "first_alerts": {
+        "180": {
+          "flat": "2024-11-30",
+          "graph": "2024-12-31"
+        },
+        "365": {
+          "flat": "2024-11-30",
+          "graph": "2024-12-31"
+        }
+      },
+      "scored_preplan_months": [
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": true
+          },
+          "flat": 40,
+          "graph": 30,
+          "origin": "2024-07-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": true,
+            "365": true
+          },
+          "flat": 37,
+          "graph": 29,
+          "origin": "2024-08-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": true,
+            "365": true
+          },
+          "flat": 35,
+          "graph": 27,
+          "origin": "2024-09-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": true,
+            "365": true
+          },
+          "flat": 9,
+          "graph": 17,
+          "origin": "2024-10-31"
+        },
+        {
+          "active_edge": true,
+          "counts_for_horizon": {
+            "180": true,
+            "365": true
+          },
+          "flat": 4,
+          "graph": 12,
+          "origin": "2024-11-30"
+        },
+        {
+          "active_edge": true,
+          "counts_for_horizon": {
+            "180": true,
+            "365": true
+          },
+          "flat": 4,
+          "graph": 4,
+          "origin": "2024-12-31"
+        }
+      ],
+      "source_days_before_plan": 196
+    },
+    "holland-lg-40th-waverly": {
+      "first_alerts": {
+        "180": {
+          "flat": null,
+          "graph": null
+        },
+        "365": {
+          "flat": null,
+          "graph": null
+        }
+      },
+      "scored_preplan_months": [],
+      "source_days_before_plan": null
+    },
+    "northville-downs-seven-mile-roundabout": {
+      "first_alerts": {
+        "180": {
+          "flat": null,
+          "graph": null
+        },
+        "365": {
+          "flat": null,
+          "graph": null
+        }
+      },
+      "scored_preplan_months": [
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 37,
+          "graph": 37,
+          "origin": "2022-11-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 58,
+          "graph": 58,
+          "origin": "2022-12-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 109,
+          "graph": 109,
+          "origin": "2023-01-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 107,
+          "graph": 107,
+          "origin": "2023-02-28"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 102,
+          "graph": 102,
+          "origin": "2023-03-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 101,
+          "graph": 101,
+          "origin": "2023-04-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 98,
+          "graph": 98,
+          "origin": "2023-05-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 94,
+          "graph": 94,
+          "origin": "2023-06-30"
+        }
+      ],
+      "source_days_before_plan": 238
+    },
+    "oakland-12-mile-beck-dixon": {
+      "first_alerts": {
+        "180": {
+          "flat": null,
+          "graph": null
+        },
+        "365": {
+          "flat": null,
+          "graph": null
+        }
+      },
+      "scored_preplan_months": [
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 118,
+          "graph": 118,
+          "origin": "2020-09-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 111,
+          "graph": 111,
+          "origin": "2020-10-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 114,
+          "graph": 114,
+          "origin": "2020-11-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 108,
+          "graph": 108,
+          "origin": "2020-12-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 144,
+          "graph": 144,
+          "origin": "2021-01-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 128,
+          "graph": 128,
+          "origin": "2021-02-28"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 116,
+          "graph": 116,
+          "origin": "2021-03-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 111,
+          "graph": 111,
+          "origin": "2021-04-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 107,
+          "graph": 107,
+          "origin": "2021-05-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 98,
+          "graph": 98,
+          "origin": "2021-06-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 95,
+          "graph": 95,
+          "origin": "2021-07-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 94,
+          "graph": 94,
+          "origin": "2021-08-31"
+        }
+      ],
+      "source_days_before_plan": 374
+    },
+    "sawyer-superior-extrusion-11th-street-relocation": {
+      "first_alerts": {
+        "180": {
+          "flat": null,
+          "graph": null
+        },
+        "365": {
+          "flat": null,
+          "graph": null
+        }
+      },
+      "scored_preplan_months": [],
+      "source_days_before_plan": null
+    },
+    "st-clair-marine-city-marsh-roundabout": {
+      "first_alerts": {
+        "180": {
+          "flat": null,
+          "graph": null
+        },
+        "365": {
+          "flat": null,
+          "graph": null
+        }
+      },
+      "scored_preplan_months": [
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 38,
+          "graph": 38,
+          "origin": "2022-11-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 59,
+          "graph": 59,
+          "origin": "2022-12-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 112,
+          "graph": 112,
+          "origin": "2023-01-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 110,
+          "graph": 110,
+          "origin": "2023-02-28"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 104,
+          "graph": 104,
+          "origin": "2023-03-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 102,
+          "graph": 102,
+          "origin": "2023-04-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 99,
+          "graph": 99,
+          "origin": "2023-05-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 95,
+          "graph": 95,
+          "origin": "2023-06-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 12,
+          "graph": 97,
+          "origin": "2023-07-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 14,
+          "graph": 94,
+          "origin": "2023-08-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 13,
+          "graph": 94,
+          "origin": "2023-09-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 8,
+          "graph": 89,
+          "origin": "2023-10-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 7,
+          "graph": 88,
+          "origin": "2023-11-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 3,
+          "graph": 99,
+          "origin": "2023-12-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 42,
+          "graph": 41,
+          "origin": "2024-01-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 42,
+          "graph": 41,
+          "origin": "2024-02-29"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 40,
+          "graph": 39,
+          "origin": "2024-03-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 40,
+          "graph": 35,
+          "origin": "2024-04-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 39,
+          "graph": 34,
+          "origin": "2024-05-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 39,
+          "graph": 34,
+          "origin": "2024-06-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 38,
+          "graph": 28,
+          "origin": "2024-07-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 35,
+          "graph": 26,
+          "origin": "2024-08-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 33,
+          "graph": 25,
+          "origin": "2024-09-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 4,
+          "graph": 13,
+          "origin": "2024-10-31"
+        }
+      ],
+      "source_days_before_plan": 840
+    },
+    "wayne-redford-truck-stop-ev-hub": {
+      "first_alerts": {
+        "180": {
+          "flat": null,
+          "graph": null
+        },
+        "365": {
+          "flat": null,
+          "graph": null
+        }
+      },
+      "scored_preplan_months": [
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 72,
+          "graph": 72,
+          "origin": "2023-06-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 14,
+          "graph": 94,
+          "origin": "2023-07-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 16,
+          "graph": 91,
+          "origin": "2023-08-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 14,
+          "graph": 91,
+          "origin": "2023-09-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 13,
+          "graph": 79,
+          "origin": "2023-10-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 11,
+          "graph": 77,
+          "origin": "2023-11-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 7,
+          "graph": 82,
+          "origin": "2023-12-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 41,
+          "graph": 36,
+          "origin": "2024-01-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 41,
+          "graph": 36,
+          "origin": "2024-02-29"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 39,
+          "graph": 34,
+          "origin": "2024-03-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 39,
+          "graph": 34,
+          "origin": "2024-04-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 38,
+          "graph": 33,
+          "origin": "2024-05-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 38,
+          "graph": 33,
+          "origin": "2024-06-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 39,
+          "graph": 29,
+          "origin": "2024-07-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 36,
+          "graph": 28,
+          "origin": "2024-08-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 34,
+          "graph": 26,
+          "origin": "2024-09-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 5,
+          "graph": 15,
+          "origin": "2024-10-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 5,
+          "graph": 15,
+          "origin": "2024-11-30"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 5,
+          "graph": 12,
+          "origin": "2024-12-31"
+        },
+        {
+          "active_edge": false,
+          "counts_for_horizon": {
+            "180": false,
+            "365": false
+          },
+          "flat": 5,
+          "graph": 22,
+          "origin": "2025-01-31"
+        }
+      ],
+      "source_days_before_plan": 611
+    }
+  },
+  "seeds": [
+    41,
+    42,
+    43
+  ],
+  "slots_per_model_per_origin": 5,
+  "trained_target_horizon_days": 180
+}

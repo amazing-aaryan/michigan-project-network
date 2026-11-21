@@ -1,0 +1,155 @@
+[
+  {
+    "id": "haggerty",
+    "jobs": [
+      "218321"
+    ],
+    "scope": "Haggerty Road reconstruction, Ecorse Road to Van Born Road",
+    "upstream": "Our Next Energy battery manufacturing at the Ashley Capital site",
+    "relation": 0,
+    "plan": {
+      "day": "2022-04-05",
+      "url": "https://cms9files.revize.com/vanburentwp/Document_Center/Agendas%20%26%20Minutes/Board%20Of%20Trustees/2022/WS%20Packet%204-5-22.pdf",
+      "page": 1,
+      "cost": 5728673.63,
+      "quote": "Wayne County- Haggerty Road Project from Ecorse to Van Born"
+    },
+    "signal": {
+      "day": "2022-12-15",
+      "url": "https://www.michigan.gov/whitmer/news/press-releases/2022/12/15/gov-whitmer-awards-grant-to-rebuild-haggerty-road",
+      "quote": "The reconstruction and widening of Haggerty Road from Ecorse Road to Van Born Road is therefore critical"
+    },
+    "outcome": {
+      "day": "2023-04-20",
+      "id": "wayne:37-23-085",
+      "url": "https://www.waynecountymi.gov/News/Executive/2023/Government-bid-opportunities-and-RFP",
+      "basis": "dated county solicitation notice"
+    }
+  },
+  {
+    "id": "orion",
+    "jobs": [
+      "210745"
+    ],
+    "scope": "Brown Road, Giddings Road and Silverbell Road rehabilitation and widening, Jamm Road to M-24",
+    "upstream": "GM Orion Assembly electric truck conversion",
+    "relation": 0,
+    "plan": {
+      "day": "2022-04-07",
+      "url": "https://rcocweb.org/AgendaCenter/ViewFile/Minutes/_04072022-246",
+      "quote": "Brown / Giddings / Silverbell Roads - Jamm Road to M-24; Project No. 56261"
+    },
+    "signal": {
+      "day": "2022-08-18",
+      "url": "https://rcocweb.org/AgendaCenter/ViewFile/Minutes/_08182022-257",
+      "page": 3,
+      "quote": "the project will include the addition of a left-turn lane on Brown Road",
+      "corroboration": "https://content.govdelivery.com/accounts/MIEOG/bulletins/3699e50"
+    },
+    "outcome": {
+      "day": "2023-12-15",
+      "id": "63000-210745",
+      "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-01-05/ads.pdf",
+      "page": 49,
+      "basis": "printed Date Advertised"
+    }
+  },
+  {
+    "id": "sault",
+    "jobs": [
+      "219367"
+    ],
+    "scope": "Salmon Run Way extension, Ord Street extension and paving",
+    "upstream": "Carbide Dock Port reconstruction",
+    "relation": 0,
+    "plan": {
+      "day": "2023-05-15",
+      "url": "https://www.saultcity.com/media/486",
+      "quote": "Ord Street will be extended to move the public Right of Way [ROW] north to meet Salmon Run Way"
+    },
+    "signal": {
+      "day": "2023-08-08",
+      "url": "https://content.govdelivery.com/accounts/MIEOG/bulletins/3699e50",
+      "quote": "They plan to use the reconstructed Carbide Dock for Great Lakes cruise ships and bulk cargo carriers, both of which require all-season roads"
+    },
+    "outcome": {
+      "day": "2023-12-11",
+      "id": "sault:B-43-23",
+      "url": "https://go.boarddocs.com/mi/sault/Board.nsf/files/CZXQ2L66972B/%24file/RFP%20B-43-23.pdf",
+      "basis": "city notice specifies first day specifications/bid forms were available"
+    }
+  },
+  {
+    "id": "marshall",
+    "jobs": [
+      "217737",
+      "218872",
+      "219004",
+      "219007"
+    ],
+    "scope": "Marshall Modernization progressive design-build roadway and interchanges package",
+    "upstream": "Ford BlueOval Battery Park Michigan",
+    "relation": 0,
+    "plan": {
+      "day": "2023-09-30",
+      "url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Business/Contractors/Innovative-Contracting/Marshall-Modernization/Industry-Workshop-Slides.pdf?hash=FB7DD4906DD5EC423362192A853AB313&rev=8ce7ab42cb2d4fc2b800d39899982e52",
+      "basis": "September-dated industry forum, conservatively dated month end"
+    },
+    "signal": {
+      "day": "2023-10-04",
+      "url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Business/Contractors/Innovative-Contracting/Marshall-Modernization/Project-Info-Sheet.pdf?hash=CDC962C77A98A325560125EDF84C70E0&rev=4fd639d0a0c348578b4792be2006294d",
+      "quote": "transportation improvements necessary for site preparation of the Marshall Megasite",
+      "corroboration": "https://www.michigan.gov/mdot/business/contractors/innovativecontracting/marshall-modernization"
+    },
+    "outcome": {
+      "day": "2023-10-27",
+      "id": "mdot:Marshall-PDB",
+      "url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Business/Contractors/Innovative-Contracting/Marshall-Modernization/PDB_RFP.pdf?hash=C052105F32B7980F62EEBF2EE10C9B57&rev=80bcec798f8546359d46d3e8056b05d5",
+      "basis": "cover original issue for progressive design-build RFP"
+    }
+  },
+  {
+    "id": "grayling",
+    "jobs": [],
+    "scope": "Industrial Drive construction and reconstruction, Grayling city limit to Four Mile Road",
+    "upstream": "Saab Grayling manufacturing facility",
+    "relation": 0,
+    "plan": {
+      "day": "2025-01-28",
+      "url": "https://www.michiganbusiness.org/press-releases/2025/01/700-new-jobs-in-health-care-mobility/",
+      "quote": "will continue to advance in part through MSF approval"
+    },
+    "signal": {
+      "day": "2025-01-28",
+      "url": "https://www.michiganbusiness.org/press-releases/2025/01/700-new-jobs-in-health-care-mobility/",
+      "quote": "This road improvement will allow Saab Inc. the ability to move forward with their manufacturing facility.",
+      "corroboration": "https://content.govdelivery.com/accounts/MIDOT/bulletins/3cf7d6e"
+    },
+    "outcome": {
+      "day": "2025-02-04",
+      "id": "crawford:industrial-drive-2025",
+      "url": "https://crawford-crc.com/2025/02/12/seasonal-bid/",
+      "basis": "county identifies the dated advertisement to bid"
+    }
+  },
+  {
+    "id": "detroit-i94",
+    "jobs": [],
+    "scope": "I-94 Detroit Package 1 freeway, service drive and bridge reconstruction, Burns to Barrett",
+    "upstream": "MDOT I-94 advanced bridge replacements",
+    "relation": 1,
+    "plan": {
+      "day": "2025-10-31",
+      "construction_year": 2028,
+      "url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Projects-Studies/I-Route/I-94-Modernization-Detroit/NAC/Meeting-summary-October-2025.pdf?hash=71986D09943A28E703C27161F22D01DE&rev=ad8ff1f49b27454c8e0b59bdf2dd62b7",
+      "basis": "meeting month, conservatively dated month end"
+    },
+    "signal": {
+      "day": "2025-10-31",
+      "url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Projects-Studies/I-Route/I-94-Modernization-Detroit/Newsletters/Oct-2025.pdf?hash=D8529FD3DC4363731F549FB4DFC4DFB5&rev=258542a229b34416b39a06e5803b1e75",
+      "page": 4,
+      "quote": "were designed to accommodate the new freeway improvements"
+    },
+    "outcome": null
+  }
+]

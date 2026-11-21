@@ -1,0 +1,121 @@
+{
+  "study": "Michigan transport dependency expansion screen",
+  "as_of": "2026-11-21",
+  "selection": "Purposive, source-led follow-up to the existing Michigan pre-plan study. This file records only newly reviewed near-misses; it adds no eligible cases or labels.",
+  "admission_rule": "Admit only when a dated, publicly available dependency signal precedes the first exact-scope formal road plan/action, and an exact construction advertisement date is verified from a primary public notice or original advertisement.",
+  "cases": [
+    {
+      "id": "st-clair-magna-carney-drive",
+      "status": "excluded_plan_precedes_public_dependency_signal",
+      "scope": "Carney Drive resurfacing, Range Road to Fred Moore Highway, City of St. Clair",
+      "upstream": "Magna Electric Vehicle Structures Michigan manufacturing facility",
+      "jobs": ["JobNet 212874", "MDOT contract 21-5391", "later amended MDOT contract 23-5078"],
+      "relation": {
+        "day": "2021-05-26",
+        "url": "https://www.michigan.gov/whitmer/news/press-releases/2021/05/26/gov-sets-economic-development-grants-supporting-304-new-jobs-in-st--clair-county-44-n-1-2",
+        "quote": "A key route connecting the site to I-94, Carney Drive is in poor condition and its continued decline would impact the company's ability to ship their finished products. The City of St. Clair committed to rebuild Carney Drive and improve its intersections at Vine Street and Clinton Avenue, which gave the company confidence to move forward with their proposed development at the industrial park."
+      },
+      "first_exact_scope_plan": {
+        "day": "2021-02-15",
+        "url": "https://cityofstclairmi.gov/wp-content/uploads/2024/10/21-06-TEDF-A-Carney.pdf",
+        "quote": "A RESOLUTION TO ESTABLISH A REQUEST FOR FUNDING ... FOR THE RESURFACING OF CARNEY DRIVE FROM RANGE ROAD TO FRED MOORE HIGHWAY ... adopted ... Monday, February 15, 2021",
+        "basis": "City resolution formally requested TEDF Category A funding for the same named corridor and committed local construction match. It precedes the first located public source explicitly tying the corridor to Magna by 100 days."
+      },
+      "later_scope_confirmation": {
+        "day": "2021-10-18",
+        "url": "https://cityofstclairmi.gov/wp-content/uploads/2024/10/21-32-MDOT-Grant-Agreement.pdf",
+        "quote": "the City ... has been awarded $864,218 in grant funds ... to complete roadway infrastructure improvements along Carney Drive from Range Road to Fred Moore Highway"
+      },
+      "first_public_bid": {
+        "date_advertised": null,
+        "bid_date_secondary": "2023-01-23",
+        "secondary_source": "https://projects.constructconnect.com/details/6100033-carney-drive-hma-resurfacing-project&find_loc=MI-48079",
+        "basis": "ConstructConnect lists a January 23, 2023 bid date and January 16 question deadline, but not the advertisement date. City council minutes on March 6, 2023 confirm approval of Raymond Excavating's $1,822,878.68 proposal; the original notice/ad with publication date was not located. Do not substitute bid date for advertisement date."
+      },
+      "disposition": "Do not enter the pre-plan dependency cohort: exact-scope project/grant request predates the public company-road dependency source. Retain as a false-positive control for chronology and an ad-retrieval lead.",
+      "plan_record_crosscheck": {
+        "day": "2021-09-14",
+        "url": "https://www.semcog.org/wp-content/uploads/2025/08/FY21ObligatedProjectsReportSEMCOG_20211217.pdf",
+        "quote": "Job# 212874 ... Carney Drive, Range Road to Fred Moore Highway ... CON ... Date of Obligation 09/14/2021",
+        "caveat": "This is a later obligation date, not first plan date; it must not replace the February 15 local resolution."
+      }
+    },
+    {
+      "id": "sturgis-heartland-haines-peterson",
+      "status": "excluded_dependency_and_scope_already_combined_in_grant_record",
+      "scope": "Haines Boulevard and Peterson Circle improvements, Stapleton Industrial Park, Sturgis",
+      "upstream": "Heartland RV expansion / manufacturing campus",
+      "jobs": ["MDOT TEDF Category A grant 1400"],
+      "first_combined_dependency_scope_record": {
+        "day": "2021-07-09",
+        "url": "https://www.egovlink.com/public_documents300/sturgis/published_documents/City%20Commission/Minutes%20and%20agendas/Commission%20Packets/2021/Commission%20Packet%20-%2009-08-2021.pdf",
+        "quote": "Peterson Circle ... will be used by Heartland RV as the vehicular access to their employee parking lot" ,
+        "additional_quote": "Within the Stapleton Industrial Park, Haines Boulevard and Peterson Circle are both inadequate for the expected all-season traffic ... Haines Boulevard ... serves all the commercial traffic for the development."
+      },
+      "related_public_announcement": {
+        "day": "2021-07-26",
+        "url": "https://www.michigan.gov/whitmer/news/press-releases/2021/07/26/gov--gretchen-whitmer-announces-economic-development-grants-supporting-450-jobs-in-sturgis",
+        "quote": "The Heartland RV expansion is also being supported by a $307,277 state Transportation Economic Development Fund grant to help fund infrastructure improvements associated with project."
+      },
+      "later_procurement_status": {
+        "award_day": "2022-11-16",
+        "official_source": "https://www.egovlink.com/public_documents300/sturgis/published_documents/City%20Commission/Minutes%20and%20agendas/Minutes/2022_SturgisCityCommissionMinutes.pdf",
+        "bid_date_secondary": "2022-10-24",
+        "secondary_source": "https://projects.constructconnect.com/details/5832643-haines-boulevard-peterson-circle-roadway-improvements&find_loc=MI-49091",
+        "date_advertised": null,
+        "basis": "Official 2022 minutes document contract award; ConstructConnect supplies a secondary bid date only. Original advertisement date and a plan date later than the combined July 9 record were not verified."
+      },
+      "disposition": "Do not enter: the July 9 grant summary already combines exact road segments with Heartland access/development dependency. It is not evidence of a dependency signal preceding a later formal project plan. The source PDF is embedded in a September 8 city packet, but its own date is July 9 and must be honored."
+    },
+    {
+      "id": "mdot-m30-tobacco-river-permanent-bridge",
+      "status": "excluded_prior_same_asset_design_approval_phase_link_unresolved",
+      "scope": "M-30 over Tobacco River/Wixom Lake bridge reconstruction, Gladwin County; construction JobNet 212508A, Federal Project 23A0611",
+      "dependency_signal": {
+        "day": "2022-08-31",
+        "url": "https://www.michigan.gov/whitmer/news/press-releases/2022/08/31/whitmer-secures-millions-for-road-and-bridge-repairs-following-historic-flooding-and-dam-failure",
+        "quote": "MDOT will determine what type of permanent structure is appropriate to accommodate the roadway and water system after EGLE completes its investigation into the dam failure.",
+        "relation": "Directly explains the temporary bridge and the need to determine the permanent crossing after dam investigation; this is a post-flood reconstruction dependency, not a separate third-party development enabling road work."
+      },
+      "prior_formal_approval": {
+        "day": "2021-07-13",
+        "url": "https://www.michigan.gov/dtmb/-/media/Project/Websites/dtmb/Law-and-Policies/SAB/2021/minutes/20210713-SAB-minutes.pdf",
+        "job": "211373EPE",
+        "quote": "design services to be performed for a bridge replacement on M-30 over the Tobacco River and Wixom Lake (B01 of 26031), including the road approach and the removal of the temporary bridge",
+        "approval": "State Administrative Board-approved MDOT program manager and design contract; plans, typicals, specifications, quantities and staging; 100% State Restricted Trunkline Funds; contract through 2023-11-17.",
+        "scope_caveat": "This is formal earlier design authorization at the same asset and control section. It uses JobNet 211373EPE, while later construction is 212508A; a public crosswalk proving whether the later bridge is the same unchanged design phase or a post-investigation scope reset was not located."
+      },
+      "earlier_temporary_bridge": {
+        "day": "2020-11-17",
+        "url": "https://www.michigan.gov/dtmb/-/media/Project/Websites/dtmb/Law-and-Policies/SAB/2020/minutes/20201117-SAB-Minutes.pdf",
+        "job": "ER 26031-201232",
+        "quote": "Bridge replacement with a temporary steel panel structure ... and approach work on M-30 over the Tobacco River (Wixom Lake), Gladwin County.",
+        "basis": "State Administrative Board minutes pre-approved the temporary bridge construction for the November 24, 2020 letting; this is another formal same-asset action before the August 2022 dependency signal, but its scope is explicitly temporary."
+      },
+      "construction_advertisement": {
+        "date_advertised": "2023-05-26",
+        "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-08-04%2Fads.pdf",
+        "project": "212508A",
+        "federal_project": "23A0611",
+        "letting_day": "2023-08-04",
+        "basis": "Original MDOT Notice of Advertisement identifies Date Advertised 5/26/2023. Later JobNet schedules confirm the advertised construction scope and Federal Project Number."
+      },
+      "plan_and_funding_search": {
+        "result": "No separate MATS inclusion or FHWA 23A0611 authorization date was verified in this screen.",
+        "interpretation": "The 2021 State Administrative Board design contract is already a formal earlier approval at the same asset, before the 2022 signal. Therefore this is not a clean pre-plan case at the asset level. It may be a later scope phase after the dam investigation, but the JobNet crosswalk, formal phase reset, and FHWA funding authorization date remain unverified."
+      },
+      "disposition": "Exclude from the pre-plan dependency cohort pending an authoritative phase crosswalk and evidence of a genuinely new post-signal project phase. Do not infer the 2023 construction project was first planned after 2022: MDOT had formally funded replacement design in 2021."
+    }
+  ],
+  "modeling": {
+    "eligible_new_cases": 0,
+    "heldout_gnn": "not_run",
+    "reason": "No newly verified case passes both the pre-plan chronology and exact advertisement-date gates. Adding either excluded case as a held-out positive would invalidate the requested chronology test; no graph labels or train/test membership were changed."
+  },
+  "limitations": [
+    "No comprehensive statewide or MDOT-wide solicitation census was performed.",
+    "Carney Drive's exact original construction-advertisement date remains unknown; secondary bid date is not an advertisement date.",
+    "Sturgis's primary advertisement date remains unknown; secondary bid date is not an advertisement date.",
+    "Sources are live public pages/PDFs; original bytes and retrieval hashes were not archived in this task."
+  ]
+}
