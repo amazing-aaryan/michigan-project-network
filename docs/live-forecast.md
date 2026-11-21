@@ -15,6 +15,12 @@ python -B michigan-rebuild/schedule_issue.py path/to/letting-cache path/to/live-
 
 Deploy the public schedule file alongside the preview assets and verified regional status. Check the digest-validated `/forecast/schedule.json`, both year sections on `/forecast/` and the county detail links.
 
+## Weekly outcome tracking
+
+The November 21 issue is frozen separately as `forecast-original.json` and must match the original public digest. The hosted preview runs an initial MDOT notice scan and checks again Mondays at 9 a.m. Detroit time. A partial scan retains earlier matches and retries. The attached volume holds the latest scorecard, dated check snapshots, and the original official notice PDFs for matching jobs.
+
+The tracker credits a printed Date Advertised for the exact JobNet ID. It records dates before, within, and after the saved windows and flags notices that predate the forecast. Missing or unverified dates stay unresolved even after the forecast window. The scorecard is based on advertisements, before the later letting or award.
+
 ## Regional ranking
 
 The forecast covers individually identified MDOT trunkline construction jobs in SEMCOG and WATS. Each issue has up to ten jobs and a 365-day first-advertisement window. The published score is fiscal-year rank points. The historical network uses separate checked-bid scorecards.

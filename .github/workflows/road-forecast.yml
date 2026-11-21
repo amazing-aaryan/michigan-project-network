@@ -72,7 +72,11 @@ jobs:
             exit 0
           fi
           staging=$(mktemp -d)
-          cp "$NETWORK"/{package.json,preview.mjs,index.html,style.css,snapshots.js,view.js,counties.html,counties.css,counties.js,michigan-counties.json,county-projects.json,graph.html,graph.css,graph.js,graph-data.mjs,reviewed-relationships.json,historical-lead.json,forecast.html,forecast.css,forecast.js,public-projects.html,forecast-status.json,forecast-schedule.json} "$staging/"
+          cp "$NETWORK"/{Dockerfile,package.json,preview.mjs,index.html,style.css,snapshots.js,view.js,counties.html,counties.css,counties.js,michigan-counties.json,county-projects.json,graph.html,graph.css,graph.js,graph-data.mjs,reviewed-relationships.json,historical-lead.json,forecast.html,forecast.css,forecast.js,public-projects.html,forecast-status.json,forecast-schedule.json,forecast-original.json} "$staging/"
+          mkdir -p "$staging"/{road_forecast,michigan-rolling-backtest,michigan-2015-backtest}
+          cp road_forecast/{schedule_tracker.py,sources.py} "$staging/road_forecast/"
+          cp michigan-rolling-backtest/archive.py "$staging/michigan-rolling-backtest/"
+          cp michigan-2015-backtest/road_replay.py "$staging/michigan-2015-backtest/"
           npx --yes @railway/cli@5.20.0 up "$staging" --path-as-root --ci \
             --project 14cc36c4-2a0b-4933-b403-6478ea9cb94f \
             --environment dca93547-9796-40e8-a0f4-97e409b54d5d \

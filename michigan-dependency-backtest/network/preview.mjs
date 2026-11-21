@@ -1,6 +1,8 @@
 import { readFile } from "node:fs/promises";
 import { createServer } from "node:http";
 import { createHash } from "node:crypto";
+import { execFile } from "node:child_process";
+import { join } from "node:path";
 
 const assets = new Map([
   ["/", ["counties.html", "text/html"]],
@@ -33,7 +35,8 @@ assets.set("/healthz", [Buffer.from("ok\n"), "text/plain"]);
 
 async function forecastAsset(path) {
   const schedule = path === "/forecast/schedule.json";
-  const file = schedule
+  const file = path === "/forecast/original.json" ? new URL("forecast-original.json", import.meta.url)
+    : schedule
     ? process.env.SCHEDULE_FORECAST_FILE ?? new URL("forecast-schedule.json", import.meta.url)
     : process.env.FORECAST_STATUS_FILE ?? new URL("forecast-status.json", import.meta.url);
   let data;
@@ -54,6 +57,26 @@ async function forecastAsset(path) {
   }
   if (path === "/forecast/status.json") return [Buffer.from(JSON.stringify(data)), "application/json"];
   return issueBytes ? [issueBytes, "application/json"] : null;
+}
+
+const volume = process.env.RAILWAY_VOLUME_MOUNT_PATH;
+const trackingFolder = process.env.SCHEDULE_TRACKER_DIR ?? (volume && join(volume, "forecast-tracking"));
+
+function startTracking() {
+  if (!volume || !trackingFolder) return;
+  let running = false;
+  function check() {
+    if (running) return;
+    running = true;
+    execFile("python3", ["-m", "road_forecast.schedule_tracker", trackingFolder, "forecast-original.json"],
+      { timeout: 360_000 }, (error, stdout, stderr) => {
+        running = false;
+        if (stdout.trim()) console.log(stdout.trim());
+        if (error) console.error("Weekly forecast tracker failed", stderr.trim() || error.message);
+      });
+  }
+  check();
+  setInterval(check, 5 * 60_000).unref();
 }
 
 const server = createServer(async (request, response) => {
@@ -85,13 +108,23 @@ const server = createServer(async (request, response) => {
     return;
   }
   let asset = assets.get(path);
-  if (path === "/forecast/status.json" || path === "/forecast/issue.json" || path === "/forecast/schedule.json") {
+  if (["/forecast/status.json", "/forecast/issue.json", "/forecast/schedule.json", "/forecast/original.json"].includes(path)) {
     try {
       asset = await forecastAsset(path);
     } catch (error) {
       console.error("Forecast read failed", error.message);
       response.writeHead(503, { "Cache-Control": "no-store" }).end();
       return;
+    }
+  }
+  if (path === "/forecast/tracking.json" && trackingFolder) {
+    try {
+      asset = [await readFile(join(trackingFolder, "tracking.json")), "application/json"];
+    } catch (error) {
+      if (error.code !== "ENOENT") {
+        response.writeHead(503, { "Cache-Control": "no-store" }).end();
+        return;
+      }
     }
   }
   if (!asset) {
@@ -109,4 +142,7 @@ const server = createServer(async (request, response) => {
 
 const port = Number(process.env.PORT ?? 4174);
 const host = process.env.BIND_HOST ?? (process.env.PORT ? "0.0.0.0" : "127.0.0.1");
-server.listen(port, host, () => console.log(`Michigan Project Network listening on ${host}:${server.address().port}`));
+server.listen(port, host, () => {
+  console.log(`Michigan Project Network listening on ${host}:${server.address().port}`);
+  startTracking();
+});

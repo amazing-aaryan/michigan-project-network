@@ -113,6 +113,8 @@ function showProject(node, row, county, snapshotDate) {
   if (row.noticeReview) {
     add(node, "p", "The estimate uses the draft letting date and historical advertisement timing. No matching job was found in the checked ads. The archive is incomplete, and the schedule may change.");
     add(node, "a", "MDOT bid notice index").href = evidenceURL({ url: row.noticeReview.index_url });
+    add(node, "p", "Follow the original forecast and any bid outcomes.");
+    add(node, "a", "View the weekly bid tracker").href = "/forecast/#tracking-heading";
   }
   add(node, "h4", "Source evidence");
   const list = add(node, "ul");

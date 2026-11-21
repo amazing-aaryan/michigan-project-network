@@ -82,6 +82,50 @@ fetch("/forecast/status.json", { cache: "no-store" })
 
 const day = new Intl.DateTimeFormat("en-US", { dateStyle: "medium", timeZone: "UTC" });
 const showDay = iso => day.format(new Date(iso));
+const outcomeLabels = {
+  pending: "No matched ad yet",
+  in_window: "Advertised in window",
+  early: "Advertised before window",
+  late: "Advertised after window",
+  preexisting: "Advertised by the issue date",
+  date_unknown: "Matched notice, exact ad date unverified",
+  window_elapsed_unresolved: "Window passed, outcome unverified",
+};
+
+function showTracking(tracking) {
+  const observed = tracking.outcomes.filter(row => row.actual).length;
+  const hits = tracking.outcomes.filter(row => row.state === "in_window").length;
+  const status = element("tracking-status");
+  status.textContent = `Checked ${formatTime(tracking.checked_at)} ET · ${hits} in window · ${observed} with dated ads · ${tracking.outcomes.length} tracked`;
+  status.append(document.createElement("br"));
+  status.append(tracking.state === "partial"
+    ? "Some official reports were unavailable. Verified outcomes are retained while the check retries."
+    : `Next weekly check ${formatTime(tracking.next_check_at)} ET.`);
+  element("tracking-download").hidden = false;
+  for (const row of tracking.outcomes) {
+    const item = append(element("tracking-projects"), "li", "");
+    append(item, "h3", row.title);
+    append(item, "p", `${row.counties.join(", ")} · JobNet ${row.job}`);
+    append(item, "p", `Original window ${showDay(row.window.earliest)} – ${showDay(row.window.latest)}`);
+    const line = append(item, "p", outcomeLabels[row.state]);
+    const match = row.actual ?? row.undated_match;
+    if (match) {
+      if (row.actual) line.append(" · " + showDay(match.ad_day));
+      line.append(" · ");
+      append(line, "a", "Official bid notice").href = evidenceURL({ url: match.source_url, page: match.page });
+    }
+  }
+}
+
+fetch("/forecast/tracking.json", { cache: "no-store" })
+  .then(response => {
+    if (!response.ok) throw new Error(String(response.status));
+    return response.json();
+  })
+  .then(showTracking)
+  .catch(() => {
+    element("tracking-status").textContent = "The latest weekly bid check is unavailable.";
+  });
 
 function showSchedule(issue) {
   const stale = Date.now() - Date.parse(issue.cutoff) >= 8 * 86_400_000;
