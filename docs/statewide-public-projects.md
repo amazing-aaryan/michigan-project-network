@@ -1,5 +1,7 @@
 # Michigan public project source audit
 
+[Exact package verification across all 14 groups](statewide-package-verification-2026-11-20.md)
+
 Reviewed November 20, 2026, Eastern time. Scope is public projects located in Michigan, across industries and federal, tribal, state, local, education, transit and utility buyers. An industry or buyer appearing here means a source was reviewed. Statewide project and solicitation coverage remains incomplete.
 
 The forecast target is a first public competitive solicitation for an exact buyer and work package within 365 days. Record the named plan or approval, exact job or package ID, responsible buyer, and public date. Admit a project only when the effective plan is reconciled and prior-ad coverage is established from the earliest possible advertisement date through the cutoff. Treat an open advertisement or historical bid tab as already observed. A grant, capital authorization, estimate, financing award, or design status can establish a planning stage and cannot establish solicitation history. Leave projects with incomplete or conflicting evidence unranked.
