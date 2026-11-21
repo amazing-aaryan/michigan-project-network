@@ -1,3 +1,5 @@
+import { evidenceURL } from "/graph-data.mjs";
+
 const element = id => document.getElementById(id);
 const formatTime = stamp => new Intl.DateTimeFormat("en-US", {
   timeZone: "America/Detroit", dateStyle: "medium", timeStyle: "short",
@@ -20,7 +22,7 @@ function sourceLink(parent, source) {
 
 function show({ latest_attempt: attempt, issue, scheduled_service_verified: scheduled }) {
   const status = element("status");
-  const stale = issue && (attempt.state !== "success"
+  const stale = issue && (attempt?.state !== "success"
     || Date.now() - Date.parse(issue.cutoff) >= 8 * 86_400_000);
   status.dataset.stale = String(Boolean(stale || (attempt && attempt.state !== "success")));
   if (!issue) {
@@ -76,4 +78,53 @@ fetch("/forecast/status.json", { cache: "no-store" })
   .then(show)
   .catch(() => {
     element("status").textContent = "Forecast status is unavailable.";
+  });
+
+const day = new Intl.DateTimeFormat("en-US", { dateStyle: "medium", timeZone: "UTC" });
+const showDay = iso => day.format(new Date(iso));
+
+function showSchedule(issue) {
+  const stale = Date.now() - Date.parse(issue.cutoff) >= 8 * 86_400_000;
+  element("schedule-status").textContent =
+    `${stale ? "Last published issue" : "Issued"} ${showDay(issue.cutoff_day)} · ${issue.scope} · ${issue.projects.length} projects`;
+  const check = issue.notice_review;
+  element("schedule-coverage").textContent =
+    `Ranges depend on MDOT’s draft letting dates. No matching job was found in the checked notices (${check.lettings_checked} recent letting reports, plus archived records). Calibrated probabilities are unavailable.`;
+  element("schedule-issue").hidden = false;
+  const group = element("schedule-years");
+  for (const year of ["2026", "2027"]) {
+    const section = append(group, "section", "");
+    append(section, "h3", year + " expected ads");
+    const projects = issue.projects.filter(row => row.window.central.startsWith(year));
+    if (!projects.length) {
+      append(section, "p", "No reviewed predictions for this year in this issue.");
+      continue;
+    }
+    const list = append(section, "ul", "");
+    list.className = "schedule-list";
+    for (const row of projects) {
+      const item = append(list, "li", "");
+      append(item, "h4", row.title);
+      append(item, "p", `${row.counties.join(", ")} · JobNet ${row.job} · Expected ad ${showDay(row.window.earliest)} – ${showDay(row.window.latest)}`);
+      append(item, "p", row.reason);
+      const sources = append(item, "ul", "");
+      for (const source of row.sources) {
+        const line = append(sources, "li", "");
+        const link = append(line, "a", source.label);
+        link.href = evidenceURL(source);
+        if (source.day) line.append(" · " + showDay(source.day));
+        if (source.passage) append(line, "p", source.passage);
+      }
+    }
+  }
+}
+
+fetch("/forecast/schedule.json", { cache: "no-store" })
+  .then(response => {
+    if (!response.ok) throw new Error(String(response.status));
+    return response.json();
+  })
+  .then(showSchedule)
+  .catch(() => {
+    element("schedule-status").textContent = "No published Michigan schedule issue is available.";
   });

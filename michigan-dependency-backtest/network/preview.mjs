@@ -32,8 +32,10 @@ for (const [path, [file, type]] of assets) {
 assets.set("/healthz", [Buffer.from("ok\n"), "text/plain"]);
 
 async function forecastAsset(path) {
-  const file = process.env.FORECAST_STATUS_FILE
-    ?? new URL("forecast-status.json", import.meta.url);
+  const schedule = path === "/forecast/schedule.json";
+  const file = schedule
+    ? process.env.SCHEDULE_FORECAST_FILE ?? new URL("forecast-schedule.json", import.meta.url)
+    : process.env.FORECAST_STATUS_FILE ?? new URL("forecast-status.json", import.meta.url);
   let data;
   try {
     data = JSON.parse(await readFile(file, "utf8"));
@@ -83,7 +85,7 @@ const server = createServer(async (request, response) => {
     return;
   }
   let asset = assets.get(path);
-  if (path === "/forecast/status.json" || path === "/forecast/issue.json") {
+  if (path === "/forecast/status.json" || path === "/forecast/issue.json" || path === "/forecast/schedule.json") {
     try {
       asset = await forecastAsset(path);
     } catch (error) {

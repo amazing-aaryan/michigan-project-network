@@ -1,0 +1,113 @@
+{
+  "reviewed_on": "2026-11-21",
+  "schedule": {
+    "label": "MDOT November projected lettings",
+    "url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Business/Contractors/Bid-Letting/Twelve-Month-Projected-Lettings.pdf?hash=B71A2A920C950C1158D8C4779EC544FF&rev=0f60dd6b809a4eacb0e0643aaccb4ac5",
+    "day": "2026-11-05"
+  },
+  "programs": {
+    "stip": {
+      "label": "MDOT STIP amendment 11",
+      "url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Programs/Planning/STIP/2026-2029-STIP-Amendment-Package.pdf?hash=48A97D4112FA6A04B4944B356F4DAE9C&rev=46c53ac5b95f4011bcb8c6545ba1336e"
+    },
+    "five_year": {
+      "label": "MDOT 2027–2031 Five-Year Transportation Program",
+      "url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Programs/Planning/Five-Year-Transportation-Program/2027-2031-5YTP.pdf?hash=F3F7967F4CF3CAC6322C0C7308589453&rev=3352c5c6ce4046f199aa4840fb3213ca",
+      "day": "2026-11-05"
+    }
+  },
+  "projects": [
+    {
+      "id": "2027-north-us23-outer-island",
+      "job": "221601",
+      "title": "US-23 pathway from Outer Drive to Island Drive",
+      "counties": ["Alpena"],
+      "letting": "2027-01-08",
+      "schedule_page": 1,
+      "program": "stip",
+      "estimate": 1445833,
+      "reason": "MDOT lists a January 8 letting. STIP job 221601 funds the matching nonmotorized path as FY2027 construction. MDOT also held a public meeting on that extension and anticipated construction in summer 2027.",
+      "additional_source": {
+        "label": "MDOT pathway public meeting notice",
+        "url": "https://www.michigan.gov/mdot/news-outreach/pressreleases/2026/07/23/aug-6-meeting-in-alpena-township-to-discuss-us-23-pathway-extension",
+        "day": "2026-07-23",
+        "passage": "MDOT described a planned pathway extension linking Island Drive to South Partridge Point Road and Outer Drive."
+      }
+    },
+    {
+      "id": "2027-superior-us45-baltimore-river",
+      "job": "227108",
+      "title": "US-45 resurfacing from the Gogebic County line to the Baltimore River",
+      "counties": ["Ontonagon"],
+      "letting": "2027-01-08",
+      "schedule_page": 2,
+      "program": "stip",
+      "program_url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Programs/Planning/STIP/2026-2029-STIP-Amendment-Package.pdf?hash=7ADFC589B64C7C9A14E59B94C606E650&rev=cfe27c6cbf5643f0a000a75b158d1fef",
+      "estimate": 6466000,
+      "reason": "MDOT lists a January 8 letting. STIP job 227108 funds milling and resurfacing on the same section in Ontonagon County.",
+      "additional_source": {
+        "label": "MDOT significant projects report",
+        "url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Business/Contractors/Bid-Letting/Twelve-Month-Significant-Projects.pdf?hash=8B925C540418487E010A4282ADCB65A1&rev=7d15b28f366d4791add10b47c46d94ea",
+        "day": "2026-11-05",
+        "page": 1,
+        "passage": "The significant projects report confirms both endpoints and the January 8 projected letting."
+      }
+    },
+    {
+      "id": "2027-bay-i69-lake-george-newark",
+      "job": "208831",
+      "title": "I-69 reconstruction from Lake George Road to Newark Road",
+      "counties": ["Lapeer"],
+      "letting": "2027-01-22",
+      "schedule_page": 2,
+      "program": "stip",
+      "program_url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Programs/Planning/STIP/2026-2029-STIP-Amendment-Package.pdf?hash=5008BF2848BC10AAF4C1C500D46A88DD&rev=5f20f3dde95c479190f192fc6669a7cd",
+      "estimate": 34493286,
+      "reason": "The letting report dates the reconstruction for January 22. The STIP lists the same termini and reconstruction work as FY2027 construction under job 208831."
+    },
+    {
+      "id": "2027-bay-us127-long-lake",
+      "job": "209082",
+      "title": "US-127 resurfacing from Long Lake Road to the Clare–Roscommon county line",
+      "counties": ["Clare", "Roscommon"],
+      "letting": "2027-02-05",
+      "schedule_page": 2,
+      "program": "stip",
+      "estimate": 5060000,
+      "reason": "MDOT schedules a February 5 letting. STIP job 209082 identifies the same segment as funded FY2027 construction with a two-course asphalt overlay."
+    },
+    {
+      "id": "2027-grand-us131-100th",
+      "job": "224553",
+      "title": "US-131 reconstruction north to 100th Street",
+      "counties": ["Kent"],
+      "letting": "2027-07-09",
+      "schedule_page": 4,
+      "program": "five_year",
+      "program_page": 47,
+      "reason": "The July 9 letting describes the same reconstruction from the Grand Elk Railroad to 100th Street as job 224553 in MDOT’s construction program."
+    },
+    {
+      "id": "2027-superior-us2-wakefield",
+      "job": "201228",
+      "title": "US-2 reconstruction from Eddy Street to Pierce Street",
+      "counties": ["Gogebic"],
+      "letting": "2027-08-06",
+      "schedule_page": 4,
+      "program": "stip",
+      "estimate": 5007236,
+      "reason": "MDOT lists an August 6 letting. The STIP funds the matching Wakefield reconstruction segment as the construction phase of job 201228."
+    },
+    {
+      "id": "2027-superior-us2-escanaba",
+      "job": "219531",
+      "title": "US-2 reconstruction from 9th Avenue to Danforth Road",
+      "counties": ["Delta"],
+      "letting": "2027-10-01",
+      "schedule_page": 5,
+      "program": "stip",
+      "estimate": 24171764,
+      "reason": "MDOT lists an October 1 letting. The STIP identifies the same Escanaba limits and assigns construction funding to job 219531."
+    }
+  ]
+}

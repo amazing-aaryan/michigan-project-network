@@ -126,11 +126,11 @@ function showLead(data) {
 function showLive(data) {
   const issue = data.issue;
   if (!issue) {
-    get("live").textContent = "Live forecast · No verified shortlist has been published.";
+    get("live").textContent = "Regional ranking · No verified shortlist has been published.";
     return;
   }
   const stale = data.latest_attempt?.state !== "success" || Date.now() - Date.parse(issue.cutoff) >= 8 * 86_400_000;
-  get("live").textContent = `Live forecast · ${issue.shortlist.length} shortlisted jobs in the ${issue.cutoff_day} issue.`
+  get("live").textContent = `Regional ranking · ${issue.shortlist.length} shortlisted jobs in the ${issue.cutoff_day} issue.`
     + (stale ? " Showing the last verified issue. A fresh issue is pending." : "");
 }
 

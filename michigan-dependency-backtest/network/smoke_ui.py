@@ -143,10 +143,39 @@ def test_forecast(page, base, status):
     assert http_status(base + "/forecast/issue.json") == 503
 
 
+def test_schedule(page, base, schedule):
+    published = json.loads((NETWORK / "forecast-schedule.json").read_bytes())
+    schedule.write_bytes(json_bytes(published))
+    page.goto(base + "/forecast/")
+    expect(page.get_by_role("heading", name="2026 expected ads")).to_be_visible()
+    expect(page.get_by_role("heading", name="2027 expected ads")).to_be_visible()
+    expect(page.locator(".schedule-list > li")).to_have_count(len(published["issue"]["projects"]))
+    expect(page.locator("#schedule-years")).to_contain_text("227108")
+    expect(page.locator("#schedule-years")).to_contain_text("219531")
+    assert http_status(base + "/forecast/schedule.json") == 200
+    page.goto(base + "/?county=26007")
+    expect(page.locator("#predicted-projects")).to_contain_text("US-23 pathway")
+    expect(page.locator("#outlook-projects")).not_to_contain_text("US-23")
+    page.locator("#predicted-projects a").click()
+    expect(page.get_by_role("heading", name="Why a bid ad is likely")).to_be_visible()
+    expect(page.locator("#detail-content")).to_contain_text("$1,445,833")
+    expect(page.get_by_role("link", name="MDOT STIP amendment 11")).to_be_visible()
+    page.goto(base + "/?county=26143")
+    expect(page.locator("#predicted-projects")).to_contain_text("Long Lake Road")
+    page.locator("#predicted-projects a").click()
+    expect(page.locator("#county-heading")).to_have_text("Roscommon County")
+    expect(page.get_by_role("link", name="MDOT bid notice index")).to_be_visible()
+    published["pointer"]["sha256"] = "0" * 64
+    schedule.write_bytes(json_bytes(published))
+    assert http_status(base + "/forecast/schedule.json") == 503
+
+
 def main():
     with TemporaryDirectory() as tmp:
         status = Path(tmp) / "forecast-status.json"
-        env = {**os.environ, "PORT": "0", "BIND_HOST": "127.0.0.1", "FORECAST_STATUS_FILE": str(status)}
+        schedule = Path(tmp) / "forecast-schedule.json"
+        env = {**os.environ, "PORT": "0", "BIND_HOST": "127.0.0.1", "FORECAST_STATUS_FILE": str(status),
+               "SCHEDULE_FORECAST_FILE": str(schedule)}
         with subprocess.Popen(["node", str(NETWORK / "preview.mjs")], env=env, cwd=NETWORK,
                               stdout=subprocess.PIPE, text=True) as server:
             try:
@@ -169,6 +198,8 @@ def main():
                     expect(desktop.locator("#detail")).to_contain_text("208609")
                     assert "/history/?year=2025&node=job%3A208609" in desktop.url
                     test_forecast(desktop, base, status)
+                    test_schedule(desktop, base, schedule)
+                    test_schedule(mobile, base, schedule)
                     browser.close()
                 print("Chromium desktop and 320px mobile, county drill-down, source links, deep links, and forecast state passed")
             finally:

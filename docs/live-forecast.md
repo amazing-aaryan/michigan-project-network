@@ -1,5 +1,22 @@
 # Live Michigan road forecast
 
+## Michigan schedule issue
+
+The county explorer and forecast page publish a dated issue for selected Michigan trunkline jobs. A reviewed row needs an exact-scope match between the MDOT projected letting and a construction program record. Any matching dated or undated advertisement from the checked sources withholds that job. The window is the projected letting minus the historical 90th through 10th percentiles of ad-to-letting lag. The December 2026 issue covers potential ad dates for January 2027 lettings as well as later 2027 opportunities.
+
+The schedule issue is independent of the regional ranking below. It identifies potential bid dates from a draft schedule and does not assert complete notice history, calibrated probability, or a graph advantage. The public issue includes the cutoff, notice checks, reasoning, dates, source links, and JobNet IDs. Manual publication was exercised. The separate weekly regional workflow preserves the schedule asset on deployment, but does not automatically review new statewide schedule editions.
+
+Refresh the reviewed crosswalk in `michigan-rebuild/reviewed/schedule-forecast.json` against current MDOT records, run a fresh official notice scan, and supply its `attempt-data/*.json` plus the retained historical letting cache:
+
+~~~powershell
+python -B forecast.py --refresh --store path/to/live-store --export path/to/live-store/forecast-status.json
+python -B michigan-rebuild/schedule_issue.py path/to/letting-cache path/to/live-store/attempt-data/REFRESH_ID.json michigan-dependency-backtest/network/forecast-schedule.json
+~~~
+
+Deploy the public schedule file alongside the preview assets and verified regional status. Check the digest-validated `/forecast/schedule.json`, both year sections on `/forecast/` and the county detail links.
+
+## Regional ranking
+
 The forecast covers individually identified MDOT trunkline construction jobs in SEMCOG and WATS. Each issue has up to ten jobs and a 365-day first-advertisement window. The published score is fiscal-year rank points. The historical network uses separate checked-bid scorecards.
 
 ## Run and verify

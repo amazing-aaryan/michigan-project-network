@@ -63,6 +63,25 @@ function verifiedProjects(issue, countyLookup) {
   });
 }
 
+function scheduledProjects(issue, countyLookup) {
+  return issue.projects.flatMap(row => {
+    const counties = row.counties.map(name => countyLookup.get(countyName(name))).filter(Boolean);
+    if (!counties.length) return [];
+    return [{
+      ...row,
+      county: counties[0],
+      counties,
+      jobs: [row.job],
+      kind: "forecast",
+      status: "Expected ad " + date(row.window.earliest) + " – " + date(row.window.latest),
+      agency: "Michigan Department of Transportation",
+      window: [row.window.earliest, row.window.latest],
+      asOf: issue.cutoff_day,
+      noticeReview: issue.notice_review,
+    }];
+  });
+}
+
 function showProject(node, row, county, snapshotDate) {
   const heading = add(node, "h3", row.title);
   heading.id = "detail-heading";
@@ -89,8 +108,12 @@ function showProject(node, row, county, snapshotDate) {
     add(fields, "dt", label);
     add(fields, "dd", value);
   }
-  add(node, "h4", row.kind === "current" ? "Why it is listed" : "Why we’re watching it");
+  add(node, "h4", row.kind === "current" ? "Why it is listed" : row.noticeReview ? "Why a bid ad is likely" : "Why we’re watching it");
   add(node, "p", row.reason);
+  if (row.noticeReview) {
+    add(node, "p", "The estimate uses the draft letting date and historical advertisement timing. No matching job was found in the checked ads. The archive is incomplete, and the schedule may change.");
+    add(node, "a", "MDOT bid notice index").href = evidenceURL({ url: row.noticeReview.index_url });
+  }
   add(node, "h4", "Source evidence");
   const list = add(node, "ul");
   for (const source of row.sources) {
@@ -120,6 +143,7 @@ function start(geo, snapshot) {
   let issue = null;
   let liveState = "loading";
   let lastGood = false;
+  let scheduleIssue = null;
   let projects = snapshot.projects;
   let priorSelection;
   let focusedProject;
@@ -153,21 +177,22 @@ function start(geo, snapshot) {
   picker.disabled = false;
   get("boundary-source").href = geo.source;
 
-  function list(id, rows, showAll) {
+  function list(id, rows, county, limit = 4) {
     const node = get(id);
     node.replaceChildren();
-    for (const row of showAll ? rows : rows.slice(0, 4)) {
+    for (const row of county || limit === null ? rows : rows.slice(0, limit)) {
       const item = add(node, "li");
       const link = add(item, "a", row.title);
       link.id = "link-" + row.id;
-      link.href = href(row.county, row.id);
-      add(link, "small", [showAll ? null : counties.get(row.county).name, row.status,
+      const targetCounty = county?.id ?? row.county;
+      link.href = href(targetCounty, row.id);
+      add(link, "small", [county ? null : (row.counties ?? [row.county]).map(id => counties.get(id).name).join(", "), row.status,
         row.kind === "current" ? "Letting " + date(row.letting) : null].filter(Boolean).join(" · "));
       link.addEventListener("click", event => {
         if (event.button || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
         event.preventDefault();
         focusedProject = row.id;
-        select(row.county, row.id, true);
+        select(targetCounty, row.id, true);
       });
     }
   }
@@ -176,7 +201,7 @@ function start(geo, snapshot) {
     const params = new URLSearchParams(location.search);
     const county = counties.get(params.get("county"));
     const name = county ? county.name + " County" : "All counties";
-    const records = county ? projects.filter(row => row.county === county.id) : projects;
+    const records = county ? projects.filter(row => (row.counties ?? [row.county]).includes(county.id)) : projects;
     const selected = records.find(row => row.id === params.get("project"));
     if (county?.id !== priorSelection || !map.dataset.ready) {
       map.setAttribute("viewBox", fit(county?.bounds ?? statewideBounds, county ? 2 : 1.10));
@@ -185,7 +210,7 @@ function start(geo, snapshot) {
       picker.value = county?.id ?? "";
       showMapLabel(county);
     }
-    const covered = new Set(projects.map(row => row.county));
+    const covered = new Set(projects.flatMap(row => row.counties ?? [row.county]));
     for (const [id, path] of paths) {
       path.classList.toggle("has-records", covered.has(id));
       path.classList.toggle("is-selected", id === county?.id);
@@ -197,7 +222,7 @@ function start(geo, snapshot) {
     get("project-lists").hidden = Boolean(selected);
     if (selected) {
       content.replaceChildren();
-      showProject(content, selected, counties.get(selected.county).name + " County", snapshot.as_of);
+      showProject(content, selected, name, snapshot.as_of);
       return;
     }
     const current = records.filter(row => row.kind === "current");
@@ -206,7 +231,11 @@ function start(geo, snapshot) {
     get("current-empty").textContent = current.length
       ? county ? "Advertised work in the source snapshot." : `Showing ${Math.min(4, current.length)} of ${current.length} advertised contracts. Choose a county for its full list.`
       : "No advertised work in this county in the source snapshot.";
-    get("prediction-status").textContent = liveState === "loading" ? "Checking for a published shortlist."
+    const oldSchedule = scheduleIssue && Date.now() - Date.parse(scheduleIssue.cutoff) >= 8 * dayMs;
+    get("prediction-status").textContent = scheduleIssue
+      ? (forecast.length ? `${oldSchedule ? "Last schedule issue" : "Schedule forecast issued"} ${date(scheduleIssue.cutoff_day)} · Bid ad windows`
+        : "No published predictions for this county in this issue.")
+      : liveState === "loading" ? "Checking for a published shortlist."
       : liveState === "unavailable" ? "Published forecast status is unavailable."
         : !issue ? "No verified shortlist has been published."
           : forecast.length ? `${lastGood ? "Last verified issue" : "Published issue"} · ${date(issue.cutoff_day)}`
@@ -214,9 +243,9 @@ function start(geo, snapshot) {
     get("outlook-note").textContent = outlook.length
       ? "Draft schedule estimates and early public signals."
       : "No reviewed outlook records for this county.";
-    list("current-projects", current, Boolean(county));
-    list("predicted-projects", forecast, true);
-    list("outlook-projects", outlook, Boolean(county));
+    list("current-projects", current, county);
+    list("predicted-projects", forecast, county, null);
+    list("outlook-projects", outlook, county);
   }
 
   picker.onchange = () => select(picker.value);
@@ -227,13 +256,21 @@ function start(geo, snapshot) {
   };
   window.addEventListener("popstate", render);
   render();
-  load("/forecast/status.json").then(status => {
-    const predictions = verifiedProjects(status.issue, countyLookup);
-    issue = status.issue;
+  Promise.allSettled([load("/forecast/status.json"), load("/forecast/schedule.json")]).then(([regional, scheduled]) => {
+    const status = regional.status === "fulfilled" ? regional.value : null;
+    scheduleIssue = scheduled.status === "fulfilled" ? scheduled.value : null;
+    issue = status?.issue;
     lastGood = issue && (status.latest_attempt?.state !== "success" || Date.now() - Date.parse(issue.cutoff) >= 8 * dayMs);
-    projects = [...snapshot.projects, ...predictions];
-    liveState = "loaded";
-  }).catch(() => { liveState = "unavailable"; }).finally(render);
+    const scheduleRows = scheduleIssue ? scheduledProjects(scheduleIssue, countyLookup) : [];
+    const forecastIds = new Set(scheduleRows.map(row => row.id));
+    const forecastJobs = new Set(scheduleRows.map(row => row.job));
+    const regionalRows = verifiedProjects(issue, countyLookup).filter(row => !forecastJobs.has(row.jobs[0]));
+    projects = [...snapshot.projects.filter(row => !forecastIds.has(row.id)), ...scheduleRows, ...regionalRows];
+    liveState = status ? "loaded" : "unavailable";
+    const focusId = document.activeElement?.id;
+    render();
+    if (focusId && document.activeElement === document.body) get(focusId)?.focus();
+  });
 }
 
 Promise.all([load("/michigan-counties.json"), load("/county-projects.json")])

@@ -5,16 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Michigan Road Bid Forecast</title>
 <link rel="stylesheet" href="/forecast.css">
-<script defer src="/forecast.js"></script>
+<script type="module" src="/forecast.js"></script>
 </head>
 <body>
 <main>
   <a href="/">County explorer</a> · <a href="/logic/">Math &amp; Logic</a>
   <h1>Michigan Road Bid Forecast</h1>
   <a href="/public-projects/">Statewide public project source coverage</a>
-  <p>Up to 10 regional road jobs ranked for a first MDOT construction advertisement within 365 days.</p>
+  <section aria-labelledby="schedule-heading">
+    <h2 id="schedule-heading">Predicted bid advertisements</h2>
+    <p id="schedule-status" role="status">Loading the latest Michigan schedule forecast.</p>
+    <div id="schedule-issue" hidden>
+      <p id="schedule-coverage"></p>
+      <p><a href="/forecast/schedule.json">Download the published forecast</a> · <a href="/logic/">How the bid windows are estimated</a></p>
+      <div id="schedule-years"></div>
+    </div>
+  </section>
   <section aria-labelledby="refresh-heading">
-    <h2 id="refresh-heading">Source refresh</h2>
+    <h2 id="refresh-heading">Regional ranking source refresh</h2>
+    <p>Separate source checks for the SEMCOG and WATS ranking.</p>
     <p id="status" role="status">Checking the latest refresh.</p>
     <ul id="gaps"></ul>
   </section>

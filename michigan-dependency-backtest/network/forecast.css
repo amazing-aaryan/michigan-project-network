@@ -15,5 +15,11 @@ section { margin: 1.5rem 0; padding: 1rem; background: #fff; border: 1px solid #
 #rows { padding-inline-start: 1.6rem; }
 #rows > li { padding: .8rem 0 .8rem .2rem; border-top: 1px solid #dbe2db; }
 #rows h3, #rows p { margin: 0 0 .45rem; }
+#schedule-years section { border: 0; padding: 0; margin-bottom: 0; }
+.schedule-list { list-style: none; padding: 0; }
+.schedule-list > li { border-top: 1px solid #dbe2db; padding-block: .75rem; }
+.schedule-list h4, .schedule-list p { margin: 0 0 .4rem; }
+.schedule-list ul { padding-inline-start: 1.2rem; }
+.schedule-list ul p { color: #425952; }
 summary { cursor: pointer; }
 li, p { overflow-wrap: anywhere; }
