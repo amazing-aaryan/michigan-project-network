@@ -130,19 +130,70 @@ const trackingPromise = fetch("/forecast/tracking.json", { cache: "no-store" })
     return null;
   });
 
-function showSchedule(issue, tracking) {
+function showDiscovery(discovery) {
+  const leadCounts = discovery.counts;
+  const newsCount = ["Michigan Public", "WEMU", "Michigan Advance"].reduce((total, name) => total + (leadCounts[name] ?? 0), 0);
+  element("discovery-status").textContent = `Checked ${formatTime(discovery.checked_at)} ET · ${leadCounts.schedule_rows ?? 0} projected letting rows · ${leadCounts["Ann Arbor minutes"] ?? 0} final meeting records · ${newsCount} news articles checked · ${discovery.gaps.length} source gaps`;
+  const leads = element("discovery-leads");
+  if (discovery.gaps.length) {
+    const detail = append(element("discovery-status").parentElement, "details", "");
+    append(detail, "summary", "Sources with access or coverage gaps");
+    const list = append(detail, "ul", "");
+    for (const gap of discovery.gaps) append(list, "li", gap.source + " · " + gap.reason);
+  }
+  if (!discovery.leads.length) append(leads, "li", "No qualifying passages from the checked minutes or feeds this week.");
+  for (const lead of discovery.leads) {
+    const item = append(leads, "li", "");
+    const source = lead.sources[0];
+    append(item, "a", lead.title).href = evidenceURL(source);
+    append(item, "p", source.label + " · " + source.day);
+    if (source.passage !== lead.title) append(item, "p", source.passage);
+  }
+  const versions = element("forecast-versions");
+  append(append(versions, "li", ""), "a", "Original seven forecasts · November 21, 2026").href = "/forecast/original.json";
+  for (const row of [...discovery.history].reverse()) {
+    const item = append(versions, "li", "");
+    append(item, "a", row.title + " · " + formatTime(row.issued_at) + " ET").href =
+      "/forecast/versions/" + row.version + ".json";
+    const window = showDay(row.window.earliest) + " – " + showDay(row.window.latest);
+    append(item, "p", "Expected " + window + " · " + row.outcome.state);
+    if (row.outcome.actual) {
+      const ad = row.outcome.actual;
+      append(item, "a", "Official ad · " + showDay(ad.day)).href = evidenceURL(ad);
+    }
+  }
+}
+
+const discoveryPromise = fetch("/forecast/discovery.json", { cache: "no-store" })
+  .then(response => {
+    if (!response.ok) throw new Error(String(response.status));
+    return response.json();
+  }).then(discovery => {
+    showDiscovery(discovery);
+    return discovery;
+  }).catch(() => {
+    element("discovery-status").textContent = "The latest discovery scan is unavailable.";
+    return null;
+  });
+
+function showSchedule(issue, tracking, discovery) {
   const closed = new Set(tracking?.issue_id === issue.id ? tracking.outcomes
     .filter(row => row.state !== "pending").map(row => row.id) : []);
-  const active = issue.projects.filter(row => !closed.has(row.id));
+  const revised = new Set(Object.keys(discovery?.latest ?? {}));
+  const held = new Set(discovery?.holds ?? []);
+  const active = [...issue.projects.filter(row => !closed.has(row.id) && !revised.has(row.job) && !held.has(row.job)),
+    ...(discovery?.projects ?? [])].sort((a, b) => a.window.central.localeCompare(b.window.central));
   const stale = Date.now() - Date.parse(issue.cutoff) >= 8 * 86_400_000;
   element("schedule-status").textContent =
-    `${stale ? "Last published issue" : "Issued"} ${showDay(issue.cutoff_day)} · ${issue.scope} · ${active.length} active forecasts`;
+    `${discovery ? "Updated " + formatTime(discovery.checked_at) + " ET"
+      : (stale ? "Last published issue " : "Issued ") + showDay(issue.cutoff_day)} · ${issue.scope} · ${active.length} active forecasts`;
   const check = issue.notice_review;
   element("schedule-coverage").textContent =
     `Ranges depend on MDOT’s draft letting dates. No matching job was found in the checked notices (${check.lettings_checked} recent letting reports, plus archived records). Calibrated probabilities are unavailable.`;
   element("schedule-issue").hidden = false;
   const group = element("schedule-years");
-  for (const year of ["2026", "2027"]) {
+  const years = [...new Set(["2026", "2027", ...active.map(row => row.window.central.slice(0, 4))])].sort();
+  for (const year of years) {
     const section = append(group, "section", "");
     append(section, "h3", year + " expected ads");
     const projects = active.filter(row => row.window.central.startsWith(year));
@@ -174,7 +225,7 @@ fetch("/forecast/schedule.json", { cache: "no-store" })
     if (!response.ok) throw new Error(String(response.status));
     return response.json();
   })
-  .then(async issue => showSchedule(issue, await trackingPromise))
+  .then(async issue => showSchedule(issue, ...await Promise.all([trackingPromise, discoveryPromise])))
   .catch(() => {
     element("schedule-status").textContent = "No published Michigan schedule issue is available.";
   });

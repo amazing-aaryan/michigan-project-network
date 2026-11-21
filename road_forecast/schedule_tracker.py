@@ -108,7 +108,7 @@ def refresh(folder, baseline, previous):
     first = date.fromisoformat(baseline["cutoff_day"])
     # Overlap recent checks and backfill from the last complete scan after downtime.
     last = date.fromisoformat(previous["last_complete_day"]) if previous.get("last_complete_day") else first
-    lower = max(first - timedelta(days=21), min(day, last) - timedelta(days=42))
+    lower = min(day - timedelta(days=390), max(first - timedelta(days=21), min(day, last) - timedelta(days=42)))
     jobs = {row["job"] for row in baseline["projects"]}
     with TemporaryDirectory() as temp:
         capture = Capture(Path(temp))
@@ -149,6 +149,9 @@ def refresh(folder, baseline, previous):
     atomic_json(folder / "tracking.json", status)
     print(f"Schedule tracker {status['state']}: {len(lettings)} reports, {len(gaps)} gaps, "
           f"{len(incoming)} matched notices. Next weekly check: {status['next_check_at']}.")
+    from road_forecast.weekly_discovery import refresh_discovery
+
+    refresh_discovery(folder, baseline, ads, observed.astimezone(DETROIT), complete_notice_scan=not gaps)
 
 
 def main():
@@ -163,7 +166,7 @@ def main():
     if previous and previous["issue_id"] != baseline["id"]:
         raise ValueError("Stored results belong to another issue")
     due = previous.get("retry_after") or previous.get("next_check_at")
-    if not due or utc_now() >= datetime.fromisoformat(due):
+    if not due or not (args.folder / "discovery.json").exists() or utc_now() >= datetime.fromisoformat(due):
         refresh(args.folder, baseline, previous)
 
 

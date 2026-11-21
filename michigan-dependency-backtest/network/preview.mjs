@@ -69,7 +69,7 @@ function startTracking() {
     if (running) return;
     running = true;
     execFile("python3", ["-m", "road_forecast.schedule_tracker", trackingFolder, "forecast-original.json"],
-      { timeout: 360_000 }, (error, stdout, stderr) => {
+      { timeout: 540_000 }, (error, stdout, stderr) => {
         running = false;
         if (stdout.trim()) console.log(stdout.trim());
         if (error) console.error("Weekly forecast tracker failed", stderr.trim() || error.message);
@@ -117,9 +117,14 @@ const server = createServer(async (request, response) => {
       return;
     }
   }
-  if (path === "/forecast/tracking.json" && trackingFolder) {
+  const version = /^\/forecast\/versions\/([a-f0-9]{64})\.json$/.exec(path);
+  if (trackingFolder && (path === "/forecast/tracking.json" || path === "/forecast/discovery.json" || version)) {
+    const file = version ? join("forecast-versions", version[1] + ".json")
+      : path === "/forecast/discovery.json" ? "discovery.json" : "tracking.json";
     try {
-      asset = [await readFile(join(trackingFolder, "tracking.json")), "application/json"];
+      const raw = await readFile(join(trackingFolder, file));
+      if (version && createHash("sha256").update(raw).digest("hex") !== version[1]) throw new Error("Forecast version digest mismatch");
+      asset = [raw, "application/json"];
     } catch (error) {
       if (error.code !== "ENOENT") {
         response.writeHead(503, { "Cache-Control": "no-store" }).end();

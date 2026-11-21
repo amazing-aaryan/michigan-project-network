@@ -76,7 +76,7 @@ function scheduledProjects(issue, countyLookup) {
       status: "Expected ad " + date(row.window.earliest) + " – " + date(row.window.latest),
       agency: "Michigan Department of Transportation",
       window: [row.window.earliest, row.window.latest],
-      asOf: issue.cutoff_day,
+      asOf: row.issued_at?.slice(0, 10) ?? issue.cutoff_day,
       noticeReview: issue.notice_review,
     }];
   });
@@ -102,6 +102,7 @@ function showProject(node, row, county, snapshotDate) {
   ];
   if (row.letting) facts.push([row.kind === "current" ? "Listed letting" : "Projected letting", date(row.letting)]);
   if (row.window) facts.push(["Conditional ad window", date(row.window[0]) + " – " + date(row.window[1])]);
+  if (row.prior_window) facts.push(["Previous window", date(row.prior_window.earliest) + " – " + date(row.prior_window.latest)]);
   if (row.kind !== "current") facts.push(["Probability", "Unavailable"], ...(row.score == null ? [] : [["Rank points", row.score]]));
   const fields = add(node, "dl");
   for (const [label, value] of facts) {
@@ -264,18 +265,25 @@ function start(geo, snapshot) {
   };
   window.addEventListener("popstate", render);
   render();
-  Promise.allSettled([load("/forecast/status.json"), load("/forecast/schedule.json"), load("/forecast/tracking.json")])
-    .then(([regional, scheduled, tracking]) => {
+  Promise.allSettled([load("/forecast/status.json"), load("/forecast/schedule.json"),
+    load("/forecast/tracking.json"), load("/forecast/discovery.json")])
+    .then(([regional, scheduled, tracking, discovery]) => {
     const status = regional.status === "fulfilled" ? regional.value : null;
     scheduleIssue = scheduled.status === "fulfilled" ? scheduled.value : null;
     issue = status?.issue;
     lastGood = issue && (status.latest_attempt?.state !== "success" || Date.now() - Date.parse(issue.cutoff) >= 8 * dayMs);
-    const scheduleRows = scheduleIssue ? scheduledProjects(scheduleIssue, countyLookup) : [];
+    const changes = discovery.status === "fulfilled" ? discovery.value : null;
+    const replaced = new Set([...Object.keys(changes?.latest ?? {}), ...(changes?.holds ?? [])]);
+    const originalRows = scheduleIssue ? scheduledProjects(scheduleIssue, countyLookup) : [];
+    const freshRows = scheduleIssue && changes ? scheduledProjects({
+      ...scheduleIssue, projects: changes.projects,
+    }, countyLookup) : [];
+    const scheduleRows = [...originalRows.filter(row => !replaced.has(row.job)), ...freshRows];
     if (tracking.status === "fulfilled" && tracking.value.issue_id === scheduleIssue?.id) {
       const outcomes = new Map(tracking.value.outcomes.map(row => [row.id, row]));
-      for (const row of scheduleRows) row.trackedOutcome = outcomes.get(row.id);
+      for (const row of originalRows) row.trackedOutcome = outcomes.get(row.id);
     }
-    const forecastIds = new Set(scheduleRows.map(row => row.id));
+    const forecastIds = new Set([...originalRows, ...freshRows].map(row => row.id));
     const forecastJobs = new Set(scheduleRows.map(row => row.job));
     const regionalRows = verifiedProjects(issue, countyLookup).filter(row => !forecastJobs.has(row.jobs[0]));
     projects = [...snapshot.projects.filter(row => !forecastIds.has(row.id)), ...scheduleRows, ...regionalRows];

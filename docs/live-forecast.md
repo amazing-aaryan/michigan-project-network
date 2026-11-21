@@ -19,7 +19,11 @@ Deploy the public schedule file alongside the preview assets and verified region
 
 The November 21 issue is frozen separately as `forecast-original.json` and must match the original public digest. The hosted preview runs an initial MDOT notice scan and checks again Mondays at 9 a.m. Detroit time. A partial scan retains earlier matches and retries. The attached volume holds the latest scorecard, dated check snapshots, and the original official notice PDFs for matching jobs.
 
-The tracker credits a printed Date Advertised for the exact JobNet ID. It records dates before, within, and after the saved windows and flags notices that predate the forecast. Advertised, elapsed, or date-ambiguous projects leave the active predictions list and remain visible in the scorecard. Missing or unverified dates stay unresolved. The scorecard is based on advertisements, before the later letting or award. Adding projects or issuing new forecast windows still requires a reviewed schedule change.
+The tracker credits a printed Date Advertised for the exact JobNet ID. It records dates before, within, and after the saved windows and flags notices that predate the forecast. Advertised, elapsed, or date-ambiguous projects leave the active predictions list and remain visible in the scorecard. Missing or unverified dates stay unresolved. The scorecard is based on advertisements, before the later letting or award.
+
+The hosted weekly run also reads the current MDOT projected letting PDF and approved statewide STIP construction records. A unique match on a route, location and work type supplies the JobNet ID. An existing forecast's date changes only if that identified scope still matches. An ambiguous, older or missing source does not create a window. A scoped notice scan excludes known ads. New windows and revisions get digest-addressed immutable files, and their outcomes are evaluated independently of the original seven.
+
+Ann Arbor final minutes, Michigan news feeds, and the MDOT press index surface early text leads with a source link and passage. These are candidate signals that need procurement scope and timing evidence before entering the forecast. This is configured coverage, with source failures listed publicly. The first issue, weekly archive and all later window versions are on the forecast page.
 
 ## Regional ranking
 
