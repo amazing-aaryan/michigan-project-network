@@ -22,5 +22,11 @@
   "notice_index": "https://mdotjboss.state.mi.us/BidLetting/getLettingInfo.htm?letting=2026-11-06&index=3",
   "notice_start": "2025-10-01",
   "notice_inventory_reviewed": false,
-  "job_origins": {}
+  "job_origins": {},
+  "supplemental_notice_reports": [
+    {
+      "letting": "2022-08-05",
+      "sha256": "b5752f8aa3eb87a7ebe93982133e20c40ee7568d078fc541107d338b14743901"
+    }
+  ]
 }

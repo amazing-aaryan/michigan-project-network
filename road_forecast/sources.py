@@ -17,7 +17,7 @@ import time
 SEMCOG = "https://www.semcog.org/regional-planning-and-projects/transportation-mobility/regional-plans-programs/transportation-improvement-program-tip/"
 WATS = "https://www.miwats.org/tip/"
 MDOT = "https://mdotjboss.state.mi.us/BidLetting/"
-HOSTS = {"www.semcog.org", "www.miwats.org", "static1.squarespace.com", "mdotjboss.state.mi.us"}
+HOSTS = {"www.semcog.org", "www.miwats.org", "static1.squarespace.com", "mdotjboss.state.mi.us", "umaec.umich.edu"}
 MAX_BODY = 64 * 1024 * 1024
 PHASE = r"CON|PE|PE-S|PES|ROW|UTL"
 SEM_ROW = re.compile(
@@ -305,11 +305,18 @@ def capture_ads(capture, config, day):
     except (SourceError, UnicodeError, ValueError) as error:
         return records, [], [{"source": "MDOT", "reason": str(error)}]
     parser = load_ad_parser()
-    for letting in sorted(date_ for date_ in index.lettings if start <= date_ <= end):
+    all_current = {day for day in index.lettings if start <= day <= end}
+    supplemental = {date.fromisoformat(item["letting"]): item["sha256"]
+                    for item in config.get("supplemental_notice_reports", [])}
+    if any(day >= start or day not in index.lettings for day in supplemental):
+        return records, [], [{"source": "MDOT", "reason": "A supplemental letting is outside the reviewed archive index"}]
+    for letting in sorted(all_current | supplemental.keys()):
         iso = letting.isoformat()
         url = f"{MDOT}getFileByName.htm?fileName={iso}/ads.pdf"
         try:
             path, receipt = capture.get(url, pdf=True)
+            if letting in supplemental and receipt["sha256"] != supplemental[letting]:
+                raise SourceError("Retained historical advertisement report changed")
             text = pdf_text(path, "-layout")
             rows = reconciled_ad_rows(text, iso, parser)
             days.append(iso)

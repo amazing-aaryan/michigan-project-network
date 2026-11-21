@@ -7,6 +7,7 @@ from unittest.mock import patch
 
 from forecast import changes, make_issue, rank, read_json, refresh, writer
 from road_forecast.evaluation import evaluate
+from road_forecast.public_audit import AECTables
 from road_forecast.sources import (
     Capture, Index, SourceError, load_ad_parser, parse_plan, reconciled_ad_rows, safe_url,
 )
@@ -105,6 +106,11 @@ class SourceTests(TestCase):
         self.assertEqual(results[0]["status"], "programmed")
         self.assertEqual(results[0]["scope"], "I-94BL over Black River Rehabilitation")
         self.assertEqual(results[0]["evidence"]["page"], 1)
+
+    def test_university_bundled_tabulation_keeps_both_ids(self):
+        html = ("<h2>Bid Tabulations</h2><table><tr><td>P00024025 &amp; P00024145</td></tr></table>"
+                "<h2>Other list</h2><table><tr><td>P00024731</td></tr></table>")
+        self.assertEqual(AECTables(html).tables["Bid Tabulations"], {"P00024025", "P00024145"})
 
     def test_frozen_ad_parser_extracts_bundle_and_first_ad(self):
         text = ("NOTICE OF ADVERTISEMENTS\n\fCall Number Contract ID\n 004 77032-214965 NH 77032 214965A 26A1124\n"

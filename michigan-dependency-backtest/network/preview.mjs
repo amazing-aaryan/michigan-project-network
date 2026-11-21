@@ -5,6 +5,7 @@ import { createHash } from "node:crypto";
 const assets = new Map([
   ["/", ["index.html", "text/html"]],
   ["/forecast/", ["forecast.html", "text/html"]],
+  ["/public-projects/", ["public-projects.html", "text/html"]],
   ["/forecast.css", ["forecast.css", "text/css"]],
   ["/forecast.js", ["forecast.js", "text/javascript"]],
   ["/style.css", ["style.css", "text/css"]],

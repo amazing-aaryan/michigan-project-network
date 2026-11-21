@@ -70,7 +70,7 @@ jobs:
             exit 0
           fi
           staging=$(mktemp -d)
-          cp "$NETWORK"/{package.json,preview.mjs,index.html,style.css,snapshots.js,view.js,forecast.html,forecast.css,forecast.js,forecast-status.json} "$staging/"
+          cp "$NETWORK"/{package.json,preview.mjs,index.html,style.css,snapshots.js,view.js,forecast.html,forecast.css,forecast.js,public-projects.html,forecast-status.json} "$staging/"
           npx --yes @railway/cli@5.20.0 up "$staging" --path-as-root --ci \
             --project 14cc36c4-2a0b-4933-b403-6478ea9cb94f \
             --environment dca93547-9796-40e8-a0f4-97e409b54d5d \

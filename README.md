@@ -18,6 +18,8 @@ Open [http://127.0.0.1:4174](http://127.0.0.1:4174) and pick **Open I-94 example
 
 Open the [forecast preview](https://michigan-project-network-production.up.railway.app/forecast/) for the source refresh status and the latest verified weekly shortlist when one is available. The [forecast runbook](docs/live-forecast.md) covers ingestion, source review, evidence and deployment.
 
+[Statewide public project source audit](docs/statewide-public-projects.md) covers planning and procurement routes across industries and the evidence required before a project enters the shortlist. [View source coverage](https://michigan-project-network-production.up.railway.app/public-projects/).
+
 ## What the replay found
 
 | Review method | Distinct checked bids in 30 review slots |

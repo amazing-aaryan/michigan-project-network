@@ -183,7 +183,8 @@ def make_issue(rows, ads, cutoff, proof, config, receipts, days, previous):
              "window_start": (local_day + timedelta(days=1)).isoformat(),
              "window_end": (local_day + timedelta(days=365)).isoformat(),
              "coverage": {"region": "SEMCOG and WATS trunkline projects",
-                          "notice_start": config["notice_start"], "checked_lettings": len(days)},
+                          "notice_start": config["notice_start"], "checked_lettings": len(days),
+                          "supplemental_lettings": [day for day in days if day < config["notice_start"]]},
              "counts": counts, "shortlist": shortlist,
              "changes": changes(previous, shortlist, local_day.isoformat())}
     return issue, unknown
