@@ -44,12 +44,14 @@ jobs:
           curl --silent --show-error --fail --max-time 20 \
             https://michigan-project-network-production.up.railway.app/forecast/status.json -o "$RUNNER_TEMP/public-forecast.json"
           python3 -B -m road_forecast.publication --restore-pointer "$RUNNER_TEMP/public-forecast.json" "$FORECAST_STORE"
-      - name: Refresh and export the reviewer snapshot
+      - name: Refresh with Gemini and export the reviewer snapshot
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq poppler-utils
           rc=0
-          python3 -B forecast.py --refresh --store "$FORECAST_STORE" --export "$NETWORK/forecast-status.json" || rc=$?
+          python3 -B forecast.py --refresh --gemini --store "$FORECAST_STORE" --export "$NETWORK/forecast-status.json" || rc=$?
           test "$rc" -eq 0 || test "$rc" -eq 2
       - name: Archive attempts and evidence privately
         run: |
