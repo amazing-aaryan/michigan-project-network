@@ -13,15 +13,17 @@ from road_forecast.sources import Capture, SourceError
 SCHEDULE = "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Business/Contractors/Bid-Letting/Twelve-Month-Projected-Lettings.pdf"
 STIP = "https://mdotgis.state.mi.us/arcgis/rest/services/Planning/MdotStip/FeatureServer"
 MEETINGS = "https://webapi.legistar.com/v1/a2gov/Events"
+DISCOVERY_SCHEMA = 2
 FEEDS = {
     "Michigan Public": ("news", "https://www.michiganpublic.org/news.rss"),
-    "WEMU": ("news", "https://www.wemu.org/tags/ann-arbor.rss"),
+    "WEMU": ("news", "https://www.wemu.org/wemu-news.rss"),
+    "WGVU": ("news", "https://www.wgvunews.org/news.rss"),
     "Michigan Advance": ("news", "https://michiganadvance.com/feed/"),
 }
 MDOT_RELEASES = "https://www.michigan.gov/mdot/news-outreach/pressreleases"
 HOSTS = {"www.michigan.gov", "mdotgis.state.mi.us", "webapi.legistar.com",
          "a2gov.legistar.com", "a2gov.legistar1.com",
-         "www.michiganpublic.org", "www.wemu.org", "michiganadvance.com", "www.michiganadvance.com"}
+         "www.michiganpublic.org", "www.wemu.org", "www.wgvunews.org", "michiganadvance.com", "www.michiganadvance.com"}
 REVIEW_HOLDS = {
     "225196": "Official construction records disagree on the starting limits of US-31.",
     "214893": "The published M-21 letting and construction program need timing reconciliation.",
@@ -29,7 +31,8 @@ REVIEW_HOLDS = {
 }
 FIELDS = ("JOBNET_ID", "CNTY_DESC", "RPT_RTE_NAME", "RPT_LOC_DESC",
           "RPT_WK_DESC", "STIP_FSCL_YR", "SHORT_DESC", "PHASE_STATUS", "STIP_STAT_DESC")
-INFRASTRUCTURE = re.compile(r"road|street|bridge|intersection|sidewalk|pathway|sewer|water main|rail|transit|airport", re.I)
+INFRASTRUCTURE = re.compile(r"road|street|bridge|intersection|sidewalk|pathway|sewer|water main|rail|transit|airport|"
+                            r"computing cent(?:er|re)|data cent(?:er|re)|power substation", re.I)
 ACTION = re.compile(r"construct|reconstruct|rehabilitat|resurfac|improv|design|fund|replac|renovat|expand|pavement", re.I)
 ALREADY = re.compile(r"\b(award(?:ed)?|completed|starts? (?:monday|tuesday|wednesday|thursday|friday)|now open|bid opening)\b", re.I)
 LOOK_AHEAD = re.compile(r"plan|propos|could|would|will|expect|budget|grant|financ|capital|advanc", re.I)
@@ -181,7 +184,13 @@ def candidate_text(value):
 
 
 def excerpt(value):
-    return " ".join(value.split()[:18])
+    clean = " ".join(value.split())
+    parts = clean.split()
+    if len(parts) <= 24:
+        return clean
+    subject = INFRASTRUCTURE.search(clean)
+    start = max(0, len(clean[:subject.start()].split()) - 12) if subject else 0
+    return ("… " if start else "") + " ".join(parts[start:start + 24]) + (" …" if start + 24 < len(parts) else "")
 
 
 def recent_meetings(capture, today):
@@ -374,11 +383,20 @@ def refresh_discovery(folder, baseline, ads, started, *, complete_notice_scan):
             job = original["job"]
             if job in known and known[job][0]["letting"] == original["letting"]:
                 scopes.setdefault(job, scope_key(known[job][0]))
-        if report > baseline["schedule_day"]:
-            original_rows = {row["job"]: row for row in baseline["projects"]}
-            tracked = {**original_rows, **latest}
-            holds = sorted(job for job in tracked if job not in known or
-                           (tracked[job].get("scope_key") or scopes.get(job)) != scope_key(known[job][0]))
+        original_rows = {row["job"]: row for row in baseline["projects"]}
+        tracked = {**original_rows, **latest}
+        holds = []
+        for job, old in tracked.items():
+            identity = old.get("scope_key") or scopes.get(job)
+            pick = known.get(job)
+            if not identity and report > baseline["schedule_day"]:
+                holds.append(job)
+            elif identity and (not pick or scope_key(pick[0]) != identity):
+                holds.append(job)
+            elif pick and pick[0]["letting"] != old["letting"]:
+                earliest = date.fromisoformat(pick[0]["letting"]) - timedelta(days=baseline["lag"]["p90"])
+                if not complete_notice_scan or earliest <= today:
+                    holds.append(job)
     except (OSError, SourceError, RuntimeError, ValueError, KeyError) as error:
         gaps.append({"source": "MDOT plans", "reason": str(error)})
     if not complete_notice_scan:
@@ -420,7 +438,7 @@ def refresh_discovery(folder, baseline, ads, started, *, complete_notice_scan):
             row["outcome"] = {"actual": None, "state": "unresolved"}
     active = [row for job, row in latest.items()
               if job not in prior_jobs and job not in holds and row["window"]["latest"] >= today.isoformat()]
-    snapshot = {"checked_at": started.isoformat(), "counts": counts, "gaps": gaps, "report": report,
+    snapshot = {"schema": DISCOVERY_SCHEMA, "checked_at": started.isoformat(), "counts": counts, "gaps": gaps, "report": report,
                 "latest": latest, "history": history, "leads": leads, "holds": holds,
                 "review_holds": REVIEW_HOLDS, "scopes": scopes,
                 "advertised_jobs": sorted(prior_jobs), "observed": observed,

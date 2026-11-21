@@ -132,7 +132,7 @@ const trackingPromise = fetch("/forecast/tracking.json", { cache: "no-store" })
 
 function showDiscovery(discovery) {
   const leadCounts = discovery.counts;
-  const newsCount = ["Michigan Public", "WEMU", "Michigan Advance"].reduce((total, name) => total + (leadCounts[name] ?? 0), 0);
+  const newsCount = ["Michigan Public", "WEMU", "WGVU", "Michigan Advance"].reduce((total, name) => total + (leadCounts[name] ?? 0), 0);
   element("discovery-status").textContent = `Checked ${formatTime(discovery.checked_at)} ET · ${leadCounts.schedule_rows ?? 0} projected letting rows · ${leadCounts["Ann Arbor minutes"] ?? 0} final meeting records · ${newsCount} news articles checked · ${discovery.gaps.length} source gaps`;
   const leads = element("discovery-leads");
   if (discovery.gaps.length) {

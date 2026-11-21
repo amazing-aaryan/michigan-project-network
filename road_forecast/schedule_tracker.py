@@ -155,6 +155,8 @@ def refresh(folder, baseline, previous):
 
 
 def main():
+    from road_forecast.weekly_discovery import DISCOVERY_SCHEMA
+
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("folder", type=Path)
     parser.add_argument("original_issue", type=Path)
@@ -166,7 +168,9 @@ def main():
     if previous and previous["issue_id"] != baseline["id"]:
         raise ValueError("Stored results belong to another issue")
     due = previous.get("retry_after") or previous.get("next_check_at")
-    if not due or not (args.folder / "discovery.json").exists() or utc_now() >= datetime.fromisoformat(due):
+    discovery_path = args.folder / "discovery.json"
+    schema = json.loads(discovery_path.read_bytes()).get("schema") if discovery_path.exists() else None
+    if not due or schema != DISCOVERY_SCHEMA or utc_now() >= datetime.fromisoformat(due):
         refresh(args.folder, baseline, previous)
 
 
