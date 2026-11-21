@@ -13,6 +13,8 @@ npm --prefix michigan-dependency-backtest/network start
 
 Open [Current forecast](http://127.0.0.1:4174/forecast/). The CLI returns 0 after a complete issue, 2 after a partial attempt, and 1 for an execution or store integrity error. A partial refresh keeps the last validated issue, if any. The public status includes the last attempt, its source-level gaps and the last-good pointer. Forecasts are marked stale after a partial refresh or eight days.
 
+The [public document reader](document-reader.md) retains source-grounded evidence for review. Road refreshes retain their parsed rows under `attempt-data/` before deciding whether to issue a forecast.
+
 ## Source review before the first issue
 
 - Reconcile effective plan versions against approved changes and removals from both official indexes. Record the reviewed index links, plan digest and edition in the source registry. For an accepted amendment, record its official version digest and effective date plus each relevant exact job, phase, year, status, page and quoted excerpt. The runner verifies the cited bytes and passage. An index change or different digest requires renewed review.

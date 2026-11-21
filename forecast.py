@@ -339,7 +339,12 @@ def refresh(store, config, publish_path=None, *, gemini_key=None):
             attempt["gemini"] = gemini_summary
         verified_schedule = service_verified(store, previous)
         attempt_id = sha256(json_bytes(attempt)).hexdigest()
+        data_path = store / "attempt-data" / f"{attempt_id}.json"
+        immutable_json(data_path, {"as_of": cutoff.isoformat(), "plans": rows, "advertisements": ads,
+                                   "notice_lettings": days, "origin_evidence": proof})
         attempt_record = {**attempt, "inputs": capture.receipts, "quarantine": unknown,
+                          "extracted_data": {"path": data_path.relative_to(store).as_posix(),
+                                             "sha256": sha256(data_path.read_bytes()).hexdigest()},
                           "issue_id": None if gaps else issue["id"]}
         if gemini_archive is not None:
             attempt_record["gemini_evidence"] = gemini_archive

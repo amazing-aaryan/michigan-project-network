@@ -1,0 +1,39 @@
+{
+  "publisher_hosts": [
+    "www.semcog.org",
+    "mdotjboss.state.mi.us",
+    "www.michigan.gov",
+    "www.saginaw-mi.com",
+    "umaec.umich.edu",
+    "www.marysville.k12.mi.us",
+    "www.theride.org",
+    "a2gov.legistar.com",
+    "www.a2gov.org",
+    "www.lbwl.com",
+    "www.merit.edu",
+    "www.courts.michigan.gov",
+    "lre-ops.usace.army.mil",
+    "www.lrboi-nsn.gov"
+  ],
+  "documents": [
+    {"group": "roads and bridges", "url": "https://www.semcog.org/wp-content/uploads/2026/08/Aug2026_websiteupdate.pdf", "format": "pdf", "pages": [30], "anchor": "210071", "namespace": "mdot-jobnet", "pdf_mode": "raw", "lines_before": 3, "lines_after": 6, "event_types": ["plan"]},
+    {"group": "roads and bridges", "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2022-08-05/ads.pdf", "format": "pdf", "pages": [7], "anchor": "50111-210071", "namespace": "mdot-contract", "lines_before": 1, "lines_after": 7, "event_types": ["solicitation"]},
+    {"group": "state agency goods and services", "url": "https://www.michigan.gov/dtmb/procurement/contractconnect/bid-proposals", "format": "html", "anchor": "Bid Proposals", "event_types": ["solicitation", "award"]},
+    {"group": "drinking water", "url": "https://www.saginaw-mi.com/DocumentCenter/View/6198/Public-Notice---2026---05-06---Notice-of-Project-Planning-Document-Amendment-Public-Hearing-PDF", "format": "pdf", "pages": [1], "anchor": "Sheridan Avenue", "lines_before": 2, "lines_after": 2, "event_types": ["proposed_change"]},
+    {"group": "drinking water", "url": "https://www.saginaw-mi.com/DocumentCenter/View/6755/Fiscal-Year-2027-Approved-Budget-PDF", "format": "pdf", "pages": [406, 407], "anchor": "Description/ Operational", "lines_before": 3, "lines_after": 7, "event_types": ["plan"]},
+    {"group": "drinking water", "url": "https://www.saginaw-mi.com/bids.aspx?bidID=228", "format": "html", "anchor": "C-1725", "namespace": "saginaw-city-bid", "lines_before": 2, "lines_after": 5, "event_types": ["solicitation"]},
+    {"group": "wastewater and stormwater", "url": "https://www.michigan.gov/egle/-/media/Project/Websites/egle/Documents/Funding/State-Revolving-Fund/CWSRF/Program-Documents/2027/Final-FY2027-CWSRF-IUP.pdf?rev=c1ec35e50e4144f2909b7a7596017f18", "format": "pdf", "pages": [16], "anchor": "6057-01", "namespace": "egle-cwsrf", "lines_before": 1, "lines_after": 1, "event_types": ["funding"]},
+    {"group": "state and higher-education facilities", "url": "https://umaec.umich.edu/for-vendors/bids-proposals/", "format": "html", "anchor": "P00024731", "namespace": "um-aec", "lines_before": 1, "lines_after": 1, "event_types": ["solicitation"]},
+    {"group": "K-12 facilities and equipment", "url": "https://www.marysville.k12.mi.us/district/bond-information/", "format": "html", "anchor": "Elementary Schools Remodeling Bid", "event_types": ["approval", "award"]},
+    {"group": "airports and aviation", "url": "https://www.michigan.gov/mdot/-/media/Project/Websites/MDOT/Travel/Mobility/Aero/Project-development/Advertisements/Professional-Services/Reconstruct-Runway-Visual-Guidance-System-Sandusky-City-Airport.pdf?hash=F1ACA76F9A0792AF94768EA9CFEA9CCF&rev=bd2fb7f5149a4ad9952b7c4c3d5a4331", "format": "pdf", "pages": [1], "anchor": "Reconstruct Runway Visual Guidance System", "event_types": ["solicitation"]},
+    {"group": "transit, rail, ports and marine", "url": "https://www.theride.org/media/2715/download?inline=", "format": "pdf", "pages": [60], "anchor": "Ypsilanti Transit Center", "lines_before": 1, "lines_after": 5, "event_types": ["plan", "solicitation", "funding"]},
+    {"group": "municipal, county and township projects", "url": "https://a2gov.legistar.com/LegislationDetail.aspx?FullText=1&GUID=F6E8ED5B-53BC-4843-9725-3ADE80BCE996&ID=8236893&Options=&Search=", "format": "html", "anchor": "Parks staff solicited proposals through RFP", "namespace": "ann-arbor-rfp", "lines_before": 1, "lines_after": 2, "event_types": ["solicitation"]},
+    {"group": "municipal, county and township projects", "url": "https://www.a2gov.org/finance-and-administrative-services/purchasing/request-for-proposals/", "format": "html", "anchor": "South Barton Pedestrian Bridge", "namespace": "ann-arbor-rfp", "event_types": ["solicitation"]},
+    {"group": "energy and public utilities", "url": "https://www.lbwl.com/sites/default/files/documents/11-17-20296%20Reg.%20BD%20Mtg%20Packet_1.pdf", "format": "pdf", "pages": [11], "event_types": ["plan", "mention"]},
+    {"group": "broadband and telecommunications", "url": "https://www.merit.edu/about/news/lift-up-project-fiber-construction-rfp/", "format": "html", "anchor": "DB Fiber Communications", "lines_before": 2, "lines_after": 2, "event_types": ["solicitation", "award"]},
+    {"group": "health, social services, public safety and justice", "url": "https://www.courts.michigan.gov/4a939a/siteassets/case-documents/uploads/coc/2024/24-000198-mz/2026-04-29-24-000198-mz-136-order-20260429-opin-and-ord-msd.pdf", "format": "pdf", "pages": [5], "anchor": "later rescinded the RFP", "lines_before": 2, "lines_after": 3, "event_types": ["withdrawal", "solicitation"]},
+    {"group": "parks, environment and public lands", "url": "https://www.michigan.gov/dnr/managing-resources/prd/boathouse", "format": "html", "anchor": "Jan. 23, 2026", "lines_before": 0, "lines_after": 1, "event_types": ["approval", "award"]},
+    {"group": "federal and tribal buyers", "url": "https://lre-ops.usace.army.mil/OandM/GLNAV/Stakeholder_Meetings/Detroit_Nov0923/NewLockAtTheSooUpdate.pdf", "format": "pdf", "pages": [8], "anchor": "Contract awarded in July 2022", "lines_before": 3, "lines_after": 2, "event_types": ["award"]},
+    {"group": "federal and tribal buyers", "url": "https://www.lrboi-nsn.gov/news/rfp-professional-services-associated-implentation-epic-electronic-health-record-system", "format": "html", "anchor": "Epic Electronic Health Record", "event_types": ["solicitation"]}
+  ]
+}
