@@ -19,7 +19,7 @@ Deploy the public schedule file alongside the preview assets and verified region
 
 The November 21 issue is frozen separately as `forecast-original.json` and must match the original public digest. The hosted preview runs an initial MDOT notice scan and checks again Mondays at 9 a.m. Detroit time. A partial scan retains earlier matches and retries. The attached volume holds the latest scorecard, dated check snapshots, and the original official notice PDFs for matching jobs.
 
-The tracker credits a printed Date Advertised for the exact JobNet ID. It records dates before, within, and after the saved windows and flags notices that predate the forecast. Missing or unverified dates stay unresolved even after the forecast window. The scorecard is based on advertisements, before the later letting or award.
+The tracker credits a printed Date Advertised for the exact JobNet ID. It records dates before, within, and after the saved windows and flags notices that predate the forecast. Advertised, elapsed, or date-ambiguous projects leave the active predictions list and remain visible in the scorecard. Missing or unverified dates stay unresolved. The scorecard is based on advertisements, before the later letting or award. Adding projects or issuing new forecast windows still requires a reviewed schedule change.
 
 ## Regional ranking
 

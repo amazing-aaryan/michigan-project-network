@@ -170,12 +170,41 @@ def test_schedule(page, base, schedule):
     assert http_status(base + "/forecast/schedule.json") == 503
 
 
+def test_tracking(page, base, schedule, folder):
+    forecast = (NETWORK / "forecast-original.json").read_bytes()
+    schedule.write_bytes(forecast)
+    issue = json.loads(forecast)["issue"]
+    outcomes = [{**row, "state": "pending", "actual": None} for row in issue["projects"]]
+    outcomes[0].update(state="in_window", actual={
+        "ad_day": "2026-12-04",
+        "source_url": "https://mdotjboss.state.mi.us/BidLetting/example.pdf",
+        "page": 2,
+    })
+    folder.mkdir()
+    (folder / "tracking.json").write_bytes(json_bytes({
+        "issue_id": issue["id"], "checked_at": "2026-12-07T14:00:00+00:00",
+        "next_check_at": "2026-12-14T09:00:00-05:00", "state": "checked", "outcomes": outcomes,
+    }))
+    page.goto(base + "/forecast/")
+    expect(page.locator("#tracking-projects > li")).to_have_count(7)
+    expect(page.locator("#tracking-status")).to_contain_text("1 in window")
+    expect(page.locator("#tracking-projects").get_by_role("link", name="Official bid notice")).to_have_attribute(
+        "href", "https://mdotjboss.state.mi.us/BidLetting/example.pdf#page=2")
+    expect(page.locator(".schedule-list:not(#tracking-projects) > li")).to_have_count(6)
+    page.goto(base + "/?county=26007")
+    expect(page.locator("#predicted-projects a")).to_have_count(0)
+    page.goto(base + "/?county=26007&project=2027-north-us23-outer-island")
+    expect(page.get_by_role("link", name="Open official bid notice")).to_be_visible()
+    assert http_status(base + "/forecast/original.json") == 200
+
+
 def main():
     with TemporaryDirectory() as tmp:
         status = Path(tmp) / "forecast-status.json"
         schedule = Path(tmp) / "forecast-schedule.json"
+        tracking = Path(tmp) / "tracking"
         env = {**os.environ, "PORT": "0", "BIND_HOST": "127.0.0.1", "FORECAST_STATUS_FILE": str(status),
-               "SCHEDULE_FORECAST_FILE": str(schedule)}
+               "SCHEDULE_FORECAST_FILE": str(schedule), "SCHEDULE_TRACKER_DIR": str(tracking)}
         with subprocess.Popen(["node", str(NETWORK / "preview.mjs")], env=env, cwd=NETWORK,
                               stdout=subprocess.PIPE, text=True) as server:
             try:
@@ -200,6 +229,7 @@ def main():
                     test_forecast(desktop, base, status)
                     test_schedule(desktop, base, schedule)
                     test_schedule(mobile, base, schedule)
+                    test_tracking(desktop, base, schedule, tracking)
                     browser.close()
                 print("Chromium desktop and 320px mobile, county drill-down, source links, deep links, and forecast state passed")
             finally:

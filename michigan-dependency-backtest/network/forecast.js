@@ -117,20 +117,26 @@ function showTracking(tracking) {
   }
 }
 
-fetch("/forecast/tracking.json", { cache: "no-store" })
+const trackingPromise = fetch("/forecast/tracking.json", { cache: "no-store" })
   .then(response => {
     if (!response.ok) throw new Error(String(response.status));
     return response.json();
   })
-  .then(showTracking)
-  .catch(() => {
+  .then(tracking => {
+    showTracking(tracking);
+    return tracking;
+  }).catch(() => {
     element("tracking-status").textContent = "The latest weekly bid check is unavailable.";
+    return null;
   });
 
-function showSchedule(issue) {
+function showSchedule(issue, tracking) {
+  const closed = new Set(tracking?.issue_id === issue.id ? tracking.outcomes
+    .filter(row => row.state !== "pending").map(row => row.id) : []);
+  const active = issue.projects.filter(row => !closed.has(row.id));
   const stale = Date.now() - Date.parse(issue.cutoff) >= 8 * 86_400_000;
   element("schedule-status").textContent =
-    `${stale ? "Last published issue" : "Issued"} ${showDay(issue.cutoff_day)} · ${issue.scope} · ${issue.projects.length} projects`;
+    `${stale ? "Last published issue" : "Issued"} ${showDay(issue.cutoff_day)} · ${issue.scope} · ${active.length} active forecasts`;
   const check = issue.notice_review;
   element("schedule-coverage").textContent =
     `Ranges depend on MDOT’s draft letting dates. No matching job was found in the checked notices (${check.lettings_checked} recent letting reports, plus archived records). Calibrated probabilities are unavailable.`;
@@ -139,9 +145,9 @@ function showSchedule(issue) {
   for (const year of ["2026", "2027"]) {
     const section = append(group, "section", "");
     append(section, "h3", year + " expected ads");
-    const projects = issue.projects.filter(row => row.window.central.startsWith(year));
+    const projects = active.filter(row => row.window.central.startsWith(year));
     if (!projects.length) {
-      append(section, "p", "No reviewed predictions for this year in this issue.");
+      append(section, "p", "No active predictions for this year in this issue. Original windows remain in the tracker above.");
       continue;
     }
     const list = append(section, "ul", "");
@@ -168,7 +174,7 @@ fetch("/forecast/schedule.json", { cache: "no-store" })
     if (!response.ok) throw new Error(String(response.status));
     return response.json();
   })
-  .then(showSchedule)
+  .then(async issue => showSchedule(issue, await trackingPromise))
   .catch(() => {
     element("schedule-status").textContent = "No published Michigan schedule issue is available.";
   });

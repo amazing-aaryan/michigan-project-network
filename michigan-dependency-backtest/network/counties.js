@@ -113,6 +113,11 @@ function showProject(node, row, county, snapshotDate) {
   if (row.noticeReview) {
     add(node, "p", "The estimate uses the draft letting date and historical advertisement timing. No matching job was found in the checked ads. The archive is incomplete, and the schedule may change.");
     add(node, "a", "MDOT bid notice index").href = evidenceURL({ url: row.noticeReview.index_url });
+    if (row.trackedOutcome?.actual) {
+      const actual = row.trackedOutcome.actual;
+      add(node, "p", "Official ad observed " + date(actual.ad_day));
+      add(node, "a", "Open official bid notice").href = evidenceURL({ url: actual.source_url, page: actual.page });
+    }
     add(node, "p", "Follow the original forecast and any bid outcomes.");
     add(node, "a", "View the weekly bid tracker").href = "/forecast/#tracking-heading";
   }
@@ -228,7 +233,8 @@ function start(geo, snapshot) {
       return;
     }
     const current = records.filter(row => row.kind === "current");
-    const forecast = records.filter(row => row.kind === "forecast");
+    const forecast = records.filter(row => row.kind === "forecast" &&
+      (!row.trackedOutcome || row.trackedOutcome.state === "pending"));
     const outlook = records.filter(row => row.kind === "outlook");
     get("current-empty").textContent = current.length
       ? county ? "Advertised work in the source snapshot." : `Showing ${Math.min(4, current.length)} of ${current.length} advertised contracts. Choose a county for its full list.`
@@ -258,12 +264,17 @@ function start(geo, snapshot) {
   };
   window.addEventListener("popstate", render);
   render();
-  Promise.allSettled([load("/forecast/status.json"), load("/forecast/schedule.json")]).then(([regional, scheduled]) => {
+  Promise.allSettled([load("/forecast/status.json"), load("/forecast/schedule.json"), load("/forecast/tracking.json")])
+    .then(([regional, scheduled, tracking]) => {
     const status = regional.status === "fulfilled" ? regional.value : null;
     scheduleIssue = scheduled.status === "fulfilled" ? scheduled.value : null;
     issue = status?.issue;
     lastGood = issue && (status.latest_attempt?.state !== "success" || Date.now() - Date.parse(issue.cutoff) >= 8 * dayMs);
     const scheduleRows = scheduleIssue ? scheduledProjects(scheduleIssue, countyLookup) : [];
+    if (tracking.status === "fulfilled" && tracking.value.issue_id === scheduleIssue?.id) {
+      const outcomes = new Map(tracking.value.outcomes.map(row => [row.id, row]));
+      for (const row of scheduleRows) row.trackedOutcome = outcomes.get(row.id);
+    }
     const forecastIds = new Set(scheduleRows.map(row => row.id));
     const forecastJobs = new Set(scheduleRows.map(row => row.job));
     const regionalRows = verifiedProjects(issue, countyLookup).filter(row => !forecastJobs.has(row.jobs[0]));
