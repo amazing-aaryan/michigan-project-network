@@ -8,7 +8,9 @@ import json
 import re
 
 from forecast import DEFAULT_STORE, DETROIT, ROOT, atomic_json, effective_rows, fiscal_year, rank, read_json
-from road_forecast.sources import Capture, SourceError, digest, load_ad_parser, parse_plan, pdf_text, reconciled_ad_rows
+from road_forecast.sources import (
+    Capture, SourceError, digest, evidence, load_ad_parser, parse_plan, pdf_text, reconciled_ad_rows,
+)
 
 AEC_PLANS = "https://umaec.umich.edu/projects/all-projects/"
 AEC_BIDS = "https://umaec.umich.edu/for-vendors/bids-proposals/"
@@ -58,12 +60,16 @@ def source_blob(store, receipt):
     return blob
 
 
-def reconcile_road(store, attempt_path, config):
+def retained_road_records(store, attempt_path, config):
     attempt = read_json(attempt_path)
     if not attempt or attempt.get("state") != "partial":
         raise SourceError("The source-readiness audit requires a retained partial road attempt")
-    at = datetime.fromisoformat(attempt["finished_at"])
-    cutoff = at.astimezone(DETROIT).date()
+    if pointer := attempt.get("extracted_data"):
+        relative = Path("attempt-data") / attempt_path.name
+        path = store / relative
+        if pointer["path"] != relative.as_posix() or digest(path.read_bytes()) != pointer["sha256"]:
+            raise SourceError("Stored attempt data did not match its receipt")
+        return read_json(path)
     plans_by_url = {row["url"]: (publisher, row) for publisher, row in config["plans"].items()}
     rows, ads, let_days = [], [], set()
     archive = load_ad_parser()
@@ -81,10 +87,21 @@ def reconcile_road(store, attempt_path, config):
         if letting:
             let_days.add(letting[1])
             body = pdf_text(source_blob(store, receipt), "-layout")
-            ads.extend({**row, "url": url, "sha256": receipt["sha256"]}
+            ads.extend({**row, "evidence": evidence(receipt, row["ad_page"], row["ad_day"],
+                                                    "MDOT advertisement", row["scope"])}
                        for row in reconciled_ad_rows(body, letting[1], archive))
     if len(let_days) != attempt["lettings_checked"] or len(rows) != attempt["plans_parsed"]:
         raise SourceError("Road capture counts did not reconcile to the attempt")
+    return {"plans": rows, "advertisements": ads, "notice_lettings": sorted(let_days)}
+
+
+def reconcile_road(store, attempt_path, config, *, data_out=None):
+    data = retained_road_records(store, attempt_path, config)
+    if data_out is not None:
+        atomic_json(data_out, data)
+    at = datetime.fromisoformat(read_json(attempt_path)["finished_at"])
+    cutoff = at.astimezone(DETROIT).date()
+    rows, ads, let_days = (data[key] for key in ("plans", "advertisements", "notice_lettings"))
     current, conflicts = effective_rows(rows)
     opening = fiscal_year(cutoff + timedelta(days=1))
     closing = fiscal_year(cutoff + timedelta(days=365))
@@ -97,15 +114,16 @@ def reconcile_road(store, attempt_path, config):
         joined = sorted(jobs.intersection(ad["jobs"]))
         if joined and ad["ad_day"] and ad["ad_day"] <= cutoff.isoformat():
             matched_docs.append({"contract": ad["contract"], "advertised": ad["ad_day"],
-                                 "jobs": joined, "page": ad["ad_page"], "url": ad["url"],
-                                 "sha256": ad["sha256"]})
+                                 "jobs": joined, "page": ad["ad_page"], "url": ad["evidence"]["url"],
+                                 "sha256": ad["evidence"]["sha256"]})
     _, counts, _ = rank(rows, ads, cutoff, {}, config["notice_start"])
     if len(set(job for ad in matched_docs for job in ad["jobs"])) != counts["excluded_advertised"]:
         raise SourceError("Exclusion counts did not reconcile to the forecast gate")
     return {
         "reviewed_at": at.isoformat(), "scope": "SEMCOG and WATS trunkline construction",
         "plan_rows": len(rows), "audited_let_days": len(let_days), "notice_history_start": config["notice_start"],
-        "earliest_report": min(let_days), "latest_report": max(let_days), "advertisement_rows": len(ads),
+        "earliest_report": min(let_days, default=None), "latest_report": max(let_days, default=None),
+        "advertisement_rows": len(ads),
         "undated_advertisement_rows": sum(not row["ad_day"] for row in ads),
         "construction_conflicts": len(conflicts), "plan_window_jobs": len(jobs),
         "excluded_ads": counts["excluded_advertised"], "withheld": counts["quarantined"],
@@ -137,8 +155,10 @@ def main():
     parser.add_argument("--attempt", type=Path, required=True)
     parser.add_argument("--store", type=Path, default=DEFAULT_STORE)
     parser.add_argument("--out", type=Path)
+    parser.add_argument("--road-data-out", type=Path, help="Save the reparsed road rows with source provenance")
     args = parser.parse_args()
-    result = {"road": reconcile_road(args.store, args.attempt, read_json(ROOT / "road_forecast/sources.json"))}
+    result = {"road": reconcile_road(args.store, args.attempt, read_json(ROOT / "road_forecast/sources.json"),
+                                     data_out=args.road_data_out)}
     capture = Capture(args.store / "statewide-audit")
     try:
         result["university"] = reconcile_aec(capture)

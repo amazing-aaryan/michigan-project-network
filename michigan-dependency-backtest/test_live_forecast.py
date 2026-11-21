@@ -88,6 +88,20 @@ class ForecastTests(TestCase):
             self.assertEqual(first["issue"], read_json(export)["issue"])
             self.assertEqual(len(list((store / "issues").iterdir())), 1)
 
+    def test_partial_saves_extracted_rows_without_publishing_an_issue(self):
+        with TemporaryDirectory() as temp:
+            store = Path(temp)
+            ads = [ad(["111111"], "2026-11-19")]
+            with patch("forecast.capture_plans", return_value=([row()], [{"reason": "Open amendment"}])), \
+                 patch("forecast.capture_ads", return_value=(ads, ["2026-11-20"], [])), \
+                 patch("forecast.utc_now", return_value=STAMP):
+                status = refresh(store, CONFIG)
+            self.assertIsNone(status["issue"])
+            attempt = read_json(next((store / "attempts").glob("*.json")))
+            data = read_json(store / attempt["extracted_data"]["path"])
+            self.assertEqual(data["plans"], [row()])
+            self.assertEqual(data["advertisements"], ads)
+
 
 class SourceTests(TestCase):
     def test_index_reads_exact_letting_ids_and_https(self):

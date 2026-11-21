@@ -43,9 +43,9 @@ def digest(data):
     return sha256(data).hexdigest()
 
 
-def safe_url(url):
+def safe_url(url, hosts=HOSTS):
     parts = urlsplit(url)
-    if (parts.scheme != "https" or parts.hostname not in HOSTS or parts.username
+    if (parts.scheme != "https" or parts.hostname not in hosts or parts.username
             or parts.password or parts.port not in (None, 443)):
         raise SourceError(f"Unsupported publisher URL: {url}")
     return url
@@ -55,12 +55,13 @@ class Redirects(HTTPRedirectHandler):
     max_redirections = 4
     max_repeats = 2
 
-    def __init__(self, before_request):
+    def __init__(self, before_request, hosts):
         super().__init__()
         self.before_request = before_request
+        self.hosts = hosts
 
     def redirect_request(self, req, fp, code, msg, headers, newurl):
-        safe_url(newurl)
+        safe_url(newurl, self.hosts)
         redirect = super().redirect_request(req, fp, code, msg, headers, newurl)
         if redirect:
             self.before_request()
@@ -68,13 +69,14 @@ class Redirects(HTTPRedirectHandler):
 
 
 class Capture:
-    def __init__(self, root):
+    def __init__(self, root, *, hosts=HOSTS):
         self.root = root
         self.receipts = []
         self.last_request = 0.0
         self.request_count = 0
         self.stop_reason = None
-        self.opener = build_opener(Redirects(self.before_request))
+        self.hosts = hosts
+        self.opener = build_opener(Redirects(self.before_request, hosts))
 
     def before_request(self):
         if self.stop_reason or self.request_count >= 500:
@@ -84,12 +86,12 @@ class Capture:
         self.request_count += 1
 
     def get(self, url, *, pdf=False):
-        safe_url(url)
+        safe_url(url, self.hosts)
         self.before_request()
         request = Request(url, headers={"User-Agent": "Michigan Project Network public records research"})
         try:
             with self.opener.open(request, timeout=45) as response:
-                final_url = safe_url(response.geturl())
+                final_url = safe_url(response.geturl(), self.hosts)
                 if response.status != 200 or response.headers.get("Content-Range"):
                     raise SourceError(f"Unexpected HTTP {response.status}")
                 data = response.read(MAX_BODY + 1)

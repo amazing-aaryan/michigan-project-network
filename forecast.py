@@ -246,8 +246,13 @@ def refresh(store, config, publish_path=None):
                    "lettings_checked": len(days), "jobs_quarantined": len(unknown)}
         verified_schedule = service_verified(store, previous)
         attempt_id = sha256(json_bytes(attempt)).hexdigest()
+        data_path = store / "attempt-data" / f"{attempt_id}.json"
+        immutable_json(data_path, {"plans": rows, "advertisements": ads, "notice_lettings": days,
+                                   "origin_evidence": proof})
         immutable_json(store / "attempts" / f"{attempt_id}.json",
                        {**attempt, "inputs": capture.receipts, "quarantine": unknown,
+                        "extracted_data": {"path": data_path.relative_to(store).as_posix(),
+                                           "sha256": sha256(data_path.read_bytes()).hexdigest()},
                         "issue_id": None if gaps else issue["id"]})
         if not gaps:
             path = store / "issues" / issue["id"] / "issue.json"
