@@ -31,8 +31,7 @@ class GeminiForecastTests(TestCase):
         return status, request
 
     def response(self):
-        return [{"job": "111111", "phase": "", "quote": ""},
-                {"job": "111112", "phase": "PE", "quote": PROGRESS["detail"]}]
+        return [{"job": "111111", "phase": ""}, {"job": "111112", "phase": "PE"}]
 
     def test_gemini_signal_reorders_shadow_and_archive_is_cached(self):
         with TemporaryDirectory() as temp:
@@ -46,6 +45,7 @@ class GeminiForecastTests(TestCase):
             shadow = read_json(first_attempt)["gemini_evidence"]
             self.assertEqual([r["job"] for r in shadow["gemini_top10"]], ["111112", "111111"])
             self.assertEqual(shadow["signals"]["111112"]["source"], PROGRESS)
+            self.assertEqual(shadow["signals"]["111112"]["quote"], PROGRESS["detail"])
             second, request = self.refresh(store, None, ads=[ad(["111113"], "2026-11-19")],
                                            stamp=STAMP + timedelta(hours=1))
             request.assert_not_called()
@@ -63,17 +63,17 @@ class GeminiForecastTests(TestCase):
             self.assertEqual(status["latest_attempt"]["gemini"]["verified_signals"], 1)
             self.assertIsNone(status["issue"])
 
-    def test_hallucinated_quote_cannot_feed_ranking_or_cache(self):
+    def test_unknown_phase_cannot_feed_ranking_or_cache(self):
         with TemporaryDirectory() as temp:
             store = Path(temp)
             reply = self.response()
-            reply[1]["quote"] = "The project is guaranteed to bid."
+            reply[1]["phase"] = "ROW"
             status, _ = self.refresh(store, reply, ads=[ad(["111113"], "2026-11-19")])
             self.assertEqual(status["latest_attempt"]["gemini"]["state"], "partial")
             self.assertEqual(status["latest_attempt"]["gemini"]["comparison"], "withheld")
             self.assertEqual(status["issue"]["shortlist"][0]["job"], "111111")
             self.assertEqual(list((store / "gemini-extractions").glob("*.json")), [])
-            self.assertNotIn("guaranteed", json.dumps(status))
+            self.assertNotIn('"phase": "ROW"', json.dumps(status))
 
     def test_missing_secret_reports_gap_without_a_request(self):
         with TemporaryDirectory() as temp:
@@ -94,7 +94,7 @@ class GeminiForecastTests(TestCase):
             self.assertNotIn(b"fixture-key", request.data)
 
     def test_structured_rest_response_is_decoded(self):
-        payload = [{"job": "111111", "phase": "", "quote": ""}]
+        payload = [{"job": "111111", "phase": ""}]
         envelope = {"candidates": [{"finishReason": "STOP", "content": {"parts": [
             {"thought": True, "text": "Ignored reasoning"},
             {"text": json.dumps(payload)},

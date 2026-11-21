@@ -98,6 +98,10 @@ def in_forecast_window(row, first_year, last_year):
             and row["job_type"] == "trunkline" and first_year <= row["year"] <= last_year)
 
 
+def ranking_score(row, cutoff, progress=False):
+    return -4 * (row["year"] - fiscal_year(cutoff)) + int(progress)
+
+
 def rank(rows, ads, cutoff, proof, notice_start, signals=None):
     first_year = fiscal_year(cutoff + timedelta(days=1))
     last_year = fiscal_year(cutoff + timedelta(days=365))
@@ -124,9 +128,7 @@ def rank(rows, ads, cutoff, proof, notice_start, signals=None):
         else:
             related = [v["evidence"] for (key, role), v in current.items()
                        if key == job and role != "CON" and v["status"] != "removed"]
-            score = -4 * (r["year"] - fiscal_year(cutoff))
-            if signals and job in signals:
-                score += 1
+            score = ranking_score(r, cutoff, progress=bool(signals and job in signals))
             candidates.append({**r, "supporting_evidence": [r["evidence"], proof[job], *related],
                                "score": score, "outcome": "pending"})
     unknown.update(dict.fromkeys(conflicts, "Conflicting current construction records"))

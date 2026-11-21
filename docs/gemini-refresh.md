@@ -1,6 +1,6 @@
 # Gemini record processing
 
-The refresh step reads the GitHub Actions repository secret GEMINI_API_KEY. The Python job sends batches of already public SEMCOG and WATS plan excerpts to Gemini 3.5 Flash-Lite. A response may identify an active or obligated design, right-of-way, or utility phase for the exact construction job. The runner checks the job, phase, fiscal year, recorded status, and verbatim excerpt before accepting a signal. The observations do not establish that any phase is complete.
+The refresh step reads the GitHub Actions repository secret GEMINI_API_KEY. The Python job sends batches of already public SEMCOG and WATS plan excerpts to Gemini 3.5 Flash-Lite. A response may identify an active or obligated design, right-of-way, or utility phase for the exact construction job. The runner checks the job, phase, fiscal year, and recorded status before resolving the selection to the original source excerpt. The observations do not establish that any phase is complete.
 
 Run the same entry point locally with python -B forecast.py --refresh --gemini after supplying GEMINI_API_KEY to that process. The API key is used only in the HTTPS request header. Request bodies contain published job IDs, plan facts, and excerpts. Up to 10 uncached requests per refresh each cover up to 20 jobs. Retries reuse verified batch results from the private archive.
 
