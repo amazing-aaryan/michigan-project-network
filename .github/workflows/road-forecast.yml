@@ -1,0 +1,91 @@
+name: Weekly Michigan road forecast
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 9 * * 1"
+      timezone: America/Detroit
+
+concurrency:
+  group: michigan-road-forecast
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    if: vars.ROAD_FORECAST_AUTOMATION == 'enabled'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      GH_TOKEN: ${{ github.token }}
+      FORECAST_STORE: michigan-dependency-backtest/live-runs
+      NETWORK: michigan-dependency-backtest/network
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Restore latest private archive
+        run: |
+          set -euo pipefail
+          test "$(gh repo view --json visibility --jq .visibility)" = PRIVATE
+          previous=$(gh release list --limit 30 --json tagName --jq '[.[] | .tagName | select(startswith("road-refresh-"))] | first // ""')
+          mkdir -p "$FORECAST_STORE"
+          if [[ -n "$previous" ]]; then
+            gh release download "$previous" --pattern forecast-store.tar.gz
+            tar -xzf forecast-store.tar.gz -C "$FORECAST_STORE"
+            rm forecast-store.tar.gz
+            if [[ "$(gh release view "$previous" --json assets --jq '.assets | any(.name | endswith(".json"))')" == true ]]; then
+              mkdir -p "$FORECAST_STORE/publication"
+              gh release download "$previous" --pattern '*.json' --skip-existing --dir "$FORECAST_STORE/publication"
+            fi
+          fi
+          curl --silent --show-error --fail --max-time 20 \
+            https://michigan-project-network-production.up.railway.app/forecast/status.json -o "$RUNNER_TEMP/public-forecast.json"
+          python3 -B -m road_forecast.publication --restore-pointer "$RUNNER_TEMP/public-forecast.json" "$FORECAST_STORE"
+      - name: Refresh and export the reviewer snapshot
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils
+          rc=0
+          python3 -B forecast.py --refresh --store "$FORECAST_STORE" --export "$NETWORK/forecast-status.json" || rc=$?
+          test "$rc" -eq 0 || test "$rc" -eq 2
+      - name: Archive attempts and evidence privately
+        run: |
+          set -euo pipefail
+          test "$(gh repo view --json visibility --jq .visibility)" = PRIVATE
+          tar -czf forecast-store.tar.gz -C "$FORECAST_STORE" .
+          tag="road-refresh-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT"
+          gh release create "$tag" forecast-store.tar.gz --target "$GITHUB_SHA" \
+            --title "Forecast refresh $GITHUB_RUN_ID/$GITHUB_RUN_ATTEMPT" \
+            --notes "Private evidence and last-good state from the road forecast workflow." --latest=false
+      - name: Deploy existing Railway preview and verify the issue
+        env:
+          RAILWAY_TOKEN: ${{ secrets.ROAD_FORECAST_RAILWAY_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [[ -z "$RAILWAY_TOKEN" ]]; then
+            echo 'Railway deployment is manual until the scoped preview token is configured.' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          staging=$(mktemp -d)
+          cp "$NETWORK"/{package.json,preview.mjs,index.html,style.css,snapshots.js,view.js,forecast.html,forecast.css,forecast.js,forecast-status.json} "$staging/"
+          npx --yes @railway/cli@5.20.0 up "$staging" --path-as-root --ci \
+            --project 14cc36c4-2a0b-4933-b403-6478ea9cb94f \
+            --environment dca93547-9796-40e8-a0f4-97e409b54d5d \
+            --service 0cd74b5e-d845-488b-9cd3-dd14e8ac1972
+          for i in {1..12}; do
+            if curl --silent --fail --max-time 10 https://michigan-project-network-production.up.railway.app/forecast/status.json -o "$staging/served.json" &&
+              python3 -c 'import json,sys; exit(json.load(open(sys.argv[1])) != json.load(open(sys.argv[2])))' "$staging/served.json" "$NETWORK/forecast-status.json"; then
+              if [[ -f "$FORECAST_STORE/latest.json" ]]; then
+                python3 -B -m road_forecast.publication "$FORECAST_STORE" \
+                  --deployment "https://github.com/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+                issue=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["id"])' "$FORECAST_STORE/latest.json")
+                gh release upload "road-refresh-$GITHUB_RUN_ID-$GITHUB_RUN_ATTEMPT" "$FORECAST_STORE/publication/$issue.json"
+              fi
+              exit 0
+            fi
+            sleep 5
+          done
+          exit 1

@@ -3,3 +3,5 @@ __pycache__/
 node_modules/
 .env
 .env.*
+michigan-dependency-backtest/live-runs/
+michigan-dependency-backtest/network/forecast-status.json

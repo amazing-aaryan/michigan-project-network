@@ -1,0 +1,26 @@
+{
+  "plans": {
+    "SEMCOG": {
+      "url": "https://www.semcog.org/wp-content/uploads/2026/08/Aug2026_websiteupdate.pdf",
+      "sha256": "502f6f839999e7410bc2b810c416056c20ac28a95b80659ec44445d8a7b785b6",
+      "effective": "2026-08",
+      "mode": "-raw",
+      "watch": "FY 26-29.*(Amendment|Projects.*List)|FY 2026-2029.*Amendment",
+      "reviewed_links": [],
+      "effective_plan_reviewed": false
+    },
+    "WATS": {
+      "url": "https://www.miwats.org/s/2026-2029-TIP-8-31-2026.pdf",
+      "sha256": "622ee36a06a5f2d11f25014d26aa00c09295efd0dbbabaa4d53940b834e0cbe7",
+      "effective": "2026-08-31",
+      "mode": "-layout",
+      "watch": "2026-2029|2027.*amend|2027.*first call",
+      "reviewed_links": [],
+      "effective_plan_reviewed": false
+    }
+  },
+  "notice_index": "https://mdotjboss.state.mi.us/BidLetting/getLettingInfo.htm?letting=2026-11-06&index=3",
+  "notice_start": "2025-10-01",
+  "notice_inventory_reviewed": false,
+  "job_origins": {}
+}

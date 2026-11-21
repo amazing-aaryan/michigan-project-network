@@ -1,8 +1,12 @@
 import { readFile } from "node:fs/promises";
 import { createServer } from "node:http";
+import { createHash } from "node:crypto";
 
 const assets = new Map([
   ["/", ["index.html", "text/html"]],
+  ["/forecast/", ["forecast.html", "text/html"]],
+  ["/forecast.css", ["forecast.css", "text/css"]],
+  ["/forecast.js", ["forecast.js", "text/javascript"]],
   ["/style.css", ["style.css", "text/css"]],
   ["/snapshots.js", ["snapshots.js", "text/javascript"]],
   ["/view.js", ["view.js", "text/javascript"]],
@@ -12,12 +16,49 @@ for (const [path, [file, type]] of assets) {
 }
 assets.set("/healthz", [Buffer.from("ok\n"), "text/plain"]);
 
-const server = createServer((request, response) => {
+async function forecastAsset(path) {
+  const file = process.env.FORECAST_STATUS_FILE
+    ?? new URL("forecast-status.json", import.meta.url);
+  let data;
+  try {
+    data = JSON.parse(await readFile(file, "utf8"));
+  } catch (error) {
+    if (error.code !== "ENOENT") throw error;
+    data = { latest_attempt: null, issue: null, pointer: null };
+  }
+  let issueBytes;
+  if (data.issue) {
+    // Issue bytes are the Python export's canonical object plus its final newline.
+    issueBytes = Buffer.from(JSON.stringify(data.issue) + "\n");
+    const digest = createHash("sha256").update(issueBytes).digest("hex");
+    if (digest !== data.pointer?.sha256 || data.issue.id !== data.pointer?.id) {
+      throw new Error("Published issue digest mismatch");
+    }
+  }
+  if (path === "/forecast/status.json") return [Buffer.from(JSON.stringify(data)), "application/json"];
+  return issueBytes ? [issueBytes, "application/json"] : null;
+}
+
+const server = createServer(async (request, response) => {
   if (request.method !== "GET" && request.method !== "HEAD") {
     response.writeHead(405, { Allow: "GET, HEAD" }).end();
     return;
   }
-  const asset = assets.get(request.url.split("?", 1)[0]);
+  const path = request.url.split("?", 1)[0];
+  if (path === "/forecast") {
+    response.writeHead(308, { Location: "/forecast/" }).end();
+    return;
+  }
+  let asset = assets.get(path);
+  if (path === "/forecast/status.json" || path === "/forecast/issue.json") {
+    try {
+      asset = await forecastAsset(path);
+    } catch (error) {
+      console.error("Forecast read failed", error.message);
+      response.writeHead(503, { "Cache-Control": "no-store" }).end();
+      return;
+    }
+  }
   if (!asset) {
     response.writeHead(404).end("Not found");
     return;

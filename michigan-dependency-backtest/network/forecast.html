@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Michigan Road Bid Forecast</title>
+<link rel="stylesheet" href="/forecast.css">
+<script defer src="/forecast.js"></script>
+</head>
+<body>
+<main>
+  <a href="/">Historical project network</a>
+  <h1>Michigan Road Bid Forecast</h1>
+  <p>Up to 10 regional road jobs ranked for a first MDOT construction advertisement within 365 days.</p>
+  <section aria-labelledby="refresh-heading">
+    <h2 id="refresh-heading">Source refresh</h2>
+    <p id="status" role="status">Checking the latest refresh.</p>
+    <ul id="gaps"></ul>
+  </section>
+  <section id="forecast" hidden aria-labelledby="issue-heading">
+    <h2 id="issue-heading">Published shortlist</h2>
+    <p id="coverage"></p>
+    <p><a href="/forecast/issue.json">Download issue JSON</a></p>
+    <ol id="rows"></ol>
+    <h2>Changes since the previous issue</h2>
+    <ul id="changes"></ul>
+  </section>
+</main>
+</body>
+</html>
