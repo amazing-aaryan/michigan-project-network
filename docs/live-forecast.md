@@ -2,7 +2,7 @@
 
 ## Michigan schedule issue
 
-The county explorer and forecast page publish a dated issue for selected Michigan trunkline jobs. A reviewed row needs an exact-scope match between the MDOT projected letting and a construction program record. Any matching dated or undated advertisement from the checked sources withholds that job. The window is the projected letting minus the historical 90th through 10th percentiles of ad-to-letting lag. The December 2026 issue covers potential ad dates for January 2027 lettings as well as later 2027 opportunities.
+The county explorer and forecast page publish a dated issue for selected Michigan trunkline jobs. A reviewed row needs an exact-scope match between the MDOT projected letting and a construction program record. Any matching dated or undated advertisement from the checked sources withholds that job. The window is the projected letting minus the historical 90th through 10th percentiles of ad-to-letting lag. The November 21, 2026 issue covers potential December ads for January 2027 lettings as well as later 2027 opportunities.
 
 The schedule issue is independent of the regional ranking below. It identifies potential bid dates from a draft schedule and does not assert complete notice history, calibrated probability, or a graph advantage. The public issue includes the cutoff, notice checks, reasoning, dates, source links, and JobNet IDs. Manual publication was exercised. The separate weekly regional workflow preserves the schedule asset on deployment, but does not automatically review new statewide schedule editions.
 
