@@ -1,4 +1,4 @@
-"""Chromium smoke checks for the graph, historical links and forecast fallback."""
+"""Chromium smoke checks for county browsing, graph evidence and forecast state."""
 
 import json
 import os
@@ -30,10 +30,55 @@ def examples():
     return json.loads((NETWORK / "reviewed-relationships.json").read_bytes())
 
 
-def test_graph(page, base):
+def test_counties(page, base):
     errors = []
     page.on("pageerror", lambda error: errors.append(str(error)))
     page.goto(base + "/")
+    expect(page.get_by_role("heading", name="Explore Michigan projects")).to_be_visible()
+    paths = page.locator("#county-map path")
+    expect(paths).to_have_count(83)
+    expect(page.locator("#county-select option")).to_have_count(84)
+    zoom = page.locator("#county-map").get_attribute("viewBox")
+    page.locator("#county-map [data-county='26163']").click()
+    expect(page.locator("#county-heading")).to_have_text("Wayne County")
+    assert page.locator("#county-map").get_attribute("viewBox") != zoom
+    expect(page.locator("#current-projects")).to_contain_text("I-94")
+    expect(page.locator("#prediction-status")).to_have_text("No verified shortlist has been published.")
+    expect(page.locator("#outlook-projects")).to_contain_text("M-153")
+    page.locator("#outlook-projects a").first.press("Enter")
+    expect(page.locator("#detail-heading")).to_be_focused()
+    expect(page.locator("#detail-heading")).to_contain_text("M-153")
+    expect(page.locator("#detail-content")).to_contain_text("Conditional ad window")
+    expect(page.locator("#detail-content")).to_contain_text("Potential client")
+    expect(page.locator("#detail-content")).to_contain_text("How long tracked")
+    expect(page.locator("#detail-content")).to_contain_text("Price range")
+    expect(page.locator("#detail-content")).to_contain_text("Probability")
+    assert page.get_by_role("link", name="MDOT projected lettings report").get_attribute("href").endswith("#page=4")
+    page.reload()
+    expect(page.locator("#detail-heading")).to_contain_text("M-153")
+    page.get_by_role("button", name="Back to projects", exact=False).click()
+    expect(page.locator("#current-projects")).to_contain_text("I-94")
+    page.locator("#current-projects a").filter(has_text="I-94").first.click()
+    expect(page.locator("#detail-content")).to_contain_text("MDOT published")
+    expect(page.get_by_role("link", name="MDOT construction advertisement")).to_be_visible()
+    page.go_back()
+    expect(page.locator("#current-projects")).to_contain_text("I-94")
+    page.locator("#county-select").select_option(label="Keweenaw")
+    expect(page.locator("#current-empty")).to_contain_text("No advertised work")
+    page.get_by_role("button", name="Reset map").click()
+    expect(page.locator("#county-heading")).to_have_text("All counties")
+    assert page.locator("#county-map").get_attribute("viewBox") == zoom
+    page.get_by_role("link", name="Math & Logic").click()
+    expect(page.get_by_role("heading", name="How we calculate")).to_be_visible()
+    expect(page.get_by_role("heading", name="Where the information comes from")).to_be_visible()
+    assert page.evaluate("document.documentElement.scrollWidth === innerWidth")
+    assert not errors, errors
+
+
+def test_graph(page, base):
+    errors = []
+    page.on("pageerror", lambda error: errors.append(str(error)))
+    page.goto(base + "/logic/")
     expect(page.get_by_role("heading", name="Reviewed project relationships")).to_be_visible()
     data = examples()
     edges = data["relationships"]
@@ -76,8 +121,8 @@ def test_forecast(page, base, status):
     issue = {"id": "synthetic-test-issue", "cutoff": "2026-11-01T09:00:00-05:00",
              "cutoff_day": "2026-11-01", "window_start": "2026-11-02", "window_end": "2027-11-01",
              "coverage": {"region": "Test fixture"}, "counts": {"quarantined": 4}, "changes": [],
-             "shortlist": [{"job": "111111", "county": "Test county", "scope": "Fixture project",
-                            "year": 2027, "score": 0, "supporting_evidence": []}]}
+             "shortlist": [{"job": "111111", "county": "Wayne", "scope": "Fixture project",
+                            "year": 2027, "score": 0, "plan_cost": 2000000, "supporting_evidence": []}]}
     valid = {**partial, "issue": issue,
              "pointer": {"id": issue["id"], "sha256": sha256(json_bytes(issue)).hexdigest()}}
     status.write_bytes(json_bytes(valid))
@@ -85,10 +130,15 @@ def test_forecast(page, base, status):
     expect(page.locator("#status")).to_contain_text("Stale forecast. Showing the last verified issue.")
     expect(page.locator("#rows")).to_contain_text("Fixture project")
     assert http_status(base + "/forecast/issue.json") == 200
+    page.goto(base + "/?county=26163")
+    expect(page.locator("#prediction-status")).to_contain_text("Last verified issue")
+    page.get_by_role("link", name="Fixture project", exact=False).click()
+    expect(page.locator("#detail-content")).to_contain_text("$2,000,000")
+    expect(page.locator("#detail-content")).to_contain_text("Rank points")
 
     valid["pointer"]["sha256"] = "0" * 64
     status.write_bytes(json_bytes(valid))
-    page.reload()
+    page.goto(base + "/forecast/")
     expect(page.locator("#status")).to_have_text("Forecast status is unavailable.")
     assert http_status(base + "/forecast/issue.json") == 503
 
@@ -107,15 +157,20 @@ def main():
                 with sync_playwright() as playwright:
                     browser = playwright.chromium.launch()
                     desktop = browser.new_page(viewport={"width": 1280, "height": 900})
+                    test_counties(desktop, base)
                     test_graph(desktop, base)
                     mobile = browser.new_page(viewport={"width": 320, "height": 760}, has_touch=True, is_mobile=True)
+                    test_counties(mobile, base)
                     test_graph(mobile, base)
+                    desktop.goto(base + "/?project=elbel")
+                    expect(desktop.locator("#project")).to_have_value("elbel")
+                    assert "/logic/?project=elbel" in desktop.url
                     desktop.goto(base + "/?year=2025&node=job%3A208609")
                     expect(desktop.locator("#detail")).to_contain_text("208609")
                     assert "/history/?year=2025&node=job%3A208609" in desktop.url
                     test_forecast(desktop, base, status)
                     browser.close()
-                print("Chromium desktop and 320px mobile, all source links, historical deep link, forecast fallback passed")
+                print("Chromium desktop and 320px mobile, county drill-down, source links, deep links, and forecast state passed")
             finally:
                 server.terminate()
 

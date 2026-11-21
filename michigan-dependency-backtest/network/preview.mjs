@@ -3,7 +3,12 @@ import { createServer } from "node:http";
 import { createHash } from "node:crypto";
 
 const assets = new Map([
-  ["/", ["graph.html", "text/html"]],
+  ["/", ["counties.html", "text/html"]],
+  ["/logic/", ["graph.html", "text/html"]],
+  ["/counties.css", ["counties.css", "text/css"]],
+  ["/counties.js", ["counties.js", "text/javascript"]],
+  ["/michigan-counties.json", ["michigan-counties.json", "application/json"]],
+  ["/county-projects.json", ["county-projects.json", "application/json"]],
   ["/history/", ["index.html", "text/html"]],
   ["/history/style.css", ["style.css", "text/css"]],
   ["/history/snapshots.js", ["snapshots.js", "text/javascript"]],
@@ -58,6 +63,15 @@ const server = createServer(async (request, response) => {
   const path = requestPath.pathname;
   if (path === "/" && (requestPath.searchParams.has("year") || requestPath.searchParams.has("node"))) {
     response.writeHead(308, { Location: "/history/" + requestPath.search }).end();
+    return;
+  }
+  if (path === "/" && !requestPath.searchParams.has("county") &&
+      (requestPath.searchParams.has("edge") || requestPath.searchParams.has("project"))) {
+    response.writeHead(308, { Location: "/logic/" + requestPath.search }).end();
+    return;
+  }
+  if (path === "/logic") {
+    response.writeHead(308, { Location: "/logic/" + requestPath.search }).end();
     return;
   }
   if (path === "/history") {

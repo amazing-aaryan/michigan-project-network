@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Michigan Projects | County Explorer</title>
+<link rel="stylesheet" href="/graph.css">
+<link rel="stylesheet" href="/counties.css">
+<script type="module" src="/counties.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to projects</a>
+<header>
+  <div class="wrap top">
+    <a class="site-name" href="/">Michigan Project Network</a>
+    <nav aria-label="Main navigation">
+      <a aria-current="page" href="/">County explorer</a>
+      <a href="/logic/">Math &amp; Logic</a>
+      <a href="/forecast/">Live forecast</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <h1>Explore Michigan projects</h1>
+  <p class="intro">Select a county to see documented public work and projects to watch.</p>
+  <div class="explorer">
+    <section class="map-panel" aria-labelledby="map-heading">
+      <div class="map-toolbar">
+        <div>
+          <h2 id="map-heading">Michigan counties</h2>
+          <label for="county-select" class="sr-only">Choose a county</label>
+          <select id="county-select" disabled><option value="">All counties</option></select>
+        </div>
+        <button type="button" id="map-reset" hidden>Reset map</button>
+      </div>
+      <div class="map-frame">
+        <svg id="county-map" viewBox="0 0 720 580" aria-hidden="true"></svg>
+        <span id="map-label" class="map-label" hidden></span>
+      </div>
+      <div class="map-caption">
+        <span><i aria-hidden="true"></i> Has project records</span>
+        <a id="boundary-source" href="https://www.census.gov/geographies/mapping-files/2024/geo/carto-boundary-file.html">County boundaries · U.S. Census</a>
+      </div>
+    </section>
+    <section class="project-panel" aria-labelledby="county-heading">
+      <div class="panel-heading">
+        <h2 id="county-heading">All counties</h2>
+        <p id="coverage" class="muted" role="status">Loading project records.</p>
+      </div>
+      <div id="project-lists">
+        <section class="project-group" aria-labelledby="current-heading">
+          <h3 id="current-heading">Current projects</h3>
+          <p id="current-empty" class="muted">Loading advertised work.</p>
+          <ul class="project-list" id="current-projects"></ul>
+        </section>
+        <section class="project-group" aria-labelledby="predicted-heading">
+          <h3 id="predicted-heading">Predicted projects</h3>
+          <p id="prediction-status" class="muted" role="status"></p>
+          <ul class="project-list" id="predicted-projects"></ul>
+          <h4 id="outlook-heading">Research outlook</h4>
+          <p id="outlook-note" class="muted">Draft schedule estimates and early public signals.</p>
+          <ul class="project-list" id="outlook-projects"></ul>
+        </section>
+      </div>
+      <section class="project-detail" id="project-detail" aria-labelledby="detail-heading" hidden>
+        <button type="button" id="back-to-projects">← Back to projects</button>
+        <div id="detail-content"></div>
+      </section>
+    </section>
+  </div>
+</main>
+</body>
+</html>

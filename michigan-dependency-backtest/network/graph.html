@@ -3,29 +3,45 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Reviewed relationships | Michigan Project Network</title>
+<title>Math &amp; Logic | Michigan Project Network</title>
 <link rel="stylesheet" href="/graph.css">
 <script type="module" src="/graph.js"></script>
 </head>
 <body>
 <header>
   <div class="wrap top">
-    <a class="site-name" aria-current="page" href="/">Michigan Project Network</a>
+    <a class="site-name" href="/">Michigan Project Network</a>
     <nav aria-label="Main navigation">
-      <a href="/history/">Historical road network</a>
-      <a href="/forecast/">Live road forecast</a>
-      <a href="/public-projects/">Source coverage</a>
+      <a href="/">County explorer</a>
+      <a aria-current="page" href="/logic/">Math &amp; Logic</a>
+      <a href="/forecast/">Live forecast</a>
     </nav>
   </div>
 </header>
 <main class="wrap">
-  <h1>Reviewed project relationships</h1>
-  <p class="intro">Each arrow points from enabling work to the project it supports. Select an arrow to read the exact passage and open the original record.</p>
+  <h1>Math &amp; Logic</h1>
+  <div class="method-grid">
+    <section class="panel" aria-labelledby="method-heading">
+      <h2 id="method-heading">How we calculate</h2>
+      <p><strong>Schedule outlook.</strong> An initial ad window spans 35 to 21 days before the projected letting. These are the historical 10th and 90th percentiles of the ad-to-letting lag in 4,483 checked contracts from 2018–2025. The window depends on the draft letting date holding.</p>
+      <p><strong>Live forecast.</strong> Eligible road jobs are ranked from dated plan evidence after the prior-ad and coverage checks. The shortlist targets a first ad within 365 days. Rank points order the list. Calibrated probabilities are unavailable.</p>
+    </section>
+    <section class="panel" aria-labelledby="sources-heading">
+      <h2 id="sources-heading">Where the information comes from</h2>
+      <ol class="information-flow" aria-label="Information flow">
+        <li>Plans, bids, meeting records and news</li>
+        <li>Dated passages matched to project scope</li>
+        <li>County records, watch candidates and reviewed links</li>
+      </ol>
+      <p><a href="/public-projects/">Source coverage</a> · <a href="/history/">Historical road network</a></p>
+    </section>
+  </div>
   <section aria-labelledby="graph-title">
     <div class="toolbar">
-      <h2 id="graph-title">Project graph</h2>
+      <h2 id="graph-title">Reviewed project relationships</h2>
       <label for="project">Show links for <select id="project" disabled><option value="">All reviewed projects</option></select></label>
     </div>
+    <p>Arrows point from enabling work to the project it supports. Select an arrow to read the supporting passage.</p>
     <p id="coverage" class="muted" role="status">Loading reviewed relationships.</p>
     <div class="workspace">
       <div class="diagram" aria-label="Directed relationships" id="diagram"></div>
@@ -37,6 +53,9 @@
   </section>
   <section class="metrics" aria-labelledby="metrics-title">
     <h2 id="metrics-title">What the forecast test found</h2>
+    <p>The pre-plan replay ranked named projects each month. Both models saw the same dated text evidence. The graph model also received relationship messages. Both flagged the one project with a dated ad in the test window. The model without the graph flagged it 66 days ahead and the graph model 35 days ahead.</p>
+    <p class="muted">One testable advertisement leaves statewide forecast accuracy and false-alert rates unknown.</p>
+    <h3>Earlier 2023–2025 plan replay</h3>
     <p id="lead" role="status">Loading historical results.</p>
     <p id="comparison"></p>
     <details id="lead-details" hidden><summary>See matched advertisements and lead times</summary><ol id="lead-list"></ol></details>
