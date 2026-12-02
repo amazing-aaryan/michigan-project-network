@@ -1,0 +1,76 @@
+{
+  "source": "https://glwater.bonfirehub.com/PublicPortal/getPastPublicOpportunitiesSectionData",
+  "public_index": "https://glwater.bonfirehub.com/portal/?tab=pastOpportunities",
+  "observed": "2026-11-30",
+  "response_sha256": "7dbfe58af3ed642f024aa1a1988727fd36bc6fff80c6c15a05052d612e4fe9cb",
+  "opening_dates_in_response": false,
+  "cancellation_dates_in_response": false,
+  "records": [
+    {
+      "package": "O&M:floor covering supply and installation services:fy2025",
+      "status": "cancelled",
+      "ProjectID": "147804",
+      "ReferenceID": "RFB - 0000004",
+      "ProjectName": "Floor Covering Supply and Installation Services",
+      "ProjectStatusID": "5",
+      "ProjectSubStatusID": "2",
+      "IsPublicAward": false,
+      "opportunity_url": "https://glwater.bonfirehub.com/opportunities/147804"
+    },
+    {
+      "package": "O&M:crane rental and maintenance:fy2025",
+      "status": "cancelled",
+      "ProjectID": "166797",
+      "ReferenceID": "REQ-0000668",
+      "ProjectName": "Crane Rental, Maintenance and Repair Services",
+      "ProjectStatusID": "5",
+      "ProjectSubStatusID": "2",
+      "IsPublicAward": false,
+      "opportunity_url": "https://glwater.bonfirehub.com/opportunities/166797"
+    },
+    {
+      "package": "O&M:ash hauling and disposal:fy2026",
+      "status": "cancelled",
+      "ProjectID": "203494",
+      "ReferenceID": "REQ - 0005832",
+      "ProjectName": "Ash Hauling and Disposal Services",
+      "ProjectStatusID": "5",
+      "ProjectSubStatusID": "2",
+      "IsPublicAward": false,
+      "opportunity_url": "https://glwater.bonfirehub.com/opportunities/203494"
+    },
+    {
+      "package": "O&M:hauling disposal of biosolids:fy2026",
+      "status": "cancelled",
+      "ProjectID": "205967",
+      "ReferenceID": "REQ - 0006445",
+      "ProjectName": "As-needed Hauling and Disposal of Biosolids",
+      "ProjectStatusID": "5",
+      "ProjectSubStatusID": "2",
+      "IsPublicAward": false,
+      "opportunity_url": "https://glwater.bonfirehub.com/opportunities/205967"
+    },
+    {
+      "package": "O&M:ash hauling and disposal:fy2026",
+      "status": "cancelled",
+      "ProjectID": "216293",
+      "ReferenceID": "REQ - 0005832-A",
+      "ProjectName": "Ash Hauling and Disposal Services",
+      "ProjectStatusID": "5",
+      "ProjectSubStatusID": "2",
+      "IsPublicAward": false,
+      "opportunity_url": "https://glwater.bonfirehub.com/opportunities/216293"
+    },
+    {
+      "package": "O&M:hauling disposal of biosolids:fy2026",
+      "status": "closed_catalog",
+      "ProjectID": "217657",
+      "ReferenceID": "REQ - 0006445-A",
+      "ProjectName": "As-needed Hauling and Disposal of Biosolids",
+      "ProjectStatusID": "5",
+      "ProjectSubStatusID": "1",
+      "IsPublicAward": false,
+      "opportunity_url": "https://glwater.bonfirehub.com/opportunities/217657"
+    }
+  ]
+}

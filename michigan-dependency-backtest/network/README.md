@@ -2,7 +2,7 @@
 
 The homepage is a county explorer built from the U.S. Census Bureau's 2024 cartographic county boundaries. Click the map or use the county selector to zoom. The dated records combine advertised work and the separate November 21, 2026 research outlook. The Predicted projects section also reads the current verified forecast issue when available. County and project selections can be shared by URL.
 
-[Math & Logic](/logic/) explains the input sources and timing estimates, displays the reviewed project arrows with original source passages, and summarizes the backtests.
+[Math & Logic in the local preview](http://127.0.0.1:4174/logic/) explains the input sources and timing estimates, displays the reviewed project arrows with original source passages, and summarizes the backtests. [Repository architecture](../../docs/architecture.md)
 
 Regenerate the map and dated project snapshot from the repository root using the Census Bureau's `cb_2024_us_county_20m.zip` archive and Python with `pyshp` installed.
 

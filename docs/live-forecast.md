@@ -1,4 +1,36 @@
-# Live Michigan road forecast
+# Live Michigan public bid forecast
+
+## Plans plus text forecasts
+
+The top of the forecast page ranks source-checked packages with the frozen 180-day plans-plus-text model. This is the fitted logistic model from the combined backtest. Live inference loads its verified coefficients and uses dated plan fields and available exact-scope text. Scores rank candidates and are uncalibrated. Buyer schedules or MDOT letting-lag estimates supply the displayed bid windows.
+
+The weekly job pairs completed MDOT notice scans with the matching approved-plan discovery run. It also rechecks selected GLWA packages against the authority's public open and past inventories and checks the Muskegon waterfront park rebid against its city bid index and BidNet listings. Older design, storm-pump, roof and canceled packages have separate source references. Possible same-scope notices withhold an active row. Published editions and notice receipts are retained by digest. Available notice coverage does not establish complete first-ad history.
+
+The model also checks Grand Rapids Public Schools' district index, BidNet and Bonfire listings and reads the district's project schedules and addenda. It checks Michigan DNR's concession register against the agency's active notices. Dates in the DNR register describe planned posting. The active list supplies actual solicitation records and submission deadlines. Chippewa Valley Schools' district advertisements go in the already-advertised section. DTMB bid tabulations and bidder submissions establish prior procurements. They cannot supply a comprehensive current state notice inventory.
+
+Taylor's November minutes confirm board approval of the redesign. Its presentation gives a bid-through-award period, and the available notices do not establish the exact construction package and posting. Royal Oak's waste-collection records give planning intent without a publication window.
+
+Run `python -B -m road_forecast.reviewed_predictions STORE --force` to check a local store. The published models appear at `/forecast/predictions.json`, with previous issues accessible from the history links. The store needs the MDOT tracking and discovery JSON from the same completed scan to include road results.
+
+## Industry coverage
+
+The forecast page combines MDOT bid windows with source-backed dates from other public buyers. Use the industry filter or search by buyer, location, title or reference. County Explorer shows a project under a county when the source identifies the location. Opportunities without a verified county remain in the statewide list.
+
+Michigan DTMB supplies estimated posting months for state purchases across industries. The buyer allows a month on either side. The feed reproduces the public dashboard query and keeps planned new bids and re-bids distinct. It omits unverified current-month additions from the dated forecast and keeps them as leads. SIGMA publication status requires separate confirmation.
+
+Great Lakes Water Authority's monthly procurement pipeline supplies relative time bands and separate work packages. The feed includes the full band to account for the month-only publication date. The public Euna open and past lists are checked on each refresh. A scoped listing removes a forecast from the active list and records the date by which it was observed. Listed closing dates do not establish advertisement dates. The Taylor school presentation gives a bid-through-award period. Muskegon's city update gives the expected bid month for a canceled waterfront park solicitation. SOCRRA's reviewed waste collection record has no supported window and remains a lead.
+
+The Railway process checks these sources on startup and at 9 a.m. Detroit time on Mondays. A partial check retains the relevant previous windows with a stale label and retries. Original and revised windows are saved by digest. The archived version can be opened from each forecast. Industry tags reflect the work described by the buyer. The source set covers selected buyers and stages across industries.
+
+To run the same refresh locally and serve it from the preview:
+
+```powershell
+$env:SCHEDULE_TRACKER_DIR = Join-Path $env:TEMP 'mi-forecast-preview'
+python -B -m road_forecast.industry_forecast $env:SCHEDULE_TRACKER_DIR --force
+npm --prefix michigan-dependency-backtest/network start
+```
+
+[State vendor forecast](https://www.michigan.gov/dtmb/procurement/contractconnect/vendor-opportunity-dashboard) · [GLWA procurement pipeline](https://www.glwater.org/vendors/) · [Taylor bond project](https://www.taylorschools.net/bond) · [Muskegon project update](https://engage.zencity.io/muskegon-mi/en-US/projects/new-park/updates/medc-grant-extended-for-waterfront-park)
 
 ## Michigan schedule issue
 

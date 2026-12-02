@@ -1,18 +1,26 @@
 # Michigan Project Network
 
-Road projects appear in public plans long before contractors see a bid notice. This tool lets a researcher find a planned job, see what the agency had published about its scope and phases, and open the exact PDF page. It also tests whether those relationships would have helped a reviewer find more bids than the plan alone.
+Can a contractor use work a city has already started to see what might go to bid next and decide when to follow up? Michigan Project Network is a prototype that links Michigan public records to expected bid windows and documented dependencies. A seller can browse by county or industry, then open the source behind a forecast.
 
-[Open the Railway demo](https://michigan-project-network-production.up.railway.app/) · [Jump to the I-94 example](https://michigan-project-network-production.up.railway.app/?year=2025&node=job%3A208609)
+[Open the live demo](https://michigan-project-network-production.up.railway.app/) · [Read the demo walkthrough](docs/demo-walkthrough.md) · [See the experiments](#experiments)
 
-## Try it
+## Run the demo locally
 
-Start the Node.js 24 preview from a local clone.
+Install Node.js 24, then run from the repository root. The demo uses a frozen copy of the published forecast inputs and needs no API key.
 
 ```sh
-npm --prefix michigan-dependency-backtest/network start
+npm --prefix michigan-dependency-backtest/network run demo
 ```
 
-Open [the reviewed graph](http://127.0.0.1:4174/) and select an arrow to see the exact passage. The [historical I-94 example](http://127.0.0.1:4174/history/?year=2025&node=job%3A208609) shows same-job phases and shared routes. The [graph and forecast check](docs/graph-and-live-forecast-check.md) documents the browser tests, lead-time findings and live source status.
+Open the [county map](http://127.0.0.1:4174/), choose **Muskegon**, and select **Third Street Wharf waterfront park rebid**. Click the design prerequisite to see the record that connects it to the expected construction bid. **How this was predicted** shows the sources, schedule, and ranking. The graph panel shows the published rank, the paper method inputs, and backtest results. [Open the same project in the live demo](https://michigan-project-network-production.up.railway.app/?county=26121&project=muskegon-third-street-wharf-rebid)
+
+The live forecast publishes conditional bid windows. A rank score orders a review queue. Documented prerequisites are shown where those records exist. The interactive paper example uses fictional outcomes.
+
+## Experiments
+
+- [First-listing replay across 634 packages](research/michigan-plan-first-forecast-2026-11-30/README.md). The relationship walk changed none of the selections at equal review capacity.
+- [Neural comparison across 180, 365, and 730 days](research/michigan-gnn-horizons-2026-11-30/RESULTS.md). At 730 days the models with and without graph messages each found twelve distinct ads using independently dated evidence and five review slots per week.
+- A next experiment would generate candidate follow-on work before it has its own listing, then test the predicted buyer, scope, bid date, and lead time against later notices.
 
 ## Current forecasts
 
@@ -33,7 +41,7 @@ The same-job phase rule moved the I-94 example from rank 6 to 1 in 2025. At the 
 
 ## Check the work
 
-Run these from the repo root with Python 3.10+, Node.js 24 and Git. The commands use committed snapshots and adjudications. See the architecture for the original PDF replay and its external inputs.
+Run these from the repo root with Python, Node.js 24, and Git. Install the Python test dependencies with `python -m pip install beautifulsoup4 PyMuPDF tzdata`. The commands use committed snapshots and adjudications. See the architecture for the original PDF replay and its external inputs.
 
 ```sh
 python -B -m unittest discover -s michigan-dependency-backtest -p 'test*.py'

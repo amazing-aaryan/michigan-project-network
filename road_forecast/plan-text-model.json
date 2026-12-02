@@ -1,0 +1,67 @@
+{
+  "id": "plans-text-180d-2026-11-22",
+  "horizon_days": 180,
+  "training_cutoff": "2026-06-30",
+  "training_notice_counts": {
+    "within_180d": 307,
+    "outside_180d": 219
+  },
+  "training_features_sha256": "a602a0b9b40aedc2348e66740f2eff6ae979c82c66950fd3e62831c7d362c080",
+  "fit_issue_sha256": "cd991c5ba68a9d909447eb83daf64f271a813989227ce804d67aebca64f87199",
+  "fit": {
+    "weights_sha256": "d4e45ecf3f0bfbffb9eb4bb6274b373ab2ba404f145726455d0734148df76f72",
+    "coefficient": [
+      [
+        0.10737819360689524,
+        0.0,
+        -4.503604269377657,
+        2.0044702994141073,
+        -3.027821592031587,
+        -7.42370956537107,
+        -0.6845154577509995,
+        1.2419426997958374,
+        0.7223355406548728,
+        1.7262341512137125,
+        1.5859735545761733,
+        0.16342867115723073,
+        -1.817902667568653,
+        -0.4646655157803067,
+        0.0,
+        0.0,
+        0.023314507428116017,
+        -0.5410999744457393,
+        -0.26641292239784037,
+        0.0
+      ]
+    ],
+    "intercept": [
+      5.061774329925169
+    ],
+    "feature_names": [
+      "candidate",
+      "source",
+      "has_plan",
+      "has_schedule",
+      "days_to_projected_ad",
+      "fiscal_distance",
+      "planned_amount",
+      "record_age",
+      "minutes",
+      "news",
+      "\\bdesign\\b|engineering|geotechnical|site plan",
+      "\\bconstruct\\w*\\b|reconstruct|rehab|replacement|resurfac",
+      "approv\\w*|adopt\\w*|authoriz\\w*",
+      "appropriat|\\bgrant\\b|\\bfund\\w*\\b|bond",
+      "easement|right.of.way|permit",
+      "bid document|bid package|plans and specifications|solicitation",
+      "\\bbridge\\b|\\broad\\b|pavement|corridor|sidewalk",
+      "water|\\bsewer\\b|\\bstorm\\w*\\b",
+      "\\bpark\\b|\\btrail\\b|pavilion",
+      "defer|cancel|pending|draft"
+    ],
+    "classes": [
+      0,
+      1
+    ]
+  }
+}

@@ -9,7 +9,7 @@ main { max-width: 56rem; margin: 0 auto; padding: 1.5rem; }
 h1 { font-size: clamp(1.9rem, 6vw, 3.25rem); line-height: 1.1; letter-spacing: -.04em; }
 h2 { font-size: 1.2rem; margin-top: 0; }
 a { color: #005666; text-underline-offset: .2em; }
-a:focus-visible, summary:focus-visible { outline: 3px solid #006b80; outline-offset: 3px; }
+a:focus-visible, summary:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid #006b80; outline-offset: 3px; }
 section { margin: 1.5rem 0; padding: 1rem; background: #fff; border: 1px solid #c4d0c7; border-radius: .6rem; }
 #status[data-stale="true"] { color: #783900; font-weight: 650; }
 #rows { padding-inline-start: 1.6rem; }
@@ -23,3 +23,21 @@ section { margin: 1.5rem 0; padding: 1rem; background: #fff; border: 1px solid #
 .schedule-list ul p { color: #425952; }
 summary { cursor: pointer; }
 li, p { overflow-wrap: anywhere; }
+.forecast-filters { display: flex; flex-wrap: wrap; gap: .7rem 1rem; }
+.forecast-filters label { flex: 1 1 13rem; display: grid; gap: .25rem; min-width: 0; }
+.forecast-filters select, .forecast-filters input {
+  width: 100%; min-height: 2.6rem; padding: .45rem .65rem; border-radius: .35rem;
+  border: 1px solid #82968c; background: #fff; color: inherit; font: inherit; box-sizing: border-box;
+}
+.outlook-chain {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: .65rem; list-style: none; margin: .9rem 0 0; padding: 0;
+}
+.outlook-chain li { border: 1px solid #c4d0c7; border-radius: .45rem; background: #edf4ef; padding: .7rem; }
+.outlook-chain p { margin: 0; }
+#projects li:target { outline: 2px solid #38736a; outline-offset: .35rem; }
+#more { cursor: pointer; border: 1px solid #82968c; border-radius: .35rem; padding: .45rem .7rem; font: inherit; }
+#more + details { margin-top: .9rem; }
+@media (max-width: 34rem) {
+  .outlook-chain { grid-template-columns: 1fr; }
+}

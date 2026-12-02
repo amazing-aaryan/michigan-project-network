@@ -3,29 +3,76 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Michigan Road Bid Forecast</title>
+<title>Michigan Public Bid Forecast</title>
 <link rel="stylesheet" href="/forecast.css">
 <script type="module" src="/forecast.js"></script>
 </head>
 <body>
 <main>
   <a href="/">County explorer</a> · <a href="/logic/">Math &amp; Logic</a>
-  <h1>Michigan Road Bid Forecast</h1>
+  <h1>Michigan Public Bid Forecast</h1>
+  <p><a href="/outlook/">Explore the 2028–29 transportation outlook</a></p>
   <a href="/public-projects/">Statewide public project source coverage</a>
+  <section aria-labelledby="schedule-heading">
+    <h2 id="schedule-heading">Upcoming projects across Michigan</h2>
+    <p id="schedule-status" role="status">Loading the latest Michigan forecasts.</p>
+    <div id="schedule-issue" hidden>
+      <p id="portfolio-count"></p>
+      <p><a href="/forecast/#schedule-heading">All upcoming projects</a> · <a href="/forecast/?view=ranked#schedule-heading">All model ranks and scores</a></p>
+      <div class="forecast-filters">
+        <label>Industry <select id="forecast-sector"><option value="">All industries</option></select></label>
+        <label>Forecast method <select id="forecast-method"><option value="">All methods</option></select></label>
+        <label>Find a project <input id="forecast-search" type="search" placeholder="Project, buyer or county"></label>
+      </div>
+      <p id="schedule-coverage"></p>
+      <p id="forecast-total" role="status"></p>
+      <div id="schedule-years"></div>
+    </div>
+    <details>
+      <summary>Forecast sources and coverage</summary>
+      <p id="industry-status">Checking non-road forecasts.</p>
+      <ul id="industry-sources" class="schedule-list"></ul>
+      <p><a href="/forecast/industry.json">Download industry forecasts</a> · <a href="/forecast/schedule.json">Download MDOT schedule issue</a></p>
+    </details>
+  </section>
+  <section aria-labelledby="model-heading">
+    <h2 id="model-heading">Ranked forecasts</h2>
+    <p><a href="/logic/#method-heading">How we calculate bid windows and ranks</a></p>
+    <p id="model-status" role="status">Checking the latest model issue.</p>
+    <ol id="model-projects" class="schedule-list"></ol>
+    <details id="model-audit" hidden>
+      <summary>Issue history and notice checks</summary>
+      <p><a href="/forecast/predictions.json">Download latest model issue</a></p>
+      <ul id="model-history" class="schedule-list"></ul>
+      <ul id="model-gaps" class="schedule-list"></ul>
+    </details>
+    <details id="posted-notice-panel" hidden>
+      <summary id="posted-notice-heading">Already advertised</summary>
+      <p>Original school and state bid listings. Dates shown are submission deadlines.</p>
+      <ul id="posted-notices" class="schedule-list"></ul>
+    </details>
+  </section>
+  <section id="municipal-tracking-panel" hidden aria-labelledby="municipal-tracking-heading">
+    <h2 id="municipal-tracking-heading">Track two municipal forecasts</h2>
+    <p>Compare the earliest verified public advertisement with the original forecast window.</p>
+    <ul id="municipal-tracking-projects" class="schedule-list"></ul>
+  </section>
+  <section id="industry-history-panel" hidden aria-labelledby="industry-history-title">
+    <h2 id="industry-history-title">Industry forecast history</h2>
+    <details>
+      <summary>Original and revised windows</summary>
+      <ul id="industry-history" class="schedule-list"></ul>
+    </details>
+    <details id="industry-lead-panel" hidden>
+      <summary>Project leads without a bid window</summary>
+      <ul id="industry-leads" class="schedule-list"></ul>
+    </details>
+  </section>
   <section aria-labelledby="tracking-heading">
     <h2 id="tracking-heading">Track the original seven forecasts</h2>
     <p id="tracking-status" role="status">Checking for bid outcomes.</p>
     <p><a href="/forecast/original.json">Download the original predictions</a><span id="tracking-download" hidden> · <a href="/forecast/tracking.json">Download the latest outcomes</a></span></p>
     <ul id="tracking-projects" class="schedule-list"></ul>
-  </section>
-  <section aria-labelledby="schedule-heading">
-    <h2 id="schedule-heading">Predicted bid advertisements</h2>
-    <p id="schedule-status" role="status">Loading the latest Michigan schedule forecast.</p>
-    <div id="schedule-issue" hidden>
-      <p id="schedule-coverage"></p>
-      <p><a href="/forecast/schedule.json">Download the published forecast</a> · <a href="/logic/">How the bid windows are estimated</a></p>
-      <div id="schedule-years"></div>
-    </div>
   </section>
   <section aria-labelledby="discovery-heading">
     <h2 id="discovery-heading">Weekly project discovery</h2>
@@ -39,10 +86,18 @@
     </details>
   </section>
   <section aria-labelledby="refresh-heading">
-    <h2 id="refresh-heading">Regional ranking source refresh</h2>
-    <p>Separate source checks for the SEMCOG and WATS ranking.</p>
+    <h2 id="refresh-heading">SEMCOG and WATS road ranking</h2>
+    <p>This check covers the regional shortlist. Track Michigan bid windows and actual advertisements above.</p>
     <p id="status" role="status">Checking the latest refresh.</p>
     <ul id="gaps"></ul>
+    <details>
+      <summary>Source review on November 21, 2026</summary>
+      <ul>
+        <li>Checked 28 MDOT letting reports. Eight regional candidate jobs already had dated ads. None of the original seven forecasts had a matching ad in those reports. <a href="https://mdotjboss.state.mi.us/BidLetting/BidLettingHome.htm">MDOT letting archive</a></li>
+        <li>WATS draft minutes record unanimous local approval. MDOT's statewide register still listed the two newly added jobs as pending. <a href="https://www.miwats.org/s/DRAFT-Minutes_WATS-Policy-Committee_111826.pdf#page=3">WATS vote</a> · <a href="https://mdotgis.state.mi.us/arcgis/rest/services/Planning/MdotStip/FeatureServer/4/query?where=JOBNET_ID%20IN%20%28227215%2C227435%29&amp;outFields=JOBNET_ID%2CPHASE_TYPE_ABBRV%2CSTIP_STAT_DESC&amp;returnGeometry=false&amp;returnDistinctValues=true&amp;f=pjson">MDOT register</a></li>
+        <li>SEMCOG's minutes record September approval of the cost and program-account changes. The final effective record still needs reconciliation. The November full amendment was in public review. <a href="https://www.semcog.org/wp-content/uploads/2026/10/Executive-Committee-Meeting-Minutes-September-25-2026.pdf#page=2">September vote</a> · <a href="https://www.semcog.org/regional-planning-and-projects/transportation-mobility/regional-plans-programs/transportation-improvement-program-tip/">Amendment status</a></li>
+      </ul>
+    </details>
   </section>
   <section id="forecast" hidden aria-labelledby="issue-heading">
     <h2 id="issue-heading">Published shortlist</h2>

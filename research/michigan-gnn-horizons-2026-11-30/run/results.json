@@ -1,0 +1,1770 @@
+{
+  "independently_dated": {
+    "first_week": "2023-01-02",
+    "horizons": {
+      "180": {
+        "distinct_hits": {
+          "gnn": 5,
+          "plans_text": 8,
+          "same_inputs_flat": 5
+        },
+        "distinct_verified_ads_eligible": 53,
+        "gnn_first_hits_with_active_edge": 0,
+        "gnn_vs_plans_text": {
+          "added": 3,
+          "earlier": 0,
+          "later": 1,
+          "median_paired_gain_days": -28.0,
+          "missed": 6,
+          "tied": 1
+        },
+        "gnn_vs_same_inputs_flat": {
+          "added": 0,
+          "earlier": 0,
+          "later": 0,
+          "median_paired_gain_days": 0,
+          "missed": 0,
+          "tied": 5
+        },
+        "hits": {
+          "gnn": {
+            "50000-217653": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-05-03",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-05-03",
+                "page": 2,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-06-07/ads.pdf"
+              },
+              "first_alert": "2024-01-01",
+              "lead_days": 123,
+              "project": "jobnet:217653"
+            },
+            "58033-205508": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-06-30",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-06-30",
+                "page": 4,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-08-04/ads.pdf"
+              },
+              "first_alert": "2023-01-02",
+              "lead_days": 179,
+              "project": "jobnet:205508"
+            },
+            "63000-210745": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-12-15",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-12-15",
+                "page": 49,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-01-05/ads.pdf"
+              },
+              "first_alert": "2023-10-02",
+              "lead_days": 74,
+              "project": "jobnet:210745"
+            },
+            "63102-200122": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-09-20",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-09-20",
+                "page": 2,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-11-01/ads.pdf"
+              },
+              "first_alert": "2024-03-25",
+              "lead_days": 179,
+              "project": "jobnet:204305"
+            },
+            "82102-208481": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-10-06",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-10-06",
+                "page": 1,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-11-17/ads.pdf"
+              },
+              "first_alert": "2023-04-10",
+              "lead_days": 179,
+              "project": "jobnet:208481"
+            }
+          },
+          "plans_text": {
+            "50000-206645": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-11-09",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-11-09",
+                "page": 57,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-12-01/ads.pdf"
+              },
+              "first_alert": "2023-05-15",
+              "lead_days": 178,
+              "project": "jobnet:206645"
+            },
+            "50000-206704": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-07-14",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-07-14",
+                "page": 37,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-08-04/ads.pdf"
+              },
+              "first_alert": "2023-03-13",
+              "lead_days": 123,
+              "project": "jobnet:206704"
+            },
+            "50000-216924": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-03-01",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-03-01",
+                "page": 7,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-04-05/ads.pdf"
+              },
+              "first_alert": "2023-10-02",
+              "lead_days": 151,
+              "project": "jobnet:216924"
+            },
+            "50000-217652": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-10-06",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-10-06",
+                "page": 31,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-11-03/ads.pdf"
+              },
+              "first_alert": "2023-10-02",
+              "lead_days": 4,
+              "project": "jobnet:217652"
+            },
+            "50000-217653": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-05-03",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-05-03",
+                "page": 2,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-06-07/ads.pdf"
+              },
+              "first_alert": "2023-11-06",
+              "lead_days": 179,
+              "project": "jobnet:217653"
+            },
+            "63102-200122": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-09-20",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-09-20",
+                "page": 2,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-11-01/ads.pdf"
+              },
+              "first_alert": "2024-03-25",
+              "lead_days": 179,
+              "project": "jobnet:209084"
+            },
+            "77000-205155": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-05-05",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-05-05",
+                "page": 34,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-06-02/ads.pdf"
+              },
+              "first_alert": "2023-01-02",
+              "lead_days": 123,
+              "project": "jobnet:205156"
+            },
+            "81000-205642": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-03-10",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-03-10",
+                "page": 30,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-04-07/ads.pdf"
+              },
+              "first_alert": "2023-01-02",
+              "lead_days": 67,
+              "project": "jobnet:205642"
+            }
+          },
+          "same_inputs_flat": {
+            "50000-217653": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-05-03",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-05-03",
+                "page": 2,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-06-07/ads.pdf"
+              },
+              "first_alert": "2024-01-01",
+              "lead_days": 123,
+              "project": "jobnet:217653"
+            },
+            "58033-205508": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-06-30",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-06-30",
+                "page": 4,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-08-04/ads.pdf"
+              },
+              "first_alert": "2023-01-02",
+              "lead_days": 179,
+              "project": "jobnet:205508"
+            },
+            "63000-210745": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-12-15",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-12-15",
+                "page": 49,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-01-05/ads.pdf"
+              },
+              "first_alert": "2023-10-02",
+              "lead_days": 74,
+              "project": "jobnet:210745"
+            },
+            "63102-200122": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-09-20",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-09-20",
+                "page": 2,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-11-01/ads.pdf"
+              },
+              "first_alert": "2024-03-25",
+              "lead_days": 179,
+              "project": "jobnet:204305"
+            },
+            "82102-208481": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-10-06",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-10-06",
+                "page": 1,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-11-17/ads.pdf"
+              },
+              "first_alert": "2023-04-10",
+              "lead_days": 179,
+              "project": "jobnet:208481"
+            }
+          }
+        },
+        "review_slots": {
+          "gnn": 390,
+          "plans_text": 390,
+          "same_inputs_flat": 390
+        },
+        "weeks_with_active_edges": 54
+      },
+      "365": {
+        "distinct_hits": {
+          "gnn": 5,
+          "plans_text": 6,
+          "same_inputs_flat": 7
+        },
+        "distinct_verified_ads_eligible": 57,
+        "gnn_first_hits_with_active_edge": 0,
+        "gnn_vs_plans_text": {
+          "added": 0,
+          "earlier": 1,
+          "later": 0,
+          "median_paired_gain_days": 0,
+          "missed": 1,
+          "tied": 4
+        },
+        "gnn_vs_same_inputs_flat": {
+          "added": 0,
+          "earlier": 0,
+          "later": 0,
+          "median_paired_gain_days": 0,
+          "missed": 2,
+          "tied": 5
+        },
+        "hits": {
+          "gnn": {
+            "50000-217653": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-05-03",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-05-03",
+                "page": 2,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-06-07/ads.pdf"
+              },
+              "first_alert": "2023-10-02",
+              "lead_days": 214,
+              "project": "jobnet:217653"
+            },
+            "58033-205508": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-06-30",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-06-30",
+                "page": 4,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-08-04/ads.pdf"
+              },
+              "first_alert": "2023-01-02",
+              "lead_days": 179,
+              "project": "jobnet:205508"
+            },
+            "63000-210745": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-12-15",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-12-15",
+                "page": 49,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-01-05/ads.pdf"
+              },
+              "first_alert": "2023-10-02",
+              "lead_days": 74,
+              "project": "jobnet:210745"
+            },
+            "63102-200122": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-09-20",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-09-20",
+                "page": 2,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-11-01/ads.pdf"
+              },
+              "first_alert": "2023-10-02",
+              "lead_days": 354,
+              "project": "jobnet:209084"
+            },
+            "82102-208481": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-10-06",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-10-06",
+                "page": 1,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-11-17/ads.pdf"
+              },
+              "first_alert": "2023-01-02",
+              "lead_days": 277,
+              "project": "jobnet:208481"
+            }
+          },
+          "plans_text": {
+            "50000-217653": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-05-03",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-05-03",
+                "page": 2,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-06-07/ads.pdf"
+              },
+              "first_alert": "2023-12-18",
+              "lead_days": 137,
+              "project": "jobnet:217653"
+            },
+            "58033-205508": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-06-30",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-06-30",
+                "page": 4,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-08-04/ads.pdf"
+              },
+              "first_alert": "2023-01-02",
+              "lead_days": 179,
+              "project": "jobnet:205508"
+            },
+            "63000-210745": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-12-15",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-12-15",
+                "page": 49,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-01-05/ads.pdf"
+              },
+              "first_alert": "2023-10-02",
+              "lead_days": 74,
+              "project": "jobnet:210745"
+            },
+            "63102-200122": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-09-20",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-09-20",
+                "page": 2,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-11-01/ads.pdf"
+              },
+              "first_alert": "2023-10-02",
+              "lead_days": 354,
+              "project": "jobnet:209084"
+            },
+            "82102-208481": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-10-06",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-10-06",
+                "page": 1,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-11-17/ads.pdf"
+              },
+              "first_alert": "2023-01-02",
+              "lead_days": 277,
+              "project": "jobnet:208481"
+            },
+            "82211-210114": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-04-28",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-04-28",
+                "page": 15,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-06-02/ads.pdf"
+              },
+              "first_alert": "2023-01-02",
+              "lead_days": 116,
+              "project": "jobnet:210114"
+            }
+          },
+          "same_inputs_flat": {
+            "50000-217653": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-05-03",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-05-03",
+                "page": 2,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-06-07/ads.pdf"
+              },
+              "first_alert": "2023-10-02",
+              "lead_days": 214,
+              "project": "jobnet:217653"
+            },
+            "58033-205508": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-06-30",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-06-30",
+                "page": 4,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-08-04/ads.pdf"
+              },
+              "first_alert": "2023-01-02",
+              "lead_days": 179,
+              "project": "jobnet:205508"
+            },
+            "63000-210745": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-12-15",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-12-15",
+                "page": 49,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-01-05/ads.pdf"
+              },
+              "first_alert": "2023-10-02",
+              "lead_days": 74,
+              "project": "jobnet:210745"
+            },
+            "63102-200122": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-09-20",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-09-20",
+                "page": 2,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-11-01/ads.pdf"
+              },
+              "first_alert": "2023-10-02",
+              "lead_days": 354,
+              "project": "jobnet:209084"
+            },
+            "77000-205155": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-05-05",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-05-05",
+                "page": 34,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-06-02/ads.pdf"
+              },
+              "first_alert": "2023-04-17",
+              "lead_days": 18,
+              "project": "jobnet:205155"
+            },
+            "77000-205173": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-04-14",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-04-14",
+                "page": 41,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/ads.pdf"
+              },
+              "first_alert": "2023-01-02",
+              "lead_days": 102,
+              "project": "jobnet:205173"
+            },
+            "82102-208481": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-10-06",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-10-06",
+                "page": 1,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-11-17/ads.pdf"
+              },
+              "first_alert": "2023-01-02",
+              "lead_days": 277,
+              "project": "jobnet:208481"
+            }
+          }
+        },
+        "review_slots": {
+          "gnn": 390,
+          "plans_text": 390,
+          "same_inputs_flat": 390
+        },
+        "weeks_with_active_edges": 54
+      },
+      "730": {
+        "distinct_hits": {
+          "gnn": 12,
+          "plans_text": 8,
+          "same_inputs_flat": 12
+        },
+        "distinct_verified_ads_eligible": 67,
+        "gnn_first_hits_with_active_edge": 2,
+        "gnn_vs_plans_text": {
+          "added": 5,
+          "earlier": 0,
+          "later": 0,
+          "median_paired_gain_days": 0,
+          "missed": 1,
+          "tied": 7
+        },
+        "gnn_vs_same_inputs_flat": {
+          "added": 2,
+          "earlier": 0,
+          "later": 0,
+          "median_paired_gain_days": 0.0,
+          "missed": 2,
+          "tied": 10
+        },
+        "hits": {
+          "gnn": {
+            "38000-217024": {
+              "active_incoming_edge": false,
+              "ad_date": "2025-07-11",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2025-07-11",
+                "page": 25,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-08-01/ads.pdf"
+              },
+              "first_alert": "2023-10-02",
+              "lead_days": 648,
+              "project": "jobnet:217039"
+            },
+            "50000-217653": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-05-03",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-05-03",
+                "page": 2,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-06-07/ads.pdf"
+              },
+              "first_alert": "2023-10-02",
+              "lead_days": 214,
+              "project": "jobnet:217653"
+            },
+            "50000-217693": {
+              "active_incoming_edge": false,
+              "ad_date": "2025-05-09",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2025-05-09",
+                "page": 34,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-06-06/ads.pdf"
+              },
+              "first_alert": "2024-01-01",
+              "lead_days": 494,
+              "project": "jobnet:217693"
+            },
+            "50000-219052": {
+              "active_incoming_edge": false,
+              "ad_date": "2025-05-16",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2025-05-16",
+                "page": 57,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-06-06/ads.pdf"
+              },
+              "first_alert": "2024-01-01",
+              "lead_days": 501,
+              "project": "jobnet:219052"
+            },
+            "58033-205508": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-06-30",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-06-30",
+                "page": 4,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-08-04/ads.pdf"
+              },
+              "first_alert": "2023-01-02",
+              "lead_days": 179,
+              "project": "jobnet:205508"
+            },
+            "58034-213488": {
+              "active_incoming_edge": false,
+              "ad_date": "2025-11-14",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2025-11-14",
+                "page": 2,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-12-19/ads.pdf"
+              },
+              "first_alert": "2023-11-20",
+              "lead_days": 725,
+              "project": "jobnet:213488"
+            },
+            "63000-210745": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-12-15",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-12-15",
+                "page": 49,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-01-05/ads.pdf"
+              },
+              "first_alert": "2023-10-02",
+              "lead_days": 74,
+              "project": "jobnet:210745"
+            },
+            "63102-200122": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-09-20",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-09-20",
+                "page": 2,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-11-01/ads.pdf"
+              },
+              "first_alert": "2023-10-02",
+              "lead_days": 354,
+              "project": "jobnet:209084"
+            },
+            "82000-200183": {
+              "active_incoming_edge": false,
+              "ad_date": "2025-11-14",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2025-11-14",
+                "page": 34,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-12-05/ads.pdf"
+              },
+              "first_alert": "2024-01-01",
+              "lead_days": 683,
+              "project": "jobnet:200183"
+            },
+            "82102-208481": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-10-06",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-10-06",
+                "page": 1,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-11-17/ads.pdf"
+              },
+              "first_alert": "2023-01-02",
+              "lead_days": 277,
+              "project": "jobnet:208481"
+            },
+            "ITB-4754": {
+              "active_incoming_edge": true,
+              "ad_date": "2025-01-23",
+              "advertisement": {
+                "basis": "city's MITN solicitation publication field",
+                "day": "2025-01-23",
+                "quote": "Publication 01/23/2025 12:34 PM EST",
+                "url": "https://www.bidnetdirect.com/mitn/city-of-ann-arbor/solicitations/Fiber-and-Conduit-Construction-for-the-Ann-Arbor-Ypsilanti-Broadband-Project/0000374075"
+              },
+              "first_alert": "2023-01-30",
+              "lead_days": 724,
+              "project": "broadband-backbone"
+            },
+            "beaverton:250827": {
+              "active_incoming_edge": true,
+              "ad_date": "2025-08-28",
+              "advertisement": {
+                "basis": "earliest date labeled as the bid ad by the buyer; the linked plans and MITN listing became available August 29",
+                "day": "2025-08-28",
+                "quote": "Bid Ad August 28th, 2025",
+                "url": "https://beavertonmi.org/trail-of-two-cities/"
+              },
+              "first_alert": "2024-03-04",
+              "lead_days": 542,
+              "project": "beaverton:trail-of-two-cities-connector"
+            }
+          },
+          "plans_text": {
+            "38000-217024": {
+              "active_incoming_edge": false,
+              "ad_date": "2025-07-11",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2025-07-11",
+                "page": 25,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-08-01/ads.pdf"
+              },
+              "first_alert": "2023-10-02",
+              "lead_days": 648,
+              "project": "jobnet:217039"
+            },
+            "50000-217653": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-05-03",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-05-03",
+                "page": 2,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-06-07/ads.pdf"
+              },
+              "first_alert": "2023-10-02",
+              "lead_days": 214,
+              "project": "jobnet:217653"
+            },
+            "58033-205508": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-06-30",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-06-30",
+                "page": 4,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-08-04/ads.pdf"
+              },
+              "first_alert": "2023-01-02",
+              "lead_days": 179,
+              "project": "jobnet:205508"
+            },
+            "58034-213488": {
+              "active_incoming_edge": false,
+              "ad_date": "2025-11-14",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2025-11-14",
+                "page": 2,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-12-19/ads.pdf"
+              },
+              "first_alert": "2023-11-20",
+              "lead_days": 725,
+              "project": "jobnet:213488"
+            },
+            "63000-210745": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-12-15",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-12-15",
+                "page": 49,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-01-05/ads.pdf"
+              },
+              "first_alert": "2023-10-02",
+              "lead_days": 74,
+              "project": "jobnet:210745"
+            },
+            "63102-200122": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-09-20",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-09-20",
+                "page": 2,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-11-01/ads.pdf"
+              },
+              "first_alert": "2023-10-02",
+              "lead_days": 354,
+              "project": "jobnet:209084"
+            },
+            "82000-218688": {
+              "active_incoming_edge": false,
+              "ad_date": "2026-05-01",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2026-05-01",
+                "page": 7,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2026-06-05/ads.pdf"
+              },
+              "first_alert": "2024-05-06",
+              "lead_days": 725,
+              "project": "jobnet:218688"
+            },
+            "82102-208481": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-10-06",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-10-06",
+                "page": 1,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-11-17/ads.pdf"
+              },
+              "first_alert": "2023-01-02",
+              "lead_days": 277,
+              "project": "jobnet:208481"
+            }
+          },
+          "same_inputs_flat": {
+            "38000-217024": {
+              "active_incoming_edge": false,
+              "ad_date": "2025-07-11",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2025-07-11",
+                "page": 25,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-08-01/ads.pdf"
+              },
+              "first_alert": "2023-10-02",
+              "lead_days": 648,
+              "project": "jobnet:217039"
+            },
+            "50000-217653": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-05-03",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-05-03",
+                "page": 2,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-06-07/ads.pdf"
+              },
+              "first_alert": "2023-10-02",
+              "lead_days": 214,
+              "project": "jobnet:217653"
+            },
+            "50000-217693": {
+              "active_incoming_edge": false,
+              "ad_date": "2025-05-09",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2025-05-09",
+                "page": 34,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-06-06/ads.pdf"
+              },
+              "first_alert": "2024-01-01",
+              "lead_days": 494,
+              "project": "jobnet:217693"
+            },
+            "50000-219052": {
+              "active_incoming_edge": false,
+              "ad_date": "2025-05-16",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2025-05-16",
+                "page": 57,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-06-06/ads.pdf"
+              },
+              "first_alert": "2024-01-01",
+              "lead_days": 501,
+              "project": "jobnet:219052"
+            },
+            "58033-205508": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-06-30",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-06-30",
+                "page": 4,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-08-04/ads.pdf"
+              },
+              "first_alert": "2023-01-02",
+              "lead_days": 179,
+              "project": "jobnet:205508"
+            },
+            "58034-213488": {
+              "active_incoming_edge": false,
+              "ad_date": "2025-11-14",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2025-11-14",
+                "page": 2,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-12-19/ads.pdf"
+              },
+              "first_alert": "2023-11-20",
+              "lead_days": 725,
+              "project": "jobnet:213488"
+            },
+            "63000-210745": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-12-15",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-12-15",
+                "page": 49,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-01-05/ads.pdf"
+              },
+              "first_alert": "2023-10-02",
+              "lead_days": 74,
+              "project": "jobnet:210745"
+            },
+            "63102-200122": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-09-20",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-09-20",
+                "page": 2,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-11-01/ads.pdf"
+              },
+              "first_alert": "2023-10-02",
+              "lead_days": 354,
+              "project": "jobnet:209084"
+            },
+            "77000-205155": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-05-05",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-05-05",
+                "page": 34,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-06-02/ads.pdf"
+              },
+              "first_alert": "2023-04-17",
+              "lead_days": 18,
+              "project": "jobnet:205155"
+            },
+            "77000-205173": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-04-14",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-04-14",
+                "page": 41,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-05-05/ads.pdf"
+              },
+              "first_alert": "2023-01-02",
+              "lead_days": 102,
+              "project": "jobnet:205173"
+            },
+            "82000-200183": {
+              "active_incoming_edge": false,
+              "ad_date": "2025-11-14",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2025-11-14",
+                "page": 34,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-12-05/ads.pdf"
+              },
+              "first_alert": "2024-01-01",
+              "lead_days": 683,
+              "project": "jobnet:200183"
+            },
+            "82102-208481": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-10-06",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-10-06",
+                "page": 1,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-11-17/ads.pdf"
+              },
+              "first_alert": "2023-01-02",
+              "lead_days": 277,
+              "project": "jobnet:208481"
+            }
+          }
+        },
+        "review_slots": {
+          "gnn": 390,
+          "plans_text": 390,
+          "same_inputs_flat": 390
+        },
+        "weeks_with_active_edges": 54
+      }
+    },
+    "last_week": "2024-06-24",
+    "queue_sha256": "97c48792c0822c044f4f586b8ac65416f6b5adea903cb09ca2de23efad611ac7",
+    "weeks": 78
+  },
+  "reconstructed": {
+    "first_week": "2023-01-02",
+    "horizons": {
+      "180": {
+        "distinct_hits": {
+          "gnn": 6,
+          "plans_text": 7,
+          "same_inputs_flat": 3
+        },
+        "distinct_verified_ads_eligible": 65,
+        "gnn_first_hits_with_active_edge": 4,
+        "gnn_vs_plans_text": {
+          "added": 5,
+          "earlier": 0,
+          "later": 0,
+          "median_paired_gain_days": 0,
+          "missed": 6,
+          "tied": 1
+        },
+        "gnn_vs_same_inputs_flat": {
+          "added": 4,
+          "earlier": 1,
+          "later": 0,
+          "median_paired_gain_days": 77.0,
+          "missed": 1,
+          "tied": 1
+        },
+        "hits": {
+          "gnn": {
+            "38082-202028": {
+              "active_incoming_edge": true,
+              "ad_date": "2023-01-06",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-01-06",
+                "page": 23,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-02-03/ads.pdf"
+              },
+              "first_alert": "2023-01-02",
+              "lead_days": 4,
+              "project": "jobnet:202028"
+            },
+            "38082-207372": {
+              "active_incoming_edge": true,
+              "ad_date": "2023-03-03",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-03-03",
+                "page": 3,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-04-07/ads.pdf"
+              },
+              "first_alert": "2023-01-16",
+              "lead_days": 46,
+              "project": "jobnet:207372"
+            },
+            "58033-211017": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-08-30",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-08-30",
+                "page": 10,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-10-04/ads.pdf"
+              },
+              "first_alert": "2024-03-04",
+              "lead_days": 179,
+              "project": "jobnet:211017"
+            },
+            "58071-120343": {
+              "active_incoming_edge": true,
+              "ad_date": "2023-07-28",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-07-28",
+                "page": 11,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-09-01/ads.pdf"
+              },
+              "first_alert": "2023-01-30",
+              "lead_days": 179,
+              "project": "jobnet:120343"
+            },
+            "63000-218044": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-11-08",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-11-08",
+                "page": 40,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-12-06/ads.pdf"
+              },
+              "first_alert": "2024-05-13",
+              "lead_days": 179,
+              "project": "jobnet:218045"
+            },
+            "73000-207356": {
+              "active_incoming_edge": true,
+              "ad_date": "2023-01-13",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-01-13",
+                "page": 50,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-02-03/ads.pdf"
+              },
+              "first_alert": "2023-01-02",
+              "lead_days": 11,
+              "project": "jobnet:207356"
+            }
+          },
+          "plans_text": {
+            "50000-216924": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-03-01",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-03-01",
+                "page": 7,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-04-05/ads.pdf"
+              },
+              "first_alert": "2023-12-11",
+              "lead_days": 81,
+              "project": "jobnet:216924"
+            },
+            "50000-217653": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-05-03",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-05-03",
+                "page": 2,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-06-07/ads.pdf"
+              },
+              "first_alert": "2023-12-25",
+              "lead_days": 130,
+              "project": "jobnet:217653"
+            },
+            "58033-211017": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-08-30",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-08-30",
+                "page": 10,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-10-04/ads.pdf"
+              },
+              "first_alert": "2024-03-04",
+              "lead_days": 179,
+              "project": "jobnet:211017"
+            },
+            "63000-210745": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-12-15",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-12-15",
+                "page": 49,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-01-05/ads.pdf"
+              },
+              "first_alert": "2023-12-11",
+              "lead_days": 4,
+              "project": "jobnet:210745"
+            },
+            "mdot-aviation:84053-220498": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-12-21",
+              "advertisement": {
+                "basis": "advertised",
+                "day": "2023-12-21",
+                "page": "2",
+                "quote": "2024 Statewide airport crack sealing at 28 airports.",
+                "sha256": "456364c4f5fbe3cdb37d5e9671feec73ed06c02ff0ab6a78e8b547d4d3ff43b9",
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-02-02/ads.pdf"
+              },
+              "first_alert": "2023-12-11",
+              "lead_days": 10,
+              "project": "mdot-aviation:84053-220498"
+            },
+            "mdot-aviation:84053-220499": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-12-21",
+              "advertisement": {
+                "basis": "advertised",
+                "day": "2023-12-21",
+                "page": "3",
+                "quote": "2024 Statewide airport paint marking at 28 airports.",
+                "sha256": "456364c4f5fbe3cdb37d5e9671feec73ed06c02ff0ab6a78e8b547d4d3ff43b9",
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-02-02/ads.pdf"
+              },
+              "first_alert": "2023-12-11",
+              "lead_days": 10,
+              "project": "mdot-aviation:84053-220499"
+            },
+            "northville:0152-23-0140": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-08-08",
+              "advertisement": {
+                "basis": "issue date printed on original issuer advertisement, confirmed by stated document availability",
+                "day": "2024-08-08",
+                "page": 4,
+                "quote": "August 8, 2024",
+                "url": "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_11895878/File/Business/Bids%20and%20RFP/2024-08-08_Cady%20St%20Water%20Main_BID%20BOOK.pdf"
+              },
+              "first_alert": "2024-05-27",
+              "lead_days": 73,
+              "project": "northville:cady-water-phase-1"
+            }
+          },
+          "same_inputs_flat": {
+            "58033-211017": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-08-30",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-08-30",
+                "page": 10,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-10-04/ads.pdf"
+              },
+              "first_alert": "2024-03-04",
+              "lead_days": 179,
+              "project": "jobnet:211017"
+            },
+            "58071-120343": {
+              "active_incoming_edge": true,
+              "ad_date": "2023-07-28",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-07-28",
+                "page": 11,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-09-01/ads.pdf"
+              },
+              "first_alert": "2023-07-03",
+              "lead_days": 25,
+              "project": "jobnet:120343"
+            },
+            "mdot-aviation:84053-220498": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-12-21",
+              "advertisement": {
+                "basis": "advertised",
+                "day": "2023-12-21",
+                "page": "2",
+                "quote": "2024 Statewide airport crack sealing at 28 airports.",
+                "sha256": "456364c4f5fbe3cdb37d5e9671feec73ed06c02ff0ab6a78e8b547d4d3ff43b9",
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-02-02/ads.pdf"
+              },
+              "first_alert": "2023-12-11",
+              "lead_days": 10,
+              "project": "mdot-aviation:84053-220498"
+            }
+          }
+        },
+        "review_slots": {
+          "gnn": 390,
+          "plans_text": 390,
+          "same_inputs_flat": 390
+        },
+        "weeks_with_active_edges": 78
+      },
+      "365": {
+        "distinct_hits": {
+          "gnn": 5,
+          "plans_text": 6,
+          "same_inputs_flat": 2
+        },
+        "distinct_verified_ads_eligible": 72,
+        "gnn_first_hits_with_active_edge": 5,
+        "gnn_vs_plans_text": {
+          "added": 5,
+          "earlier": 0,
+          "later": 0,
+          "median_paired_gain_days": null,
+          "missed": 6,
+          "tied": 0
+        },
+        "gnn_vs_same_inputs_flat": {
+          "added": 4,
+          "earlier": 0,
+          "later": 0,
+          "median_paired_gain_days": 0,
+          "missed": 1,
+          "tied": 1
+        },
+        "hits": {
+          "gnn": {
+            "58071-120343": {
+              "active_incoming_edge": true,
+              "ad_date": "2023-07-28",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-07-28",
+                "page": 11,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-09-01/ads.pdf"
+              },
+              "first_alert": "2023-01-02",
+              "lead_days": 207,
+              "project": "jobnet:120343"
+            },
+            "63000-207361": {
+              "active_incoming_edge": true,
+              "ad_date": "2023-01-06",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-01-06",
+                "page": 19,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-02-03/ads.pdf"
+              },
+              "first_alert": "2023-01-02",
+              "lead_days": 4,
+              "project": "jobnet:207361"
+            },
+            "82252-202995": {
+              "active_incoming_edge": true,
+              "ad_date": "2023-08-04",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-08-04",
+                "page": 14,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-09-01/ads.pdf"
+              },
+              "first_alert": "2023-07-31",
+              "lead_days": 4,
+              "project": "jobnet:202995"
+            },
+            "82252-207478": {
+              "active_incoming_edge": true,
+              "ad_date": "2024-09-06",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-09-06",
+                "page": 19,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-10-04/ads.pdf"
+              },
+              "first_alert": "2023-09-11",
+              "lead_days": 361,
+              "project": "jobnet:207478"
+            },
+            "ITB-4754": {
+              "active_incoming_edge": true,
+              "ad_date": "2025-01-23",
+              "advertisement": {
+                "basis": "city's MITN solicitation publication field",
+                "day": "2025-01-23",
+                "quote": "Publication 01/23/2025 12:34 PM EST",
+                "url": "https://www.bidnetdirect.com/mitn/city-of-ann-arbor/solicitations/Fiber-and-Conduit-Construction-for-the-Ann-Arbor-Ypsilanti-Broadband-Project/0000374075"
+              },
+              "first_alert": "2024-01-29",
+              "lead_days": 360,
+              "project": "broadband-backbone"
+            }
+          },
+          "plans_text": {
+            "50000-217653": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-05-03",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-05-03",
+                "page": 2,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-06-07/ads.pdf"
+              },
+              "first_alert": "2024-01-01",
+              "lead_days": 123,
+              "project": "jobnet:217653"
+            },
+            "58033-211017": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-08-30",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-08-30",
+                "page": 10,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-10-04/ads.pdf"
+              },
+              "first_alert": "2024-01-01",
+              "lead_days": 242,
+              "project": "jobnet:211017"
+            },
+            "63000-210745": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-12-15",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-12-15",
+                "page": 49,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-01-05/ads.pdf"
+              },
+              "first_alert": "2023-12-11",
+              "lead_days": 4,
+              "project": "jobnet:210745"
+            },
+            "63102-200122": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-09-20",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-09-20",
+                "page": 2,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-11-01/ads.pdf"
+              },
+              "first_alert": "2023-12-11",
+              "lead_days": 284,
+              "project": "jobnet:209084"
+            },
+            "82102-208481": {
+              "active_incoming_edge": true,
+              "ad_date": "2023-10-06",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-10-06",
+                "page": 1,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-11-17/ads.pdf"
+              },
+              "first_alert": "2023-07-03",
+              "lead_days": 95,
+              "project": "jobnet:208481"
+            },
+            "northville:0152-23-0140": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-08-08",
+              "advertisement": {
+                "basis": "issue date printed on original issuer advertisement, confirmed by stated document availability",
+                "day": "2024-08-08",
+                "page": 4,
+                "quote": "August 8, 2024",
+                "url": "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_11895878/File/Business/Bids%20and%20RFP/2024-08-08_Cady%20St%20Water%20Main_BID%20BOOK.pdf"
+              },
+              "first_alert": "2024-05-27",
+              "lead_days": 73,
+              "project": "northville:cady-water-phase-1"
+            }
+          },
+          "same_inputs_flat": {
+            "ITB-4754": {
+              "active_incoming_edge": true,
+              "ad_date": "2025-01-23",
+              "advertisement": {
+                "basis": "city's MITN solicitation publication field",
+                "day": "2025-01-23",
+                "quote": "Publication 01/23/2025 12:34 PM EST",
+                "url": "https://www.bidnetdirect.com/mitn/city-of-ann-arbor/solicitations/Fiber-and-Conduit-Construction-for-the-Ann-Arbor-Ypsilanti-Broadband-Project/0000374075"
+              },
+              "first_alert": "2024-01-29",
+              "lead_days": 360,
+              "project": "broadband-backbone"
+            },
+            "corunna:7600-01:2": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-05-24",
+              "advertisement": {
+                "basis": "date printed on signed original issuer advertisement",
+                "day": "2024-05-24",
+                "quote": "May 24, 2024",
+                "url": "https://www.corunna-mi.gov/media/3821"
+              },
+              "first_alert": "2024-01-01",
+              "lead_days": 144,
+              "project": "egle-dwsrf:7600-01"
+            }
+          }
+        },
+        "review_slots": {
+          "gnn": 390,
+          "plans_text": 390,
+          "same_inputs_flat": 390
+        },
+        "weeks_with_active_edges": 78
+      },
+      "730": {
+        "distinct_hits": {
+          "gnn": 11,
+          "plans_text": 3,
+          "same_inputs_flat": 5
+        },
+        "distinct_verified_ads_eligible": 81,
+        "gnn_first_hits_with_active_edge": 9,
+        "gnn_vs_plans_text": {
+          "added": 10,
+          "earlier": 1,
+          "later": 0,
+          "median_paired_gain_days": 70,
+          "missed": 2,
+          "tied": 0
+        },
+        "gnn_vs_same_inputs_flat": {
+          "added": 7,
+          "earlier": 1,
+          "later": 1,
+          "median_paired_gain_days": 0.0,
+          "missed": 1,
+          "tied": 2
+        },
+        "hits": {
+          "gnn": {
+            "38000-217024": {
+              "active_incoming_edge": true,
+              "ad_date": "2025-07-11",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2025-07-11",
+                "page": 25,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-08-01/ads.pdf"
+              },
+              "first_alert": "2024-05-06",
+              "lead_days": 431,
+              "project": "jobnet:217039"
+            },
+            "58034-213488": {
+              "active_incoming_edge": true,
+              "ad_date": "2025-11-14",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2025-11-14",
+                "page": 2,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-12-19/ads.pdf"
+              },
+              "first_alert": "2023-11-20",
+              "lead_days": 725,
+              "project": "jobnet:213488"
+            },
+            "58071-120343": {
+              "active_incoming_edge": true,
+              "ad_date": "2023-07-28",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-07-28",
+                "page": 11,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-09-01/ads.pdf"
+              },
+              "first_alert": "2023-01-02",
+              "lead_days": 207,
+              "project": "jobnet:120343"
+            },
+            "63000-207361": {
+              "active_incoming_edge": true,
+              "ad_date": "2023-01-06",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-01-06",
+                "page": 19,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-02-03/ads.pdf"
+              },
+              "first_alert": "2023-01-02",
+              "lead_days": 4,
+              "project": "jobnet:207361"
+            },
+            "63000-210745": {
+              "active_incoming_edge": false,
+              "ad_date": "2023-12-15",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-12-15",
+                "page": 49,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-01-05/ads.pdf"
+              },
+              "first_alert": "2023-12-11",
+              "lead_days": 4,
+              "project": "jobnet:210745"
+            },
+            "63102-200122": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-09-20",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-09-20",
+                "page": 2,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-11-01/ads.pdf"
+              },
+              "first_alert": "2024-01-01",
+              "lead_days": 263,
+              "project": "jobnet:204305"
+            },
+            "82022-201225": {
+              "active_incoming_edge": true,
+              "ad_date": "2025-10-03",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2025-10-03",
+                "page": 1,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-11-21/ads.pdf"
+              },
+              "first_alert": "2023-10-09",
+              "lead_days": 725,
+              "project": "jobnet:208609"
+            },
+            "82252-202995": {
+              "active_incoming_edge": true,
+              "ad_date": "2023-08-04",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-08-04",
+                "page": 14,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-09-01/ads.pdf"
+              },
+              "first_alert": "2023-07-31",
+              "lead_days": 4,
+              "project": "jobnet:202995"
+            },
+            "82252-207478": {
+              "active_incoming_edge": true,
+              "ad_date": "2024-09-06",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-09-06",
+                "page": 19,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-10-04/ads.pdf"
+              },
+              "first_alert": "2023-01-02",
+              "lead_days": 613,
+              "project": "jobnet:207478"
+            },
+            "ITB-4754": {
+              "active_incoming_edge": true,
+              "ad_date": "2025-01-23",
+              "advertisement": {
+                "basis": "city's MITN solicitation publication field",
+                "day": "2025-01-23",
+                "quote": "Publication 01/23/2025 12:34 PM EST",
+                "url": "https://www.bidnetdirect.com/mitn/city-of-ann-arbor/solicitations/Fiber-and-Conduit-Construction-for-the-Ann-Arbor-Ypsilanti-Broadband-Project/0000374075"
+              },
+              "first_alert": "2023-10-02",
+              "lead_days": 479,
+              "project": "broadband-backbone"
+            },
+            "beaverton:250827": {
+              "active_incoming_edge": true,
+              "ad_date": "2025-08-28",
+              "advertisement": {
+                "basis": "earliest date labeled as the bid ad by the buyer; the linked plans and MITN listing became available August 29",
+                "day": "2025-08-28",
+                "quote": "Bid Ad August 28th, 2025",
+                "url": "https://beavertonmi.org/trail-of-two-cities/"
+              },
+              "first_alert": "2024-03-04",
+              "lead_days": 542,
+              "project": "beaverton:trail-of-two-cities-connector"
+            }
+          },
+          "plans_text": {
+            "ITB-4754": {
+              "active_incoming_edge": true,
+              "ad_date": "2025-01-23",
+              "advertisement": {
+                "basis": "city's MITN solicitation publication field",
+                "day": "2025-01-23",
+                "quote": "Publication 01/23/2025 12:34 PM EST",
+                "url": "https://www.bidnetdirect.com/mitn/city-of-ann-arbor/solicitations/Fiber-and-Conduit-Construction-for-the-Ann-Arbor-Ypsilanti-Broadband-Project/0000374075"
+              },
+              "first_alert": "2023-12-11",
+              "lead_days": 409,
+              "project": "broadband-backbone"
+            },
+            "muskegon:post-32888": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-05-13",
+              "advertisement": {
+                "basis": "issuer's retained public posting timestamp",
+                "day": "2024-05-13",
+                "quote": "Nims Elevated Storage Tank Improvements",
+                "sha256": "1e9888cac9e21bea1ba6757fae7c2d1e6207ccbdc3300a89ee68c3ff7b2fa69c",
+                "url": "https://muskegon-mi.gov/nims-elevated-storage-tank-improvements/"
+              },
+              "first_alert": "2024-01-01",
+              "lead_days": 133,
+              "project": "egle-dwsrf:7832-01"
+            },
+            "northville:0152-23-0140": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-08-08",
+              "advertisement": {
+                "basis": "issue date printed on original issuer advertisement, confirmed by stated document availability",
+                "day": "2024-08-08",
+                "page": 4,
+                "quote": "August 8, 2024",
+                "url": "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_11895878/File/Business/Bids%20and%20RFP/2024-08-08_Cady%20St%20Water%20Main_BID%20BOOK.pdf"
+              },
+              "first_alert": "2024-05-13",
+              "lead_days": 87,
+              "project": "northville:cady-water-phase-1"
+            }
+          },
+          "same_inputs_flat": {
+            "38000-217024": {
+              "active_incoming_edge": true,
+              "ad_date": "2025-07-11",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2025-07-11",
+                "page": 25,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-08-01/ads.pdf"
+              },
+              "first_alert": "2024-05-06",
+              "lead_days": 431,
+              "project": "jobnet:217039"
+            },
+            "58034-213488": {
+              "active_incoming_edge": true,
+              "ad_date": "2025-11-14",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2025-11-14",
+                "page": 2,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2025-12-19/ads.pdf"
+              },
+              "first_alert": "2023-12-11",
+              "lead_days": 704,
+              "project": "jobnet:213488"
+            },
+            "63102-200122": {
+              "active_incoming_edge": false,
+              "ad_date": "2024-09-20",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2024-09-20",
+                "page": 2,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2024-11-01/ads.pdf"
+              },
+              "first_alert": "2024-01-01",
+              "lead_days": 263,
+              "project": "jobnet:204305"
+            },
+            "82102-208481": {
+              "active_incoming_edge": true,
+              "ad_date": "2023-10-06",
+              "advertisement": {
+                "basis": "printed Date Advertised; exact cached MDOT ad row",
+                "day": "2023-10-06",
+                "page": 1,
+                "url": "https://mdotjboss.state.mi.us/BidLetting/getFileByName.htm?fileName=2023-11-17/ads.pdf"
+              },
+              "first_alert": "2023-03-20",
+              "lead_days": 200,
+              "project": "jobnet:208481"
+            },
+            "ITB-4754": {
+              "active_incoming_edge": true,
+              "ad_date": "2025-01-23",
+              "advertisement": {
+                "basis": "city's MITN solicitation publication field",
+                "day": "2025-01-23",
+                "quote": "Publication 01/23/2025 12:34 PM EST",
+                "url": "https://www.bidnetdirect.com/mitn/city-of-ann-arbor/solicitations/Fiber-and-Conduit-Construction-for-the-Ann-Arbor-Ypsilanti-Broadband-Project/0000374075"
+              },
+              "first_alert": "2023-01-30",
+              "lead_days": 724,
+              "project": "broadband-backbone"
+            }
+          }
+        },
+        "review_slots": {
+          "gnn": 390,
+          "plans_text": 390,
+          "same_inputs_flat": 390
+        },
+        "weeks_with_active_edges": 78
+      }
+    },
+    "last_week": "2024-06-24",
+    "queue_sha256": "d2d3081783d7a9f8286e5f6d9fe3f3f3b704864cae331a28bb9c3a1cdd8ee704",
+    "weeks": 78
+  }
+}

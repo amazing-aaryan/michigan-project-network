@@ -20,10 +20,28 @@
 </header>
 <main class="wrap">
   <h1>Math &amp; Logic</h1>
+  <section class="panel prediction-panel" aria-labelledby="prediction">
+    <h2 id="prediction">How this project was predicted</h2>
+    <label for="prediction-select">Choose a forecast
+      <select id="prediction-select" disabled><option value="">Select a project</option></select>
+    </label>
+    <p id="prediction-status" class="muted" role="status">Loading published forecasts.</p>
+    <div id="prediction-content"></div>
+  </section>
   <div class="method-grid">
     <section class="panel" aria-labelledby="method-heading">
       <h2 id="method-heading">How we calculate</h2>
-      <p><strong>Published Michigan schedule forecast.</strong> Match draft letting rows to construction program records by scope and job number. Check captured ads for that job. Estimate the ad window 35 to 21 days before the scheduled letting, using the 10th and 90th percentiles of lag in 4,483 checked contracts from 2018–2025. The window depends on the draft letting date holding.</p>
+      <h3>Bid windows</h3>
+      <p>For MDOT projects, match the projected letting to an approved job. Across 4,483 checked contracts from 2018–2025, ads led lettings by 35 days at the 90th percentile, 28 days at the median, and 21 days at the 10th percentile. Subtract those three numbers from the scheduled letting to get the early, center, and late dates.</p>
+      <p>For other buyers, convert the published bid month or period to calendar dates. The width counts both endpoints. The window depends on the buyer’s timetable holding.</p>
+      <h3>Project ranking</h3>
+      <ol>
+        <li>Use dated plan and text inputs such as days to the center of the window, age of the record, and words found in the project scope.</li>
+        <li>Use the first eligible programmed fiscal year and its documented amount, when available. The backtest and live model apply the same rules when funding or fiscal timing is unknown.</li>
+        <li>Multiply each input by its fitted weight and add the intercept. Add the dependency term once when a source documents a prerequisite for the exact project.</li>
+        <li>Convert that total, <var>z</var>, to a score with <code>1 / (1 + exp(−z))</code>. Higher scores rank first in the 180-day model. The scores are uncalibrated.</li>
+      </ol>
+      <p>Choose a project and open <strong>Show the score calculation</strong> for its actual inputs, weights, original rank and adjusted rank. The dependency weight is experimental. The weekly backtest found zero additional ads and zero earlier alerts.</p>
       <p><strong>Regional ranking.</strong> Eligible road jobs are ranked from dated plan evidence after the prior-ad and coverage checks. The shortlist targets a first ad within 365 days. Rank points order the list. Calibrated probabilities are unavailable.</p>
     </section>
     <section class="panel" aria-labelledby="sources-heading">

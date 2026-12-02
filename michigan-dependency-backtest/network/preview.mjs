@@ -18,12 +18,18 @@ const assets = new Map([
   ["/graph.css", ["graph.css", "text/css"]],
   ["/graph.js", ["graph.js", "text/javascript"]],
   ["/graph-data.mjs", ["graph-data.mjs", "text/javascript"]],
+  ["/prediction-network.mjs", ["prediction-network.mjs", "text/javascript"]],
+  ["/bid-random-walk.mjs", ["bid-random-walk.mjs", "text/javascript"]],
   ["/reviewed-relationships.json", ["reviewed-relationships.json", "application/json"]],
   ["/historical-lead.json", ["historical-lead.json", "application/json"]],
   ["/forecast/", ["forecast.html", "text/html"]],
   ["/public-projects/", ["public-projects.html", "text/html"]],
   ["/forecast.css", ["forecast.css", "text/css"]],
   ["/forecast.js", ["forecast.js", "text/javascript"]],
+  ["/forecast-data.mjs", ["forecast-data.mjs", "text/javascript"]],
+  ["/outlook/", ["outlook.html", "text/html"]],
+  ["/outlook/app.js", ["outlook.js", "text/javascript"]],
+  ["/outlook/data.json", ["outlook-data.json", "application/json"]],
   ["/style.css", ["style.css", "text/css"]],
   ["/snapshots.js", ["snapshots.js", "text/javascript"]],
   ["/view.js", ["view.js", "text/javascript"]],
@@ -62,17 +68,17 @@ async function forecastAsset(path) {
 const volume = process.env.RAILWAY_VOLUME_MOUNT_PATH;
 const trackingFolder = process.env.SCHEDULE_TRACKER_DIR ?? (volume && join(volume, "forecast-tracking"));
 
-function startTracking() {
+function startWeeklyProcess(module, args) {
   if (!volume || !trackingFolder) return;
   let running = false;
   function check() {
     if (running) return;
     running = true;
-    execFile("python3", ["-m", "road_forecast.schedule_tracker", trackingFolder, "forecast-original.json"],
-      { timeout: 540_000 }, (error, stdout, stderr) => {
+    execFile("python3", ["-m", module, trackingFolder, ...args],
+      { timeout: 540_000, windowsHide: true }, (error, stdout, stderr) => {
         running = false;
         if (stdout.trim()) console.log(stdout.trim());
-        if (error) console.error("Weekly forecast tracker failed", stderr.trim() || error.message);
+        if (error) console.error(module + " failed", stderr.trim() || error.message);
       });
   }
   check();
@@ -118,9 +124,10 @@ const server = createServer(async (request, response) => {
     }
   }
   const version = /^\/forecast\/versions\/([a-f0-9]{64})\.json$/.exec(path);
-  if (trackingFolder && (path === "/forecast/tracking.json" || path === "/forecast/discovery.json" || version)) {
+  if (trackingFolder && (["/forecast/tracking.json", "/forecast/discovery.json", "/forecast/industry.json",
+      "/forecast/predictions.json"].includes(path) || version)) {
     const file = version ? join("forecast-versions", version[1] + ".json")
-      : path === "/forecast/discovery.json" ? "discovery.json" : "tracking.json";
+      : path.slice("/forecast/".length);
     try {
       const raw = await readFile(join(trackingFolder, file));
       if (version && createHash("sha256").update(raw).digest("hex") !== version[1]) throw new Error("Forecast version digest mismatch");
@@ -149,5 +156,8 @@ const port = Number(process.env.PORT ?? 4174);
 const host = process.env.BIND_HOST ?? (process.env.PORT ? "0.0.0.0" : "127.0.0.1");
 server.listen(port, host, () => {
   console.log(`Michigan Project Network listening on ${host}:${server.address().port}`);
-  startTracking();
+  startWeeklyProcess("road_forecast.schedule_tracker", ["forecast-original.json"]);
+  startWeeklyProcess("road_forecast.industry_forecast", []);
+  startWeeklyProcess("road_forecast.reviewed_predictions",
+    ["--seed", "forecast-predictions.json", "--baseline", "forecast-original.json"]);
 });

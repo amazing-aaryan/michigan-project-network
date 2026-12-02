@@ -1,0 +1,57 @@
+{
+  "archive_followup": "2026-06-30",
+  "dispositions": {
+    "ad_dispositions": {
+      "after_score_followup": 30,
+      "missing_exact_original_date": 575,
+      "qualifications_for_other_scope": 3,
+      "rebid": 1,
+      "used_archive_deadline_as_existence_bound": 564
+    },
+    "extra_press_exact_dated_matches": 0,
+    "known_notice_candidates": 7154,
+    "media_dispositions": {
+      "admitted": 3,
+      "publisher_bytes_unavailable": 4,
+      "quotation_not_in_capture": 3,
+      "review_did_not_admit": 16
+    },
+    "reconciled_labels": 6478
+  },
+  "edge_types": {
+    "0": "project prerequisite",
+    "1": "municipal relationship",
+    "2": "same-job phase"
+  },
+  "epochs": 12,
+  "facts_sha256": "86cb898e995ba2fe5d0259dcb37207deb71a211ab10da64f6d3e86f08e92f838",
+  "horizons_days": [
+    180,
+    365,
+    730
+  ],
+  "input_sha256": {
+    "pursuit-prototypes\\michigan-project-network\\michigan-dependency-backtest\\live-runs\\rebuild-2026-11-21\\media\\PRESS-ARTICLES.json": "436a3e5a79dd82a956275d90383ac542098cfae4a032663dcc516cb9a086c9a7",
+    "pursuit-prototypes\\michigan-project-network\\michigan-dependency-backtest\\live-runs\\rebuild-2026-11-21\\media\\PRESS-REVIEW.json": "9bb72f39d272d218817e4c07cc2f0e8c103251b3945753b8b341610f28cdeb76",
+    "pursuit-prototypes\\michigan-project-network\\michigan-dependency-backtest\\live-runs\\six-year-archive\\SIX-YEAR-LOCK.json": "69cf0c736b0ec15d001e4b2c88f7805d786ceb3d773a4e70ab804ade7e7adfbb",
+    "pursuit-prototypes\\michigan-project-network\\michigan-rebuild\\aviation-recovery-study\\WAVE6-INPUTS.json": "0efc16ac71bb3b985779f8916a813033372a3892a7e1e3cc3fa0f46c855ddc10",
+    "pursuit-prototypes\\michigan-project-network\\michigan-rebuild\\city-holdout-study\\REVIEW.json": "07c59bebb8a14284f137e070f7142cd4111ef140861daaa1675032cb0224bcdb",
+    "pursuit-prototypes\\michigan-project-network\\michigan-rebuild\\combined-study\\road-input.json": "5b3a2f3a2760446ba357168657c567330ce60f4bcfac1e0f32d6a1a38a662bab",
+    "pursuit-prototypes\\michigan-project-network\\michigan-rebuild\\combined_model.py": "eb98307c0555802cea93b78f4a234e12b7555d85965739a5451938e86072ceb9",
+    "pursuit-prototypes\\michigan-project-network\\michigan-rebuild\\combined_replay.py": "c2319579cb5337ea9e9f8d4636bd5b5592f979aef8fb4129d6066228b86d6176",
+    "pursuit-prototypes\\michigan-project-network\\michigan-rebuild\\graph_model.py": "8aa94dc878306930f5a617702d393065e0492f9202f951846d71226a90816414",
+    "research\\michigan-gnn-horizons-2026-11-30\\PROTOCOL.md": "8174fd74c0b1f658f0962cf92954bb858f7e86746c63231dae81a60a58208233",
+    "research\\michigan-gnn-horizons-2026-11-30\\replay.py": "1921063137e5f35a005eb9c074612ad327cf27bf0c1e25302a19906180dbb037"
+  },
+  "library_versions": {
+    "python": "3.14.3",
+    "sklearn": "1.8.0",
+    "torch": "2.11.0+cpu"
+  },
+  "outcomes_sha256": "22a00165a3b41e8d7345cf35dd7c11e53c8ed98fd2080dc13e71b3014e5e0c03",
+  "review_budget": 5,
+  "seeds": [
+    41,
+    42
+  ]
+}

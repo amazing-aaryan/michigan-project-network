@@ -3,3 +3,18 @@
 # Preserve the exact bytes pinned by the retained replay receipts.
 /michigan-dependency-backtest/live-runs/rebuild-2026-11-21/ADS-CUTOFF.json -text !eol
 /michigan-rebuild/preplan-study/cohort.json -text !eol
+
+/michigan-dependency-backtest/live-runs/rebuild-2026-11-21/media/PRESS-ARTICLES.json -text !eol
+
+/michigan-dependency-backtest/live-runs/rebuild-2026-11-21/media/PRESS-REVIEW.json -text !eol
+
+/michigan-dependency-backtest/live-runs/six-year-archive/SIX-YEAR-LOCK.json -text !eol
+
+/michigan-rebuild/aviation-recovery-study/WAVE6-INPUTS.json -text !eol
+
+/michigan-rebuild/city-holdout-study/REVIEW.json -text !eol
+
+/michigan-rebuild/combined-study/road-input.json -text !eol
+/research/michigan-bid-autoresearch-2026-11-27/nonroad/sources/*.json -text !eol
+/research/michigan-bid-autoresearch-2026-11-27/nonroad/results/*.csv -text !eol
+/research/michigan-plan-first-forecast-2026-11-30/*.json -text !eol

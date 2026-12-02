@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "status": "experimental",
+  "feature": "reviewed_incoming_prerequisite",
+  "training_cutoff": "2025-09-30",
+  "backtest_sha256": "0500e09c2934bb18ab791cd9c5cb777f48dee364ca69742558f132d8762706d1",
+  "coefficient": 0.35457147964876906,
+  "labeled_targets": 4,
+  "positive_ads": 298,
+  "outside_window_ads": 203
+}

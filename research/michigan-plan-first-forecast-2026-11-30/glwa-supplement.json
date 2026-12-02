@@ -1,0 +1,52 @@
+[
+  {
+    "id": "260206:rehabilitation of 7 mile sewer system",
+    "day": "2026-11-05",
+    "available": "2026-11-30",
+    "kind": "Unknown",
+    "notice": "REQ-0011642",
+    "source": "https://bqohpheioaljycjpwbjd.supabase.co/storage/v1/object/public/documents/documents/unique/81c72ae5214ccfb8da603cb9521974508ef8c484c7062b9351c37d3a3d0d3bec",
+    "page": 1,
+    "source_basis": "GLWA-authored cover sheet, advertised-date field. Public mirror with byte hash in URL."
+  },
+  {
+    "id": "O&M:floor covering:fy2026",
+    "day": "2025-09-29",
+    "available": "2026-11-30",
+    "kind": "RFB",
+    "notice": "REQ-0002814",
+    "source": "https://govtribe.com/file/government-file/5-req-0002814-solicitation-cover-instructions-to-vendors-dot-pdf",
+    "page": 1,
+    "source_basis": "GLWA-authored solicitation cover, advertised-date field in mirror text reproduction."
+  },
+  {
+    "id": "211005.2:wrrf pump station 2 vfd replacements",
+    "day": "2025-07-14",
+    "available": "2026-11-30",
+    "kind": "RFB",
+    "notice": "REQ-0004099",
+    "source": "https://govtribe.com/file/government-file/10-req-0004099-dot-solicitation-cover-instructions-to-vendors-dot-pdf",
+    "page": 1,
+    "source_basis": "GLWA-authored solicitation cover, advertised-date field in mirror text reproduction."
+  },
+  {
+    "id": "O&M:ash hauling and disposal:fy2026",
+    "day": "2025-10-31",
+    "available": "2026-11-30",
+    "kind": "RFB",
+    "notice": "REQ-0005832",
+    "source": "https://govtribe.com/file/government-file/6-req-0005832-dot-fsa-pro-tpl-0003-solicitation-cover-instructions-to-vendors-dot-pdf",
+    "page": 1,
+    "source_basis": "GLWA-authored solicitation cover, advertised-date field in mirror text reproduction."
+  },
+  {
+    "id": "O&M:complaint management software subscription and implementation:fy2026",
+    "day": "2026-02-09",
+    "available": "2026-11-30",
+    "kind": "Unknown",
+    "notice": "REQ-0007996",
+    "source": "https://govtribe.com/file/government-file/7-req-0007996-dot-solicitationcover-dot-pdf",
+    "page": 1,
+    "source_basis": "GLWA-authored solicitation cover, advertised-date field in mirror text reproduction. Printed weekday and month/day, 2026 explicit in adjacent deadlines and mirror posting metadata."
+  }
+]

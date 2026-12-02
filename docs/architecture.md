@@ -1,4 +1,24 @@
-# How the road project network works
+# Michigan Project Network architecture and decision history
+
+## Which path to use
+
+| Path | Inputs and output | Reason for the boundary |
+| --- | --- | --- |
+| [Frozen road replay](../michigan-dependency-backtest/RESULTS.md) | Dated plan rows, fixed annual slates and reviewed checked-bid records | Hold capacity and candidate intake fixed to isolate the effect of ranking rules. |
+| [Reviewed project graph](relationship-evidence-pilot.md) | Plan rows for historic views and separately read, human-confirmed passages for explicit dependencies | Shared roads and counties help navigation. Projects in the same corridor can have unrelated procurement, so a directional prerequisite needs support for the exact scopes. |
+| [Weekly forecast](live-forecast.md) | Current source scans, eligible packages, ranked predictions, published windows and status history | Date-stamp the prediction before outcomes, withhold existing or ambiguous advertisements and retain original windows for prospective grading. The forecast ranks and the checked-bid counts use separate endpoints. |
+
+## Decisions and experiments
+
+| Decision | Why it was made and what the tests showed |
+| --- | --- |
+| Keep native IDs and source page coordinates | SEMCOG and WATS have different layouts, and adjacent table rows can bleed together. Source locators allow corrections to be checked against the original page without silently editing the lock. [Replay protocol](../michigan-dependency-backtest/PROTOCOL.md) |
+| Count a checked contract once | Multiple plan job IDs may belong to the same bid. A per-job count would overcredit bundled projects. Each fixed-capacity arm counts distinct checked contracts. [Replay results](../michigan-dependency-backtest/RESULTS.md) |
+| Retain a simple plan baseline and compare phase and route signals | Same-job phases were plausible scheduling signals. Prior checked bids on the same route and county were a separate hypothesis. The annual queues found 13 checked bids both with and without the phase adjustment. The shared-route challenger found 12, and route variants exposed matching errors. [Cross-project results](../michigan-dependency-backtest/cross-project/RESULTS.md) · [Six-year comparison](six-year-michigan-road-backtest.md) |
+| Keep meeting, reader and model experiments reviewable | Dated minutes and press might reveal exact scopes before plans. The monthly replay found eight plan hits versus six each for minutes and graph. Small text-reading pilots found useful passages and also unsupported edges. Evidence proposals need passage and scope review before admission. [Meeting study](../michigan-meeting-backtest/RESULTS.md) · [Relationship pilot](relationship-evidence-pilot.md) · [Document reader](document-reader.md) · [Gemini shadow comparison](gemini-refresh.md) |
+| Serve public snapshots and keep source/replay state separate | A lightweight viewer can show frozen ranks and original sources without exposing private capture stores or requiring model credentials. The live runbook documents matched source scans, issue digests, publication checks and recovery. [Viewer](../michigan-dependency-backtest/network/README.md) · [Live operations](live-forecast.md) |
+
+## Frozen road replay
 
 ```mermaid
 flowchart LR

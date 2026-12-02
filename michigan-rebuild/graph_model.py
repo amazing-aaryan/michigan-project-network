@@ -9,6 +9,8 @@ from __future__ import annotations
 
 import random
 from collections.abc import Sequence
+from hashlib import sha256
+from pathlib import Path
 from typing import Any
 
 import torch
@@ -225,6 +227,9 @@ def fit_predict(
     *,
     seed: int = 41,
     epochs: int = 80,
+    fold_weighting: bool = False,
+    receipt: dict | None = None,
+    checkpoint: Path | None = None,
 ) -> list[list[float]]:
     """Fit on observed train labels and return one aligned score list per graph.
 
@@ -248,6 +253,9 @@ def fit_predict(
     observed_count = sum(int(torch.isfinite(labels).sum()) for _, _, labels in parsed_train if labels is not None)
     if observed_count == 0:
         raise ValueError("training batches contain no observed labels")
+    fold_positives = sum(int((labels == 1).sum()) for _, _, labels in parsed_train if labels is not None)
+    fold_negatives = observed_count - fold_positives
+    fold_weight = fold_negatives / fold_positives if fold_negatives and fold_positives else 1.0
 
     # Keep CPU execution deterministic and avoid changing the caller's RNG/thread settings.
     previous_threads = torch.get_num_threads()
@@ -274,7 +282,7 @@ def fit_predict(
                 observed = labels[mask]
                 positives = float((observed == 1).sum())
                 negatives = float((observed == 0).sum())
-                pos_weight = torch.tensor(negatives / positives if positives else 1.0)
+                pos_weight = torch.tensor(fold_weight if fold_weighting else negatives / positives if positives else 1.0)
                 losses.append(F.binary_cross_entropy_with_logits(
                     logits[mask], observed, pos_weight=pos_weight
                 ))
@@ -283,6 +291,16 @@ def fit_predict(
             optimizer.step()
 
         model.eval()
+        if receipt is not None:
+            weights = sha256()
+            for name, tensor in sorted(model.state_dict().items()):
+                weights.update(name.encode("utf-8"))
+                weights.update(tensor.detach().contiguous().numpy().tobytes())
+            receipt.update(weights_sha256=weights.hexdigest(), seed=seed, mode=mode, epochs=epochs,
+                           fold_positives=fold_positives, fold_negatives=fold_negatives,
+                           positive_weight=fold_weight if fold_weighting else None)
+        if checkpoint is not None:
+            torch.save({"state": model.state_dict(), "input_dim": input_dim, "mode": mode, "seed": seed}, checkpoint)
         predictions: list[list[float]] = []
         inference_rng = random.Random(seed ^ 0x5EED)
         with torch.no_grad():
@@ -295,4 +313,16 @@ def fit_predict(
         torch.set_num_threads(previous_threads)
 
 
-__all__ = ["fit_predict"]
+def predict_checkpoint(path: Path, batch: dict) -> list[float]:
+    """Reproduce one research inference from locally saved tensor weights."""
+    saved = torch.load(path, map_location="cpu", weights_only=True)
+    features, edges, _ = _validate_batch(batch, training=False, index=0)
+    model = _Ranker(saved["input_dim"], saved["mode"]).cpu()
+    model.load_state_dict(saved["state"])
+    model.eval()
+    edges = _mode_edges(edges, saved["mode"], random.Random(saved["seed"] ^ 0x5EED), features.shape[0])
+    with torch.no_grad():
+        return torch.sigmoid(model(features, edges)).tolist()
+
+
+__all__ = ["fit_predict", "predict_checkpoint"]

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2028–29 Transportation Outlook | Michigan Project Network</title>
+<link rel="stylesheet" href="/forecast.css">
+<script type="module" src="/outlook/app.js"></script>
+</head>
+<body>
+<main>
+  <nav aria-label="Project Network">
+    <a id="map-link" href="/">County explorer</a> · <a href="/forecast/">Live forecast</a>
+  </nav>
+  <h1>2028–29 transportation outlook</h1>
+  <p>Find programmed construction by county and see which earlier phases or projects point to follow-on work. Fiscal years describe the program. Bid dates and delivery methods still need buyer confirmation.</p>
+  <section id="walkthrough" aria-labelledby="walkthrough-heading" hidden>
+    <h2 id="walkthrough-heading">Follow Carter Road across three years</h2>
+    <p>The state plan splits this Montmorency County road into consecutive segments, from M-33 to Klein Road.</p>
+    <ol id="walkthrough-jobs" class="outlook-chain"></ol>
+  </section>
+  <section aria-labelledby="project-heading">
+    <h2 id="project-heading">Browse programmed projects</h2>
+    <div class="forecast-filters">
+      <label>County <select id="county" disabled><option value="">All counties</option></select></label>
+      <label>Program year <select id="year" disabled>
+        <option value="">Both years</option><option value="2028">FY2028</option><option value="2029">FY2029</option>
+      </select></label>
+      <label>Find a project <input type="search" id="search" placeholder="Road, buyer or job ID" disabled></label>
+    </div>
+    <p id="status" role="status">Loading the county outlook.</p>
+    <ul id="projects" class="schedule-list"></ul>
+    <button id="more" type="button" hidden>Show more projects</button>
+    <details>
+      <summary>How projects qualify</summary>
+      <p>The snapshot groups approved, programmed construction by exact JobNet ID and fiscal year. It excludes suspended and abandoned phases, and construction with an actual obligation recorded. Engineering, right-of-way and utility records are joined by exact job and county. Same-job phases show the program sequence. A separate project is linked only when the source identifies its relationship.</p>
+      <p>Coverage is limited to the state transportation program’s point and line layers. An empty county result means this snapshot has no qualifying rows. A listing may already have been advertised, may move years, or may be packaged with other work. No probability model or first-ad screen has been applied to the full outlook.</p>
+      <p><a href="https://www.michigan.gov/mdot/programs/planning/stip">Official STIP materials</a> · <a href="https://mdotjboss.state.mi.us/BidLetting/BidLettingHome.htm">MDOT letting archive</a> · <a href="/outlook/data.json">Download the project snapshot</a></p>
+    </details>
+  </section>
+</main>
+</body>
+</html>

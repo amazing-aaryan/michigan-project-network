@@ -85,10 +85,13 @@ class Capture:
         self.last_request = time.monotonic()
         self.request_count += 1
 
-    def get(self, url, *, pdf=False):
+    def get(self, url, *, pdf=False, data=None, headers=None):
         safe_url(url, self.hosts)
         self.before_request()
-        request = Request(url, headers={"User-Agent": "Michigan Project Network public records research"})
+        request = Request(url, data=data, headers={
+            "User-Agent": "Michigan Project Network public records research",
+            **(headers or {}),
+        })
         try:
             with self.opener.open(request, timeout=45) as response:
                 final_url = safe_url(response.geturl(), self.hosts)
@@ -108,6 +111,13 @@ class Capture:
                                   "error": type(error).__name__})
             raise SourceError(f"Could not read complete response from {url} ({type(error).__name__})") from None
 
+        blob, receipt = self.save(url, final_url, data)
+        if pdf and not data.startswith(b"%PDF-"):
+            raise SourceError(f"Expected PDF from {url}")
+        return blob, receipt
+
+    def save(self, url, final_url, data):
+        safe_url(final_url, self.hosts)
         checksum = digest(data)
         blob = self.root / "blobs" / checksum[:2] / checksum
         blob.parent.mkdir(parents=True, exist_ok=True)
@@ -122,8 +132,6 @@ class Capture:
         receipt = {"url": url, "final_url": final_url, "sha256": checksum, "bytes": len(data),
                    "observed_at": observed_at, "known_public_by": seen.read_text(encoding="ascii")}
         self.receipts.append(receipt)
-        if pdf and not data.startswith(b"%PDF-"):
-            raise SourceError(f"Expected PDF from {url}")
         return blob, receipt
 
 

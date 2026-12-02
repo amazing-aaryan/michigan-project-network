@@ -17,6 +17,7 @@
       <a aria-current="page" href="/">County explorer</a>
       <a href="/logic/">Math &amp; Logic</a>
       <a href="/forecast/">Live forecast</a>
+      <a href="/outlook/">2028–29 outlook</a>
     </nav>
   </div>
 </header>
@@ -39,6 +40,7 @@
       </div>
       <div class="map-caption">
         <span><i aria-hidden="true"></i> Has project records</span>
+        <span><i class="forecast-swatch" aria-hidden="true"></i> Has a published forecast</span>
         <a id="boundary-source" href="https://www.census.gov/geographies/mapping-files/2024/geo/carto-boundary-file.html">County boundaries · U.S. Census</a>
       </div>
     </section>
@@ -46,6 +48,7 @@
       <div class="panel-heading">
         <h2 id="county-heading">All counties</h2>
         <p id="coverage" class="muted" role="status">Loading project records.</p>
+        <a id="long-range-outlook" href="/outlook/">2028–29 outlook</a>
       </div>
       <div id="project-lists">
         <section class="project-group" aria-labelledby="current-heading">
@@ -57,9 +60,14 @@
           <h3 id="predicted-heading">Predicted projects</h3>
           <p id="prediction-status" class="muted" role="status"></p>
           <ul class="project-list" id="predicted-projects"></ul>
+          <a href="/forecast/">Browse all bid windows by industry</a>
           <h4 id="outlook-heading">Research outlook</h4>
           <p id="outlook-note" class="muted">Draft schedule estimates and early public signals.</p>
           <ul class="project-list" id="outlook-projects"></ul>
+        </section>
+        <section class="project-group" id="reviewed-project-group" aria-labelledby="reviewed-project-heading" hidden>
+          <h3 id="reviewed-project-heading">Projects with reviewed relationships</h3>
+          <ul class="project-list" id="reviewed-projects"></ul>
         </section>
       </div>
       <section class="project-detail" id="project-detail" aria-labelledby="detail-heading" hidden>

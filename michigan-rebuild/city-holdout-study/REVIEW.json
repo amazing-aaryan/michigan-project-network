@@ -1,0 +1,326 @@
+{
+  "holdouts": [
+    [
+      "Ann Arbor",
+      "Ypsilanti",
+      "Escanaba",
+      "Ludington",
+      "Mackinac Island"
+    ],
+    [
+      "Beaverton",
+      "Gladwin",
+      "Muskegon",
+      "Sault Ste. Marie",
+      "Sturgis"
+    ],
+    [
+      "Novi",
+      "Farmington Hills",
+      "Wixom",
+      "Walled Lake",
+      "Northville",
+      "Corunna"
+    ]
+  ],
+  "plan_series_places": {
+    "ann-arbor-cip": [
+      "Ann Arbor"
+    ],
+    "muskegon-parks-2024": [
+      "Muskegon"
+    ],
+    "muskegon-water-fy25": [
+      "Muskegon"
+    ],
+    "northville-fy25-cip": [
+      "Northville"
+    ],
+    "mackinac-wastewater": [
+      "Mackinac Island"
+    ],
+    "sault:rotary-pavilion-construction": [
+      "Sault Ste. Marie"
+    ],
+    "mdot-aviation:78132-125461": [
+      "Sturgis"
+    ]
+  },
+  "cities_in_egle": [
+    "Ann Arbor",
+    "Ypsilanti",
+    "Escanaba",
+    "Ludington",
+    "Mackinac Island",
+    "Beaverton",
+    "Gladwin",
+    "Muskegon",
+    "Sault Ste. Marie",
+    "Sturgis",
+    "Novi",
+    "Farmington Hills",
+    "Wixom",
+    "Walled Lake",
+    "Northville",
+    "Corunna"
+  ],
+  "places": {
+    "broadband-backbone": [
+      "Ann Arbor",
+      "Ypsilanti"
+    ],
+    "minutes:ann arbor ypsilanti broadband conduit": [
+      "Ann Arbor",
+      "Ypsilanti"
+    ],
+    "uv-construction": [
+      "Ann Arbor"
+    ],
+    "mnrtf-pa151:21-0193": [
+      "Escanaba"
+    ],
+    "muskegon:splash-pad": [
+      "Muskegon"
+    ],
+    "egle-dwsrf:7832-01": [
+      "Muskegon"
+    ],
+    "egle-dwsrf:7600-01": [
+      "Corunna"
+    ],
+    "ludington:stearns-park-phase-1": [
+      "Ludington"
+    ],
+    "beaverton:trail-of-two-cities-connector": [
+      "Beaverton",
+      "Gladwin"
+    ],
+    "glwa:14-mile-transmission-loop-phase-2": [
+      "Farmington Hills",
+      "Novi",
+      "Walled Lake",
+      "Wixom"
+    ]
+  },
+  "aliases": {
+    "minutes:ann arbor ypsilanti broadband conduit": "broadband-backbone"
+  },
+  "plans": [
+    {
+      "id": "broadband-backbone",
+      "scope": "Ann Arbor–Ypsilanti broadband backbone construction",
+      "sector": "Broadband and telecommunications",
+      "day": "2021-08-16",
+      "plan_entered_on": "2020-06-05",
+      "funds": {
+        "2022": 137591
+      },
+      "series": "cross-city-broadband",
+      "source": "https://a2gov.legistar.com/LegislationDetail.aspx?G=505481FE-B2ED-4B34-9A92-FDB26536D1E1&GUID=16847A45-31E3-4A52-ABA1-C53CE47021C7&ID=5077349&Options=&Search=",
+      "quote": "This project will establish a backbone fiber and conduit route via the Washtenaw Avenue corridor"
+    },
+    {
+      "id": "beaverton:trail-of-two-cities-connector",
+      "scope": "Trail of Two Cities Pathway Connector construction",
+      "sector": "Parks and recreation",
+      "day": "2024-09-30",
+      "plan_entered_on": "2024-07-15",
+      "funds": {
+        "2025": 769500
+      },
+      "series": "cross-city-beaverton",
+      "source": "https://beavertonmi.org/wp-content/uploads/2024/09/August-15-2024.pdf",
+      "page": 3,
+      "quote": "Funds in the amount of $769,500.",
+      "date_basis": "July 15 adopted action preserved in August packet under September upload path; gated at month end"
+    },
+    {
+      "id": "glwa:14-mile-transmission-loop-phase-2",
+      "scope": "14 Mile Road Drinking Water Transmission Main Loop, Phase II",
+      "sector": "Drinking water",
+      "day": "2020-04-30",
+      "funds": {
+        "2021": 84700000
+      },
+      "series": "cross-city-glwa",
+      "fiscal_start_month": 10,
+      "source": "https://www.glwater.org/wp-content/uploads/2020/04/public-notice-14-mile-7461-01-FNSI-GLWA-4-24-2020.pdf",
+      "page": 1,
+      "quote": "transmission main between 14 Mile Road and 8 Mile Road in the cities of Novi and Farmington Hills",
+      "date_basis": "April 2020 notice gated at month end"
+    }
+  ],
+  "signals": [
+    {
+      "project": "broadband-backbone",
+      "kind": "minutes",
+      "day": "2020-06-15",
+      "scope": "Ann Arbor–Ypsilanti broadband backbone construction",
+      "sector": "Broadband and telecommunications",
+      "url": "https://a2gov.legistar.com/LegislationDetail.aspx?G=505481FE-B2ED-4B34-9A92-FDB26536D1E1&GUID=E9CCB7A0-D1F0-4E28-8682-F40CAA3D78AD&ID=4551819&Options=&Search=",
+      "quote": "connecting Ann Arbor's Tech Park, downtown Ypsilanti, and the American Center for Mobility"
+    },
+    {
+      "project": "beaverton:trail-of-two-cities-connector",
+      "kind": "minutes",
+      "day": "2024-02-29",
+      "scope": "Trail of Two Cities Pathway Connector construction",
+      "sector": "Parks and recreation",
+      "url": "https://beavertonmi.org/wp-content/uploads/2024/02/January-8-2024.pdf",
+      "quote": "The immediate goal is to extend the pathway from Croll/Knox to the sidewalk north of the Boat Launch."
+    },
+    {
+      "project": "broadband-backbone",
+      "kind": "minutes",
+      "day": "2021-08-16",
+      "scope": "Ann Arbor–Ypsilanti broadband backbone construction",
+      "sector": "Broadband and telecommunications",
+      "url": "https://a2gov.legistar.com/LegislationDetail.aspx?G=505481FE-B2ED-4B34-9A92-FDB26536D1E1&GUID=16847A45-31E3-4A52-ABA1-C53CE47021C7&ID=5077349&Options=&Search=",
+      "quote": "The City of Ann Arbor, the City of Ypsilanti, and SPARK was awarded a $2,400,000.00 investment"
+    },
+    {
+      "project": "glwa:14-mile-transmission-loop-phase-2",
+      "kind": "news",
+      "day": "2020-04-30",
+      "scope": "14 Mile Road Drinking Water Transmission Main Loop, Phase II",
+      "sector": "Drinking water",
+      "url": "https://www.glwater.org/wp-content/uploads/2020/04/public-notice-14-mile-7461-01-FNSI-GLWA-4-24-2020.pdf",
+      "page": 1,
+      "quote": "Approximately eight miles of a newly constructed 54-inch-diameter water transmission main"
+    }
+  ],
+  "city_edges": [
+    {
+      "source": "city:Ypsilanti",
+      "peer": "Ypsilanti",
+      "target": "broadband-backbone",
+      "relation": 1,
+      "day": "2021-08-16",
+      "url": "https://a2gov.legistar.com/LegislationDetail.aspx?G=505481FE-B2ED-4B34-9A92-FDB26536D1E1&GUID=16847A45-31E3-4A52-ABA1-C53CE47021C7&ID=5077349&Options=&Search=",
+      "quote": "The City of Ann Arbor, the City of Ypsilanti, and SPARK was awarded a $2,400,000.00 investment",
+      "mechanism": "Jointly funded construction of an intercity fiber backbone"
+    },
+    {
+      "source": "city:Gladwin",
+      "peer": "Gladwin",
+      "target": "beaverton:trail-of-two-cities-connector",
+      "relation": 1,
+      "day": "2024-02-29",
+      "url": "https://beavertonmi.org/wp-content/uploads/2024/02/January-8-2024.pdf",
+      "quote": "This trail is both a hiking and biking path along the Cedar River from Gladwin south to Beaverton.",
+      "mechanism": "Connector to the existing intercity trail, with Beaverton as owner of the advertised package"
+    },
+    {
+      "source": "city:Novi",
+      "peer": "Novi",
+      "target": "glwa:14-mile-transmission-loop-phase-2",
+      "relation": 1,
+      "day": "2020-04-30",
+      "url": "https://www.glwater.org/wp-content/uploads/2020/04/public-notice-14-mile-7461-01-FNSI-GLWA-4-24-2020.pdf",
+      "page": 1,
+      "quote": "transmission main between 14 Mile Road and 8 Mile Road in the cities of Novi and Farmington Hills",
+      "mechanism": "Joint service area and physical transmission project across the two cities"
+    },
+    {
+      "source": "city:Farmington Hills",
+      "peer": "Farmington Hills",
+      "target": "glwa:14-mile-transmission-loop-phase-2",
+      "relation": 1,
+      "day": "2020-04-30",
+      "url": "https://www.glwater.org/wp-content/uploads/2020/04/public-notice-14-mile-7461-01-FNSI-GLWA-4-24-2020.pdf",
+      "page": 1,
+      "quote": "transmission main between 14 Mile Road and 8 Mile Road in the cities of Novi and Farmington Hills",
+      "mechanism": "Joint service area and physical transmission project across the two cities"
+    }
+  ],
+  "planning_benchmarks": [
+    {
+      "project": "egle-dwsrf:7600-01",
+      "day": "2022-06-21",
+      "url": "https://ecode360.com/CO3627/document/672826510.pdf",
+      "quote": "elevated storage tank improvements",
+      "basis": "Council adopted exact system scope in Resolution 062122-01 before the retained EGLE draft list."
+    },
+    {
+      "project": "northville:cady-water-phase-1",
+      "day": "2024-05-06",
+      "url": "https://cdnsm5-hosted.civiclive.com/UserFiles/Servers/Server_11895878/File/Government/AgendasandMinutes/CityCouncil/Packets/CouncilPacket05062024.pdf",
+      "page": 84,
+      "quote": "Preliminary engineering for Cady Street Watermain project and related developer contribution",
+      "basis": "Public FY2024 budget amendment already named the watermain engineering before later CIP approval."
+    },
+    {
+      "project": "sault:rotary-pavilion-construction",
+      "day": "2023-12-13",
+      "url": "https://www.michigan.gov/budget/-/media/Project/Websites/budget/Fiscal/Supplementals-and-Mid-Year-Adjustments/2024-Supplemental/2024-4-MNRTF-Supplemental_02-07-24.pdf?hash=07AF8ED4689937B514034FBA2C2B0F70&rev=822f54f7482a4e7e9cf2d941b302707c",
+      "quote": "Rotary Park Pavilion Project, Chippewa County (grant-in-aid to City of Sault Ste Marie)",
+      "basis": "State supplemental identifies the exact TF23-0144 scope in the slate approved December 13, 2023."
+    }
+  ],
+  "peer_records": [
+    {
+      "city": "Ypsilanti",
+      "day": "2022-05-05",
+      "through": "2025-06-30",
+      "kind": "plan",
+      "url": "https://cityofypsilanti.com/DocumentCenter/View/3921",
+      "page": 20,
+      "quote": "Roads - Harriet (Hawkins to Hamilton)"
+    },
+    {
+      "city": "Ypsilanti",
+      "day": "2022-05-05",
+      "through": "2026-06-30",
+      "kind": "plan",
+      "url": "https://cityofypsilanti.com/DocumentCenter/View/3921",
+      "page": 20,
+      "quote": "Roads - Cornell (Washtenaw to B2B)"
+    },
+    {
+      "city": "Gladwin",
+      "day": "2024-06-03",
+      "through": "2026-06-03",
+      "kind": "minutes",
+      "url": "https://cms9files.revize.com/gladwinmi/CC%20Mins%2006-03-2024.pdf",
+      "quote": "Approval-Trail Authority Bid for Trail Extension"
+    },
+    {
+      "city": "Novi",
+      "day": "2020-05-28",
+      "through": "2021-06-30",
+      "kind": "plan",
+      "url": "https://cityofnovi.org/media/4lbd4ixl/budget2020-2021adopted052820.pdf",
+      "quote": "Island Lake Pressure District Expansion - Phase 1"
+    }
+  ],
+  "bids": [
+    {
+      "id": "beaverton:250827",
+      "project": "beaverton:trail-of-two-cities-connector",
+      "scope": "Trail of Two Cities Pathway Connector construction",
+      "county": "Gladwin",
+      "close": "2025-10-02",
+      "index": "https://beavertonmi.org/wp-content/uploads/2025/08/250827-Advertisement.pdf",
+      "advertisement": {
+        "day": "2025-08-28",
+        "url": "https://beavertonmi.org/trail-of-two-cities/",
+        "quote": "Bid Ad August 28th, 2025",
+        "basis": "earliest date labeled as the bid ad by the buyer; the linked plans and MITN listing became available August 29"
+      }
+    },
+    {
+      "id": "glwa:2004456",
+      "project": "glwa:14-mile-transmission-loop-phase-2",
+      "scope": "14 Mile Transmission Main Loop - Phase II",
+      "close": "2021-05-10",
+      "index": "https://glwater.legistar.com/LegislationDetail.aspx?GUID=08C1D6A0-2026-463A-9CB2-03FFF5233206&ID=4974838&Options=&Search=",
+      "advertisement": {
+        "day": "2021-03-19",
+        "url": "https://glwater.legistar.com/View.ashx?GUID=0CC69332-80F5-4814-ADFE-6F0787B819C8&ID=9455494&M=F",
+        "page": 1,
+        "quote": "Advertised: 3/19/2021",
+        "basis": "Contract 2004456 procurement board report records the advertisement date"
+      }
+    }
+  ]
+}
