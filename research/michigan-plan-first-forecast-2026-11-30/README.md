@@ -43,4 +43,4 @@ python -B -m unittest discover -v
 python -B replay.py
 ```
 
-Run from this directory. The replay writes the plan-only lock before matching outcomes. The outcome file retains input hashes, every rank score, each method's picks and the label evidence.
+Run from this directory in a disposable checkout. The replay replaces candidate-lock.json and results.json in place. It writes the plan-only lock before matching outcomes. The outcome file retains input hashes, every rank score, each method's picks and the label evidence.
